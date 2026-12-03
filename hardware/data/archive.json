@@ -2,10 +2,156 @@
   "_info": {
     "beschreibung": "News & Leaks-Archiv: Einträge, die älter als 7 Tage sind. Bilder werden beim Archivieren gelöscht (Text bleibt).",
     "regel": "älter als 7x24 h ab 'datum'; der Ticker behält mindestens die 4 neuesten Einträge",
-    "stand": "2026-12-02T20:31:25.343Z",
+    "stand": "2026-12-03T21:26:00.053Z",
     "zeitzone": "Europe/Vienna"
   },
   "eintraege": [
+    {
+      "id": "2026-11-25-gta6-softlock-kapitel-3",
+      "datum": "2026-11-25T19:32:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "GTA 6"
+      ],
+      "kategorie": "Spiele",
+      "titel": "GTA 6: Spieler melden Softlock in Kapitel 3, Wechsel von Lucia zu Jason bleibt gesperrt, Patch 01.002.002 hilft nicht",
+      "schlagzeile": "GTA 6: Softlock in Kapitel 3 stoppt die Story – das hilft vielleicht",
+      "kurz": "Mehrere GTA-6-Spieler hängen in Kapitel 3 fest, weil sich der Wechsel von Lucia zu Jason nicht mehr auswählen lässt. Laut Polygon tritt der Fehler nach der Mission „Missing Persons“ auf und blockiert die Story. Der Patch 01.002.002 hat das Problem offenbar nicht behoben.",
+      "zusammenfassung": "Ein Video des X-Nutzers SirGrotti zeigt, dass die Option zum Figurenwechsel dauerhaft ausgegraut ist. Weil der nächste Story-Abschnitt Jason braucht, geht es dann nicht weiter. Auf der Fan-Seite GTA6Bugs ist dieser Softlock laut Polygon der meistgesehene Eintrag. Als Lösung nennt Polygon, einen manuellen Spielstand von vor der Fahrt zum Lagerhaus in Port Gellhorn zu laden. Dann soll man mit Jason die Mission „Dealer's Choice“ spielen, bis der Wechsel wieder frei ist, und in einem neuen Slot speichern. Andere Spieler berichten von Erfolg mit einer weiteren Lucia- oder Duo-Mission oder einem Anruf bei Dunk. Diese Tipps funktionieren aber nicht bei allen. Rockstar hat sich laut Bericht noch nicht zu dem Fehler geäußert. Wer gerade in Kapitel 3 ist, sollte vorsorglich regelmäßig manuell in getrennten Slots speichern.",
+      "quelle": {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/gta-6-soft-lock-bug-chapter-3-game-breaking/"
+      },
+      "weitere_links": [],
+      "tags": [
+        "GTA 6",
+        "Bug",
+        "Softlock",
+        "Rockstar"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-11-25T20:59:51.573Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. A late-night living room scene: a generic black game controller dropped on a coffee table next to a half-empty energy drink can without labels, a large TV in the background showing a frozen, out-of-focus sunny coastal city scene with palm trees, warm lamp light against cool TV glow, small olive accent from a cushion, documentary photo, no text, no logos, no people.",
+      "archiviert_am": "2026-12-03T21:26:00.047Z"
+    },
+    {
+      "id": "2026-11-25-ea-fc-27-motson-ki-stimme",
+      "datum": "2026-11-25T18:59:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "EA Sports FC",
+        "KI"
+      ],
+      "kategorie": "Spiele",
+      "titel": "EA Sports FC 27 holt den verstorbenen Kommentator John Motson per generativer KI zurück, Update am 26. November",
+      "schlagzeile": "EA Sports FC 27 holt verstorbenen Kommentator per KI zurück",
+      "kurz": "EA lässt in EA Sports FC 27 die Stimme des 2023 verstorbenen Fußballkommentators John Motson wieder auftreten. Dafür kombiniert EA alte Aufnahmen mit generativer KI, die Familie hat zugestimmt. Das Update soll am 26. November erscheinen.",
+      "zusammenfassung": "John Motson war von FIFA 96 bis FIFA 2005 die erste echte Kommentatorenstimme der Reihe. Laut Eurogamer und BBC nutzt EA bestehende Aufnahmen und ergänzt sie mit KI, weil es keine Aufnahmen zu neueren Spielern gibt. Senior Game Design Director Mat Prior sagte der BBC, ohne volle Zustimmung der Familie hätte man das Projekt nicht umgesetzt. EA habe die Familie für die Rechte an Stimme und Abbild bezahlt. Motsons Sohn Fred sagte, es bedeute ihm viel, die Stimme seines Vaters wieder im Spiel zu hören. Kritik kommt von der Initiative Save Our Voices Now. Ihr Gründer meint, KI-Klone sollten ohne ausdrückliche Zustimmung der betroffenen Person nicht erlaubt sein, auch nicht nach dem Tod. Generative KI ist in der Spielebranche ohnehin umstritten. In Japan hat eine Schauspielergewerkschaft kürzlich Regeln gegen das Nachbilden verstorbener Stimmen ohne Zustimmung vorgeschlagen. Das Motson-Update betrifft den englischen Kommentar.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/ea-sports-fc27-dead-commentator-ai"
+      },
+      "weitere_links": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/ea-uses-ai-to-add-john-motson-back-in-ea-sports-fc-27/"
+        }
+      ],
+      "tags": [
+        "EA Sports FC 27",
+        "John Motson",
+        "KI",
+        "Kommentar"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-11-25T20:59:51.287Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. An empty commentator booth high above a floodlit football stadium at dusk: a vintage ribbon microphone and a modern headset resting on a wooden desk next to blank notes, the pitch blurred far below, warm golden booth light against the cool blue evening sky, small terracotta accent from a scarf over the chair, documentary photo, no text, no logos, no people.",
+      "archiviert_am": "2026-12-03T21:26:00.049Z"
+    },
+    {
+      "id": "2026-11-25-silksong-sea-of-sorrow-cherry-time",
+      "datum": "2026-11-25T18:58:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Hollow Knight"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Team Cherry kündigt Showcase „Cherry Time“ für 27. November an, mit Update zum Silksong-DLC Sea of Sorrow",
+      "schlagzeile": "Silksong-DLC: Team Cherry kündigt für Freitag ein Update an",
+      "kurz": "Team Cherry zeigt am Freitag, 27. November, eine Präsentation namens „Cherry Time“. Versprochen werden mehrere Ankündigungen und ein Update zum kostenlosen Silksong-DLC Sea of Sorrow. Was genau kommt, sagt das Studio nicht.",
+      "zusammenfassung": "Angekündigt hat Team Cherry die Show auf X mit den Worten, es gebe „eine Menge spannender Ankündigungen“ und ein Update zu Sea of Sorrow. Für den DLC gilt bisher ein Zeitfenster im Jahr 2026. Laut VGC spekulieren Fans von einem Überraschungsstart bis zu einer Verschiebung ins Jahr 2027. Möglich wäre auch ein Termin im Dezember. Sea of Sorrow soll für alle Besitzer von Hollow Knight: Silksong kostenlos erscheinen und neue Gebiete und Bosse bringen. Silksong selbst kam im September 2025 auf den Markt. Ob Team Cherry auch ein neues Spiel zeigt, ist offen. Die genaue Uhrzeit nennt VGC nicht, die Premiere soll auf YouTube laufen.",
+      "quelle": {
+        "name": "Video Games Chronicle (VGC)",
+        "url": "https://www.videogameschronicle.com/news/team-cherry-will-share-an-update-on-silksongs-dlc-on-november-27/"
+      },
+      "weitere_links": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/hollow-knight-silksong-dlc-livestream-sea-of-sorrows-update"
+        }
+      ],
+      "tags": [
+        "Hollow Knight: Silksong",
+        "Sea of Sorrow",
+        "Team Cherry",
+        "DLC"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-11-25T20:59:51.428Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. An original small masked insect-like wanderer with a thin needle sword standing on a wet rock at the edge of a vast underground sea cave, glowing pale-teal bioluminescent coral, warm lantern light from a distant shipwreck, dramatic low camera angle, painterly cinematic illustration, original design not resembling any known game character, no text, no logos.",
+      "archiviert_am": "2026-12-03T21:26:00.052Z"
+    },
+    {
+      "id": "2026-11-25-diablo-4-season-16-inhalte-bleiben",
+      "datum": "2026-11-25T18:29:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Diablo 4"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Diablo 4: Season 16 startet am 1. Dezember, beliebte Inhalte aus Season 15 wie Alt-Tristram und Deckard Cain bleiben dauerhaft",
+      "schlagzeile": "Diablo 4 bricht mit der Regel: Beliebte Season-Inhalte bleiben dauerhaft",
+      "kurz": "Blizzard behält in Diablo 4 erstmals viele Inhalte einer Saison dauerhaft im Spiel. Aus der Jubiläumssaison 15 bleiben unter anderem Alt-Tristram und Deckard Cain. Season 16 „Tyrael's Gambit“ startet am 1. Dezember.",
+      "zusammenfassung": "Normalerweise verschwinden saisonale Inhalte in Diablo 4 am Ende einer Season. Die Saison 15 zum 30. Jubiläum der Reihe mit vielen Anspielungen auf Diablo 2 kam laut Polygon aber so gut an, dass Blizzard Teile davon behält. Dazu gehören die Nachbildung von Alt-Tristram und Deckard Cain, dessen Bücher über ein Podest in der Stadt erreichbar sind. Der Kampf gegen die Großen Übel lässt sich künftig als normaler Lair-Boss beschwören. Die Capstone-Dungeons der Saison wandern auf Qual 10 und höher. Die Waking-Nightmares-Dungeons bleiben über spezielle Schlüssel erreichbar. Auch einige Legacy-Unikate wie Annihilus und der Hellfire-Torch-Charm bleiben im Spiel. Season 16 setzt die Geschichte um den Todeskult Úllo Sar fort und bringt neue Gegenstände und Kämpfe. Blizzard betont, Diablo 4 weiter zu unterstützen, obwohl Diablo 5 angekündigt ist.",
+      "quelle": {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/diablo-4-season-16-changes-season-15-content/"
+      },
+      "weitere_links": [],
+      "tags": [
+        "Diablo 4",
+        "Season 16",
+        "Blizzard"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-11-25T20:59:51.708Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. An original dark-fantasy village at dusk with a crumbling stone chapel and a ruined well, an elderly original scholar figure in a hooded robe holding a heavy old book by warm torchlight, an original armored adventurer with a sword arriving down a muddy path, ominous red sky glow on the horizon, low dramatic camera angle, painterly cinematic illustration, original designs, no text, no logos.",
+      "archiviert_am": "2026-12-03T21:26:00.052Z"
+    },
     {
       "id": "2026-11-25-xnulinux-macos-kernel-modul",
       "datum": "2026-11-25T18:14:00+01:00",

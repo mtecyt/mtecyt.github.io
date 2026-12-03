@@ -2,176 +2,10 @@
   "_info": {
     "beschreibung": "Freigegebene bzw. zur Freigabe vorbereitete Einträge für den M-TEC News- & Leak-Ticker. Zusammenfassungen sind KI-gestützt (Grok Bot) in eigenen Worten verfasst.",
     "modus": "live",
-    "stand": "2026-12-02T20:31:25.344Z",
+    "stand": "2026-12-03T21:26:00.054Z",
     "zeitzone": "Europe/Vienna"
   },
   "eintraege": [
-    {
-      "id": "2026-12-02-usb2shell-linux-root-luecke",
-      "datum": "2026-12-02T13:10:00+01:00",
-      "label": "News",
-      "bereich": "software",
-      "themen": [
-        "Linux",
-        "Sicherheit"
-      ],
-      "kategorie": "Sicherheitslücken",
-      "titel": "USB2SHELL (CVE-2026-98232): Lücke im SCSI-Core des Linux-Kernels ab 6.5 erlaubt Root-Rechte per manipuliertem USB-Gerät, Patches sind verfügbar",
-      "schlagzeile": "USB2SHELL: Präparierter USB-Stick macht Angreifer unter Linux zu Root",
-      "kurz": "Eine Lücke im Linux-Kernel ab Version 6.5 lässt sich mit manipulierter USB-Hardware ausnutzen, um Root-Rechte zu bekommen. Kurzer Zugang zu einem USB-Port reicht. Korrigierte Kernel werden bereits verteilt.",
-      "zusammenfassung": "Die Schwachstelle mit dem Namen USB2SHELL steckt laut heise in der Funktion scsi_cdl_enable() im SCSI-Core: Eine fehlende Längenprüfung führt zu einem Unterlauf und Zugriffen außerhalb eines 64-Byte-Puffers auf dem Stack. Ein präpariertes Gerät kann so schon beim automatischen Erkennen, noch vor dem Einbinden oder einer Anmeldung, die Grundlage legen, dass der Kernel beim Abziehen einen Befehl als root ausführt. Dabei lassen sich laut den Forschern sogar KASLR und das NX-Bit aushebeln. Red Hat stuft die Lücke CVE-2026-98232 mit CVSS 8.4 als wichtig ein, Ubuntu mit 5.4 als mittel. Entdeckt wurde der Fehler zuerst von einem automatischen KI-Code-Review, Forscher von Drivesec bauten daraus einen funktionierenden Exploit für einen Debian-Kernel. Betroffen sind Kernel ab 6.5, auf Android-Geräten bleibt es laut den Forschern bei einem Datenleck. Behoben ist der Fehler unter anderem in 6.6.158, 6.12.112, 6.18.54, 7.2.8 und 7.3, Nutzer sollten die Kernel-Updates ihrer Distribution einspielen.",
-      "quelle": {
-        "name": "heise online",
-        "url": "https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html"
-      },
-      "weitere_links": [],
-      "tags": [
-        "Linux",
-        "Kernel",
-        "Sicherheitslücke",
-        "USB",
-        "CVE-2026-98232"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-02T20:54:29.588Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning office light: an unbranded USB stick with a small exposed circuit board plugged into the side port of an open unbranded laptop, the screen showing a blurred unreadable terminal window, a small screwdriver and a loupe beside it on a wooden desk, small dusty teal accent from a notebook cover, documentary photo, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-02-usb2shell-linux-root-luecke.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-02-radeon-software-linux-26-17-hdmi-2-1",
-      "datum": "2026-12-02T12:20:00+01:00",
-      "label": "News",
-      "bereich": "software",
-      "themen": [
-        "Linux",
-        "AMD",
-        "Treiber"
-      ],
-      "kategorie": "Treiber",
-      "titel": "AMD Radeon Software for Linux 26.17 bringt HDMI 2.1 für Enterprise-Distributionen wie RHEL und Ubuntu LTS, dazu RHEL 10.3 und 9.9",
-      "schlagzeile": "AMD-Treiberpaket für Linux kann jetzt HDMI 2.1 – auch auf älteren Kernels",
-      "kurz": "AMDs Treiberpaket Radeon Software for Linux 26.17 unterstützt jetzt HDMI 2.1. Davon profitieren vor allem Nutzer von Red Hat Enterprise Linux oder Ubuntu LTS mit älteren Kernels. Das Update erschien bereits am 18. November, fiel aber erst jetzt auf.",
-      "zusammenfassung": "Die meisten Linux-Nutzer verwenden den AMD-Grafiktreiber aus Kernel und Mesa ihrer Distribution. Für Enterprise-Distributionen bietet AMD zusätzlich das Paket Radeon Software for Linux an, mit aktuellen Kernel-Modulen und Mesa-Versionen. Version 26.17 bringt nun HDMI 2.1 mit hohen Auflösungen, hohen Bildraten und FreeSync/VRR auch auf Systeme mit älterem Kernel. Der aktuelle Linux-Kernel kann das bereits, etwa auch SteamOS bekam HDMI 2.1 für AMD erst kürzlich in einer Vorschau. Neu sind außerdem Unterstützung für RHEL 10.3 und 9.9, geringerer Stromverbrauch im Leerlauf mit Monitor, mehr Video-Overlay-Ebenen und die Anzeige von GDDR7-Speicher. Phoronix ist eher zufällig auf das Update gestoßen, AMD hatte es ohne Ankündigung am 18. November veröffentlicht.",
-      "quelle": {
-        "name": "Phoronix",
-        "url": "https://www.phoronix.com/news/Radeon-Software-Linux-26.17"
-      },
-      "weitere_links": [],
-      "tags": [
-        "AMD",
-        "Linux",
-        "HDMI 2.1",
-        "Radeon",
-        "Treiber"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-02T20:54:29.588Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. A living-room PC setup in warm evening lamp light: a compact unbranded gaming PC with a side window revealing an unbranded graphics card with two visible axial fans, a thick HDMI cable plugged into its rear connected to a large TV showing a blurred colourful image, small olive accent from a cushion, documentary photo, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-02-radeon-software-linux-26-17-hdmi-2-1.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-02-steam-next-fest-februar-abgesagt",
-      "datum": "2026-12-02T17:07:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "Steam",
-        "Valve"
-      ],
-      "kategorie": "Spiele-Stores",
-      "titel": "Valve sagt das Steam Next Fest im Februar ab, um es zu überarbeiten; Itch.io kündigt eigenes Spiele-Festival für Februar 2027 an",
-      "schlagzeile": "Valve sagt das Steam Next Fest ab – Itch.io springt sofort ein",
-      "kurz": "Valve streicht das Steam Next Fest im Februar und will das Demo-Festival in den kommenden Monaten verbessern. Hintergrund ist die Flut an eingereichten Spielen. Itch.io kündigte prompt ein eigenes Festival für Februar 2027 an.",
-      "zusammenfassung": "Valve begründet die Absage damit, dass Verbesserungen am Next Fest nicht rechtzeitig bis Februar fertig würden. Steam solle ein Ort bleiben, an dem Entwickler ihr Publikum und Spieler passende Spiele finden. Hintergrund ist laut Eurogamer und Golem die stark gestiegene Zahl an Einreichungen, die die Auffindbarkeit verschlechtert. Brancheninsider sehen laut Golem auch schnell mit generativer KI erstellte Spiele als Ursache, Indie-Publisher kritisieren die Absage. Itch.io kündigte kurz darauf ein eigenes Festival für neue Spiele im Februar 2027 an. Einreichungen sind bis 15. Februar möglich, Seiten ohne neue Inhalte oder massenhaft per KI erzeugte Seiten sollen entfernt werden. Wann das nächste Steam Next Fest stattfindet, hat Valve nicht gesagt.",
-      "quelle": {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled"
-      },
-      "weitere_links": [
-        {
-          "name": "Golem.de",
-          "url": "https://www.golem.de/news/gaming-indiepublisher-kritisieren-valve-nach-absage-des-steam-next-fest-2612-215933.html"
-        }
-      ],
-      "tags": [
-        "Steam",
-        "Next Fest",
-        "Valve",
-        "Itch.io",
-        "Indie"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-02T20:54:29.588Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. A cozy indie developer's room in warm afternoon light: a desktop PC monitor showing a blurred unreadable grid of colourful game thumbnails, a game controller without logos and a small stack of sticky notes without writing on the desk, a window with soft autumn light, small terracotta accent from a mug, documentary photo, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-02-steam-next-fest-februar-abgesagt.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-02-xbox-retail-devkit-fsr-4-1-2",
-      "datum": "2026-12-02T19:59:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "Xbox",
-        "FSR"
-      ],
-      "kategorie": "Konsolen",
-      "titel": "Xbox öffnet sich für Entwickler: normale Konsolen als Devkit, AMD FSR 4.1.2 und FSR 4.1.2 Lite, neue Onboarding-Seite und private Playtests",
-      "schlagzeile": "Jede Xbox wird zum Devkit – und Entwickler bekommen FSR 4.1.2",
-      "kurz": "Xbox-Chefin Asha Sharma hat Änderungen angekündigt, die Spieleentwicklung für Xbox einfacher machen sollen. Handelsübliche Konsolen sollen als Devkit dienen, Entwickler bekommen AMD FSR 4.1.2 und FSR 4.1.2 Lite. 2027 sollen weitere Schritte folgen.",
-      "zusammenfassung": "Asha Sharma hat die Neuerungen am 2. Dezember auf X angekündigt, Insider Gaming fasst sie zusammen. Normale Xbox-Konsolen aus dem Handel sollen sich zum Entwickeln, Testen und Debuggen von Spielen nutzen lassen, ein teures Devkit wäre dann nicht mehr nötig. Außerdem stehen Entwicklern AMDs Upscaler FSR 4.1.2 und die schlankere Variante FSR 4.1.2 Lite zur Verfügung. Eine neue Webseite bündelt Anleitungen von der Anmeldung über das Portieren bis zur Veröffentlichung. Private Playtests sollen ohne Zertifizierung möglich sein. Für 2027 kündigt Sharma weitere Schritte an. Welche Spiele FSR 4.1.2 auf Xbox nutzen und wann, ist noch offen.",
-      "quelle": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/xbox-makes-changes-to-simplify-game-development/"
-      },
-      "weitere_links": [
-        {
-          "name": "Asha Sharma auf X (Ankündigung)",
-          "url": "https://x.com/asha_shar/status/2128202307942908195"
-        }
-      ],
-      "tags": [
-        "Xbox",
-        "FSR 4",
-        "Devkit",
-        "Entwickler"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-02T20:54:29.588Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. A small indie game studio desk in warm late-morning window light: an unbranded black game console lying horizontally next to a laptop showing blurred unreadable code and a blurred colourful game scene, a game controller without logos, cables and a notebook, small olive accent from a plant, documentary photo, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-02-xbox-retail-devkit-fsr-4-1-2.webp",
-        "ki_generiert": true
-      }
-    },
     {
       "id": "2026-12-02-half-life-3-prototyp-leak",
       "datum": "2026-12-02T21:01:00+01:00",
@@ -221,84 +55,34 @@
       }
     },
     {
-      "id": "2026-12-02-arkane-lyon-kaeufer-blade-leak",
-      "datum": "2026-12-02T12:35:00+01:00",
-      "label": "Leak",
-      "bereich": "games",
-      "themen": [
-        "Xbox",
-        "Arkane",
-        "Marvel's Blade"
-      ],
-      "kategorie": "Spiele",
-      "zuverlaessigkeit": {
-        "stufe": "mittel-hoch",
-        "begruendung": "Bericht von The Verge unter Berufung auf mit Xbox-Plänen vertraute Quellen, aufgegriffen von Eurogamer und PC Gamer. Microsoft hat nichts bestätigt, der Deal ist laut Bericht noch nicht unterschrieben, der Käufer wird nicht genannt."
-      },
-      "ursprungsquelle": "The Verge",
-      "titel": "Bericht: Microsoft soll sich für einen Käufer von Arkane Lyon entschieden haben; Marvel's Blade soll fertig werden und 2028 zum Start im Game Pass erscheinen",
-      "schlagzeile": "Leak: Xbox soll Käufer für Arkane gefunden haben – Blade kommt 2028?",
-      "kurz": "Microsoft soll kurz davor sein, das Dishonored-Studio Arkane Lyon zu verkaufen. Laut The Verge darf das Studio Marvel's Blade fertigstellen, das Spiel soll 2028 direkt im Game Pass erscheinen. Wer der Käufer ist, ist nicht bekannt, unterschrieben ist noch nichts.",
-      "zusammenfassung": "Arkane Lyon ist seit fast fünf Monaten in einer Konsultationsphase, die Teil des großen Xbox-Umbaus mit tausenden gestrichenen Stellen ist. Laut The Verge hat sich Microsoft nun für einen Käufer entschieden, Eurogamer und PC Gamer greifen den Bericht auf. Der Deal soll es Arkane erlauben, Marvel's Blade fertigzustellen und zum Start im Xbox Game Pass zu veröffentlichen, allerdings nicht wie einst erwartet 2026, sondern 2028. Ein Management-Buyout unter Studioleiter Dinga Bakaba und angebliches Interesse von Ubisoft soll Microsoft abgelehnt haben. Wer stattdessen kauft, nennt der Bericht nicht. Die Konsultationsphase wurde zuletzt verlängert, um 217 Arbeitsplätze zu retten, und läuft noch im Dezember aus. Bis dahin kann der Deal noch platzen, Microsoft hat nichts bestätigt.",
-      "quelle": {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade"
-      },
-      "weitere_links": [
-        {
-          "name": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
-        }
-      ],
-      "tags": [
-        "Arkane Lyon",
-        "Xbox",
-        "Marvel's Blade",
-        "Game Pass",
-        "Leak"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-02T20:54:29.588Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original cinematic gothic action scene: an original adult vampire hunter in a long dark weathered coat, face mostly in shadow, leaping down a rain-slick old European stone stairway at dusk with a plausible short blade, warm lantern light against cool blue twilight, strong diagonal low-angle composition, motion and spray, non-graphic, not resembling any known character, no logos, no text.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-02-arkane-lyon-kaeufer-blade-leak.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-02-state-of-decay-3-early-access",
-      "datum": "2026-12-02T16:00:00+01:00",
+      "id": "2026-12-02-xbox-retail-devkit-fsr-4-1-2",
+      "datum": "2026-12-02T19:59:00+01:00",
       "label": "News",
       "bereich": "games",
       "themen": [
-        "State of Decay 3",
-        "Xbox"
+        "Xbox",
+        "FSR"
       ],
-      "kategorie": "Spiele",
-      "titel": "State of Decay 3: Undead Labs findet mit Secret Mode einen neuen Publisher, Early Access startet am 2. März 2027 auf PC",
-      "schlagzeile": "State of Decay 3 überlebt die Xbox-Trennung: Early Access ab 2. März",
-      "kurz": "Das Zombie-Survival-Spiel State of Decay 3 hat nach der Trennung von Xbox einen neuen Publisher: Secret Mode. Am 2. März 2027 startet der Early Access auf Steam und im PC Gaming Preview. Die fertige Version soll später auch für PS5 und Xbox Series X|S erscheinen.",
-      "zusammenfassung": "Entwickler Undead Labs war eines von fünf Studios, von denen sich Microsoft im Zuge des Xbox-Umbaus getrennt hat, damit hing State of Decay 3 in der Luft. Nun übernimmt der britische Publisher Secret Mode die Veröffentlichung, Undead Labs bleibt ein unabhängiges Studio. Der Early Access beginnt am 2. März 2027 auf Steam und im PC Gaming Preview. Während dieser Phase soll es regelmäßige Updates geben, einen Termin für Version 1.0 gibt es noch nicht. Die fertige Fassung soll dann auch auf PS5 und Xbox Series X|S erscheinen und Koop für ein bis vier Spieler bieten. Zur Ankündigung gab es einen neuen Trailer und Screenshots.",
+      "kategorie": "Konsolen",
+      "titel": "Xbox öffnet sich für Entwickler: normale Konsolen als Devkit, AMD FSR 4.1.2 und FSR 4.1.2 Lite, neue Onboarding-Seite und private Playtests",
+      "schlagzeile": "Jede Xbox wird zum Devkit – und Entwickler bekommen FSR 4.1.2",
+      "kurz": "Xbox-Chefin Asha Sharma hat Änderungen angekündigt, die Spieleentwicklung für Xbox einfacher machen sollen. Handelsübliche Konsolen sollen als Devkit dienen, Entwickler bekommen AMD FSR 4.1.2 und FSR 4.1.2 Lite. 2027 sollen weitere Schritte folgen.",
+      "zusammenfassung": "Asha Sharma hat die Neuerungen am 2. Dezember auf X angekündigt, Insider Gaming fasst sie zusammen. Normale Xbox-Konsolen aus dem Handel sollen sich zum Entwickeln, Testen und Debuggen von Spielen nutzen lassen, ein teures Devkit wäre dann nicht mehr nötig. Außerdem stehen Entwicklern AMDs Upscaler FSR 4.1.2 und die schlankere Variante FSR 4.1.2 Lite zur Verfügung. Eine neue Webseite bündelt Anleitungen von der Anmeldung über das Portieren bis zur Veröffentlichung. Private Playtests sollen ohne Zertifizierung möglich sein. Für 2027 kündigt Sharma weitere Schritte an. Welche Spiele FSR 4.1.2 auf Xbox nutzen und wann, ist noch offen.",
       "quelle": {
-        "name": "IGN",
-        "url": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced"
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/xbox-makes-changes-to-simplify-game-development/"
       },
       "weitere_links": [
         {
-          "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
+          "name": "Asha Sharma auf X (Ankündigung)",
+          "url": "https://x.com/asha_shar/status/2128202307942908195"
         }
       ],
       "tags": [
-        "State of Decay 3",
-        "Undead Labs",
-        "Secret Mode",
-        "Early Access"
+        "Xbox",
+        "FSR 4",
+        "Devkit",
+        "Entwickler"
       ],
       "approved": true,
       "freigabe": {
@@ -307,9 +91,9 @@
         "am": "2026-12-02T20:54:29.588Z"
       },
       "ki_unterstuetzt": true,
-      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original cinematic survival scene: a small group of original adult survivors in worn practical outdoor gear barricading a rural farmhouse at golden hour, one crouching behind a pickup truck bed with a plausible hunting rifle, dust in the warm low sun, shadowy shambling figures far in the hazy background fields, strong diagonal composition, low camera, non-graphic, no logos, no text.",
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. A small indie game studio desk in warm late-morning window light: an unbranded black game console lying horizontally next to a laptop showing blurred unreadable code and a blurred colourful game scene, a game controller without logos, cables and a notebook, small olive accent from a plant, documentary photo, no text, no logos.",
       "bild": {
-        "datei": "assets/img/news/2026-12-02-state-of-decay-3-early-access.webp",
+        "datei": "assets/img/news/2026-12-02-xbox-retail-devkit-fsr-4-1-2.webp",
         "ki_generiert": true
       }
     },
@@ -352,109 +136,6 @@
       "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. An original cinematic scene of a sunny American big-box electronics store aisle in warm afternoon light, shelves stacked with plain unbranded game cases without artwork, a few anonymous shoppers seen from behind carrying cases toward a checkout, palm trees visible through the glass front, no recognizable characters, no logos, no text.",
       "bild": {
         "datei": "assets/img/news/2026-12-02-gta6-us-physisch-bestseller.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-02-rtx-60-rubin-zeitplan-leak",
-      "datum": "2026-12-01T21:41:00+01:00",
-      "label": "Leak",
-      "bereich": "hardware",
-      "themen": [
-        "Nvidia",
-        "GPU",
-        "RTX 60"
-      ],
-      "kategorie": "Grafikkarten",
-      "zuverlaessigkeit": {
-        "stufe": "mittel",
-        "begruendung": "kopite7kimi gilt bei Nvidia als treffsicher, seine Aussage ist aber vage ('optimistisch', 'es gibt jetzt Zeitpläne'). Die Chip-Zuordnung GR202 bis GR206 ist Deutung von TechPowerUp und 3DCenter, nicht vom Leaker bestätigt. Nvidia äußert sich nicht."
-      },
-      "ursprungsquelle": "kopite7kimi auf X",
-      "titel": "Leak: Laut kopite7kimi gibt es für die GeForce RTX 60 (Rubin) inzwischen Zeitpläne; vermutet werden die Chips GR202, GR203, GR204 und GR206",
-      "schlagzeile": "Leak: Hat Nvidia jetzt doch einen Fahrplan für die RTX 60?",
-      "kurz": "Der Nvidia-Leaker kopite7kimi schreibt, man könne bei Rubin-Grafikkarten wieder 'optimistisch' sein, es gebe nun Zeitpläne. Kurz darauf postete er nur die Ziffern 2, 3, 4 und 6, gedeutet als vier GPU-Chips. Einen Termin nennt er nicht.",
-      "zusammenfassung": "Bisher hieß es, die RTX-60-Serie mit Rubin-Architektur komme nicht vor 2028, diesen Zeitraum hatte kopite7kimi selbst ins Spiel gebracht. Nun schrieb er auf X, es gebe 'jetzt einige Zeitpläne'. In einem weiteren Post standen nur die Ziffern '2 3 4 6'. TechPowerUp und 3DCenter deuten das als Chips GR202, GR203, GR204 und GR206, also ohne Gegenstücke zu GB205 und GB207 aus RTX 5070 und RTX 5050, zumindest zum Start. Das ist aber Interpretation, der Leaker hat es nicht bestätigt. Beim Termin sind sich Leaker uneinig, genannt werden Ende 2027 oder 2028. Zuletzt hatte ein Bericht über gekürzte RTX-50-Lieferungen auch eine Verschiebung der RTX 60 wegen KI-Boom und Speicherknappheit ins Spiel gebracht. Konkrete Daten, Preise oder Leistungswerte gibt es nicht.",
-      "quelle": {
-        "name": "TechPowerUp",
-        "url": "https://www.techpowerup.com/355378/nvidia-rtx-60-rubin-plans-reportedly-take-shape"
-      },
-      "weitere_links": [
-        {
-          "name": "3DCenter auf X (Chip-Liste)",
-          "url": "https://x.com/3DCenter_org/status/2127855503338573909"
-        }
-      ],
-      "tags": [
-        "Nvidia",
-        "RTX 60",
-        "Rubin",
-        "Leak"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-02T20:54:29.588Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. A tech journalist's desk at dusk: an unbranded high-end graphics card with two visible axial fans lying in its open plain cardboard box, a desk calendar with blank unreadable pages beside it, warm desk-lamp light against cool blue evening window light, small terracotta accent from a mug, documentary photo, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-02-rtx-60-rubin-zeitplan-leak.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-02-zen6-6-ghz-chiplet-kurven-leak",
-      "datum": "2026-12-02T16:07:00+01:00",
-      "label": "Leak",
-      "bereich": "hardware",
-      "themen": [
-        "AMD",
-        "CPU",
-        "Zen 6"
-      ],
-      "kategorie": "Prozessoren",
-      "zuverlaessigkeit": {
-        "stufe": "mittel-niedrig",
-        "begruendung": "6-GHz-Angabe beruht auf einem einzeiligen Chiphell-Post (Zhang Zhonghao); 1usmus widersprach dem schon im November. Die Tuning-Details stammen von 1usmus (HYDRA-Entwickler) aus Firmware-/Telemetrievergleichen. Berichtet von TechPowerUp und Wccftech, AMD hat nichts bestätigt."
-      },
-      "ursprungsquelle": "Zhang Zhonghao (Chiphell); 1usmus",
-      "titel": "Leaks zu AMD Zen 6 (Olympic Ridge): Chiphell-Leaker spricht von über 6 GHz, 1usmus beschreibt getrennte Spannungskurven pro Chiplet",
-      "schlagzeile": "Leak: Knackt Zen 6 die 6 GHz – mit eigener Spannungskurve je Chiplet?",
-      "kurz": "Ein Chiphell-Leaker behauptet, AMDs Zen-6-Desktop-CPUs Olympic Ridge würden über 6 GHz takten. Ein anderer bekannter Insider hatte genau das zuvor bestritten. Der Ryzen-Tuning-Entwickler 1usmus beschreibt zudem neue Übertaktungsfunktionen, etwa eigene Spannungskurven pro Chiplet.",
-      "zusammenfassung": "Seit Zen 4 enden AMDs Desktop-Ryzen bei 5,7 GHz. Der Chiphell-Nutzer Zhang Zhonghao schrieb nun nur 'Olympic Ridge has 6+', was als Boost-Takt über 6 GHz gedeutet wird. Er hatte zuvor behauptet, AMD fertige Olympic Ridge in TSMCs taktfreudigem N2X-Prozess. Der Ryzen-Tuning-Entwickler 1usmus hatte im November beide Aussagen als falsch bezeichnet, die Insider widersprechen sich also direkt. Unabhängig davon hat 1usmus Details zu den Tuning-Funktionen veröffentlicht, die er aus Firmware- und Telemetriedaten ableitet. Statt einer gemeinsamen Curve-Shaper-Tabelle wie bei Ryzen 9000 soll es bis zu fünf getrennte Tabellen geben, etwa je CCD und für verschiedene Kerntypen. Dazu sollen eigene Boost- und Leistungsgrenzen, ein eigenes PBO-Limit für die NPU und FCLK-Übertaktung im laufenden Betrieb kommen. Bis zum Start dürfte es noch Monate dauern, der Chiphell-Leaker erwartet erste Werbung für Zen 6 zur CES Anfang Januar. Alle Angaben sind unbestätigt.",
-      "quelle": {
-        "name": "TechPowerUp",
-        "url": "https://www.techpowerup.com/355421/amd-zen-6-olympic-ridge-cpus-could-clear-6-ghz"
-      },
-      "weitere_links": [
-        {
-          "name": "Wccftech (1usmus-Details)",
-          "url": "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/"
-        },
-        {
-          "name": "TechPowerUp (Chiplet-Undervolting)",
-          "url": "https://www.techpowerup.com/355424/amd-zen-6-could-let-you-undervolt-each-ryzen-chiplet-separately"
-        }
-      ],
-      "tags": [
-        "AMD",
-        "Zen 6",
-        "Olympic Ridge",
-        "Ryzen",
-        "Leak"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-02T20:54:29.588Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. An overclocker's desk in warm afternoon window light: an unbranded desktop processor with a blank heatspreader seated in a socket on a bare unbranded motherboard on an open test bench, a large tower air cooler set aside, a digital multimeter with a blank unreadable display and probe leads, small dusty teal accent from a fabric pouch, documentary photo, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-02-zen6-6-ghz-chiplet-kurven-leak.webp",
         "ki_generiert": true
       }
     },
@@ -513,51 +194,6 @@
       }
     },
     {
-      "id": "2026-12-02-directstorage-1-4-zstd",
-      "datum": "2026-12-01T18:04:00+01:00",
-      "label": "News",
-      "bereich": "hardware",
-      "themen": [
-        "DirectX",
-        "DirectStorage",
-        "GPU-API"
-      ],
-      "kategorie": "Grafik-APIs",
-      "titel": "Microsoft veröffentlicht DirectStorage 1.4 mit Zstd-Dekompression auf CPU oder GPU und die Game Asset Conditioning Library 1.2 für kleinere Spieltexturen",
-      "schlagzeile": "DirectStorage 1.4 ist fertig: Spiele sollen deutlich weniger Platz brauchen",
-      "kurz": "Microsoft hat DirectStorage 1.4 und die Game Asset Conditioning Library 1.2 aus der Vorschau entlassen. Neu ist Zstd als Kompressionsformat, entpackt wird auf der GPU oder der CPU. Texturen sollen damit laut Microsoft um bis zu 50 Prozent kleiner werden.",
-      "zusammenfassung": "Microsoft hat am 1. Dezember DirectStorage 1.4 und die Game Asset Conditioning Library (GACL) 1.2 veröffentlicht, beide waren seit März beziehungsweise Juni als Vorschau verfügbar. DirectStorage unterstützt neben GDeflate jetzt auch das offene Kompressionsformat Zstd. Entpackt wird per Compute-Shader auf DirectX-12-GPUs oder auf Wunsch auf der CPU, wenn die Grafikkarte fürs Rendern frei bleiben soll. GDeflate entpackt laut Microsoft weiterhin mit geringerer Latenz, Zstd macht Spieldaten aber kleiner, vor allem zusammen mit GACL. GACL bereitet Texturen schon beim Erstellen des Spiels so vor, dass sie sich besser komprimieren lassen. Das verlustfreie Umsortieren spart laut Microsoft bis zu weitere 10 Prozent, ein verlustbehaftetes, einstellbares Verfahren bis zu 50 Prozent bei einer Bildqualität von mindestens 40 dB PSNR. Eine dritte, KI-gestützte Methode ist noch experimentell. Wie viel Platz echte Spiele sparen, hängt davon ab, ob und wie Entwickler die Werkzeuge einsetzen.",
-      "quelle": {
-        "name": "DirectX Developer Blog (Microsoft)",
-        "url": "https://devblogs.microsoft.com/directx/directstorage-1-4-and-the-game-asset-conditioning-library-1-2-are-now-available/"
-      },
-      "weitere_links": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/microsoft-directstorage-1-4-officially-launches-promising-smaller-pc-games-with-up-to-50-smaller-compressed-texture-assets/"
-        }
-      ],
-      "tags": [
-        "DirectStorage",
-        "Zstd",
-        "GACL",
-        "SSD",
-        "DirectX"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-02T20:54:29.588Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up on a wooden desk: a bare unbranded NVMe M.2 SSD resting next to an open small gaming PC case where part of an unbranded graphics card with two visible axial fans is visible, a few game discs without artwork in plain sleeves stacked aside, warm late-morning daylight, small terracotta accent from a pencil cup, documentary photo, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-02-directstorage-1-4-zstd.webp",
-        "ki_generiert": true
-      }
-    },
-    {
       "id": "2026-12-02-directx-shader-model-6-10-linalg",
       "datum": "2026-12-02T19:05:00+01:00",
       "label": "News",
@@ -607,160 +243,366 @@
       }
     },
     {
-      "id": "2026-11-25-gta6-softlock-kapitel-3",
-      "datum": "2026-11-25T19:32:00+01:00",
+      "id": "2026-12-02-steam-next-fest-februar-abgesagt",
+      "datum": "2026-12-02T17:07:00+01:00",
       "label": "News",
       "bereich": "games",
       "themen": [
-        "GTA 6"
+        "Steam",
+        "Valve"
       ],
-      "kategorie": "Spiele",
-      "titel": "GTA 6: Spieler melden Softlock in Kapitel 3, Wechsel von Lucia zu Jason bleibt gesperrt, Patch 01.002.002 hilft nicht",
-      "schlagzeile": "GTA 6: Softlock in Kapitel 3 stoppt die Story – das hilft vielleicht",
-      "kurz": "Mehrere GTA-6-Spieler hängen in Kapitel 3 fest, weil sich der Wechsel von Lucia zu Jason nicht mehr auswählen lässt. Laut Polygon tritt der Fehler nach der Mission „Missing Persons“ auf und blockiert die Story. Der Patch 01.002.002 hat das Problem offenbar nicht behoben.",
-      "zusammenfassung": "Ein Video des X-Nutzers SirGrotti zeigt, dass die Option zum Figurenwechsel dauerhaft ausgegraut ist. Weil der nächste Story-Abschnitt Jason braucht, geht es dann nicht weiter. Auf der Fan-Seite GTA6Bugs ist dieser Softlock laut Polygon der meistgesehene Eintrag. Als Lösung nennt Polygon, einen manuellen Spielstand von vor der Fahrt zum Lagerhaus in Port Gellhorn zu laden. Dann soll man mit Jason die Mission „Dealer's Choice“ spielen, bis der Wechsel wieder frei ist, und in einem neuen Slot speichern. Andere Spieler berichten von Erfolg mit einer weiteren Lucia- oder Duo-Mission oder einem Anruf bei Dunk. Diese Tipps funktionieren aber nicht bei allen. Rockstar hat sich laut Bericht noch nicht zu dem Fehler geäußert. Wer gerade in Kapitel 3 ist, sollte vorsorglich regelmäßig manuell in getrennten Slots speichern.",
-      "quelle": {
-        "name": "Polygon",
-        "url": "https://www.polygon.com/gta-6-soft-lock-bug-chapter-3-game-breaking/"
-      },
-      "weitere_links": [],
-      "tags": [
-        "GTA 6",
-        "Bug",
-        "Softlock",
-        "Rockstar"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-11-25T20:59:51.573Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. A late-night living room scene: a generic black game controller dropped on a coffee table next to a half-empty energy drink can without labels, a large TV in the background showing a frozen, out-of-focus sunny coastal city scene with palm trees, warm lamp light against cool TV glow, small olive accent from a cushion, documentary photo, no text, no logos, no people.",
-      "bild": {
-        "datei": "assets/img/news/2026-11-25-gta6-softlock-kapitel-3.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-11-25-ea-fc-27-motson-ki-stimme",
-      "datum": "2026-11-25T18:59:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "EA Sports FC",
-        "KI"
-      ],
-      "kategorie": "Spiele",
-      "titel": "EA Sports FC 27 holt den verstorbenen Kommentator John Motson per generativer KI zurück, Update am 26. November",
-      "schlagzeile": "EA Sports FC 27 holt verstorbenen Kommentator per KI zurück",
-      "kurz": "EA lässt in EA Sports FC 27 die Stimme des 2023 verstorbenen Fußballkommentators John Motson wieder auftreten. Dafür kombiniert EA alte Aufnahmen mit generativer KI, die Familie hat zugestimmt. Das Update soll am 26. November erscheinen.",
-      "zusammenfassung": "John Motson war von FIFA 96 bis FIFA 2005 die erste echte Kommentatorenstimme der Reihe. Laut Eurogamer und BBC nutzt EA bestehende Aufnahmen und ergänzt sie mit KI, weil es keine Aufnahmen zu neueren Spielern gibt. Senior Game Design Director Mat Prior sagte der BBC, ohne volle Zustimmung der Familie hätte man das Projekt nicht umgesetzt. EA habe die Familie für die Rechte an Stimme und Abbild bezahlt. Motsons Sohn Fred sagte, es bedeute ihm viel, die Stimme seines Vaters wieder im Spiel zu hören. Kritik kommt von der Initiative Save Our Voices Now. Ihr Gründer meint, KI-Klone sollten ohne ausdrückliche Zustimmung der betroffenen Person nicht erlaubt sein, auch nicht nach dem Tod. Generative KI ist in der Spielebranche ohnehin umstritten. In Japan hat eine Schauspielergewerkschaft kürzlich Regeln gegen das Nachbilden verstorbener Stimmen ohne Zustimmung vorgeschlagen. Das Motson-Update betrifft den englischen Kommentar.",
+      "kategorie": "Spiele-Stores",
+      "titel": "Valve sagt das Steam Next Fest im Februar ab, um es zu überarbeiten; Itch.io kündigt eigenes Spiele-Festival für Februar 2027 an",
+      "schlagzeile": "Valve sagt das Steam Next Fest ab – Itch.io springt sofort ein",
+      "kurz": "Valve streicht das Steam Next Fest im Februar und will das Demo-Festival in den kommenden Monaten verbessern. Hintergrund ist die Flut an eingereichten Spielen. Itch.io kündigte prompt ein eigenes Festival für Februar 2027 an.",
+      "zusammenfassung": "Valve begründet die Absage damit, dass Verbesserungen am Next Fest nicht rechtzeitig bis Februar fertig würden. Steam solle ein Ort bleiben, an dem Entwickler ihr Publikum und Spieler passende Spiele finden. Hintergrund ist laut Eurogamer und Golem die stark gestiegene Zahl an Einreichungen, die die Auffindbarkeit verschlechtert. Brancheninsider sehen laut Golem auch schnell mit generativer KI erstellte Spiele als Ursache, Indie-Publisher kritisieren die Absage. Itch.io kündigte kurz darauf ein eigenes Festival für neue Spiele im Februar 2027 an. Einreichungen sind bis 15. Februar möglich, Seiten ohne neue Inhalte oder massenhaft per KI erzeugte Seiten sollen entfernt werden. Wann das nächste Steam Next Fest stattfindet, hat Valve nicht gesagt.",
       "quelle": {
         "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/ea-sports-fc27-dead-commentator-ai"
+        "url": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled"
       },
       "weitere_links": [
         {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/ea-uses-ai-to-add-john-motson-back-in-ea-sports-fc-27/"
+          "name": "Golem.de",
+          "url": "https://www.golem.de/news/gaming-indiepublisher-kritisieren-valve-nach-absage-des-steam-next-fest-2612-215933.html"
         }
       ],
       "tags": [
-        "EA Sports FC 27",
-        "John Motson",
-        "KI",
-        "Kommentar"
+        "Steam",
+        "Next Fest",
+        "Valve",
+        "Itch.io",
+        "Indie"
       ],
       "approved": true,
       "freigabe": {
         "status": "freigegeben",
         "von": "M-TEC",
-        "am": "2026-11-25T20:59:51.287Z"
+        "am": "2026-12-02T20:54:29.588Z"
       },
       "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. An empty commentator booth high above a floodlit football stadium at dusk: a vintage ribbon microphone and a modern headset resting on a wooden desk next to blank notes, the pitch blurred far below, warm golden booth light against the cool blue evening sky, small terracotta accent from a scarf over the chair, documentary photo, no text, no logos, no people.",
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. A cozy indie developer's room in warm afternoon light: a desktop PC monitor showing a blurred unreadable grid of colourful game thumbnails, a game controller without logos and a small stack of sticky notes without writing on the desk, a window with soft autumn light, small terracotta accent from a mug, documentary photo, no text, no logos.",
       "bild": {
-        "datei": "assets/img/news/2026-11-25-ea-fc-27-motson-ki-stimme.webp",
+        "datei": "assets/img/news/2026-12-02-steam-next-fest-februar-abgesagt.webp",
         "ki_generiert": true
       }
     },
     {
-      "id": "2026-11-25-silksong-sea-of-sorrow-cherry-time",
-      "datum": "2026-11-25T18:58:00+01:00",
+      "id": "2026-12-02-zen6-6-ghz-chiplet-kurven-leak",
+      "datum": "2026-12-02T16:07:00+01:00",
+      "label": "Leak",
+      "bereich": "hardware",
+      "themen": [
+        "AMD",
+        "CPU",
+        "Zen 6"
+      ],
+      "kategorie": "Prozessoren",
+      "zuverlaessigkeit": {
+        "stufe": "mittel-niedrig",
+        "begruendung": "6-GHz-Angabe beruht auf einem einzeiligen Chiphell-Post (Zhang Zhonghao); 1usmus widersprach dem schon im November. Die Tuning-Details stammen von 1usmus (HYDRA-Entwickler) aus Firmware-/Telemetrievergleichen. Berichtet von TechPowerUp und Wccftech, AMD hat nichts bestätigt."
+      },
+      "ursprungsquelle": "Zhang Zhonghao (Chiphell); 1usmus",
+      "titel": "Leaks zu AMD Zen 6 (Olympic Ridge): Chiphell-Leaker spricht von über 6 GHz, 1usmus beschreibt getrennte Spannungskurven pro Chiplet",
+      "schlagzeile": "Leak: Knackt Zen 6 die 6 GHz – mit eigener Spannungskurve je Chiplet?",
+      "kurz": "Ein Chiphell-Leaker behauptet, AMDs Zen-6-Desktop-CPUs Olympic Ridge würden über 6 GHz takten. Ein anderer bekannter Insider hatte genau das zuvor bestritten. Der Ryzen-Tuning-Entwickler 1usmus beschreibt zudem neue Übertaktungsfunktionen, etwa eigene Spannungskurven pro Chiplet.",
+      "zusammenfassung": "Seit Zen 4 enden AMDs Desktop-Ryzen bei 5,7 GHz. Der Chiphell-Nutzer Zhang Zhonghao schrieb nun nur 'Olympic Ridge has 6+', was als Boost-Takt über 6 GHz gedeutet wird. Er hatte zuvor behauptet, AMD fertige Olympic Ridge in TSMCs taktfreudigem N2X-Prozess. Der Ryzen-Tuning-Entwickler 1usmus hatte im November beide Aussagen als falsch bezeichnet, die Insider widersprechen sich also direkt. Unabhängig davon hat 1usmus Details zu den Tuning-Funktionen veröffentlicht, die er aus Firmware- und Telemetriedaten ableitet. Statt einer gemeinsamen Curve-Shaper-Tabelle wie bei Ryzen 9000 soll es bis zu fünf getrennte Tabellen geben, etwa je CCD und für verschiedene Kerntypen. Dazu sollen eigene Boost- und Leistungsgrenzen, ein eigenes PBO-Limit für die NPU und FCLK-Übertaktung im laufenden Betrieb kommen. Bis zum Start dürfte es noch Monate dauern, der Chiphell-Leaker erwartet erste Werbung für Zen 6 zur CES Anfang Januar. Alle Angaben sind unbestätigt.",
+      "quelle": {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/355421/amd-zen-6-olympic-ridge-cpus-could-clear-6-ghz"
+      },
+      "weitere_links": [
+        {
+          "name": "Wccftech (1usmus-Details)",
+          "url": "https://wccftech.com/amd-zen-6-reportedly-brings-a-separate-voltage-curve-for-each-chiplet/"
+        },
+        {
+          "name": "TechPowerUp (Chiplet-Undervolting)",
+          "url": "https://www.techpowerup.com/355424/amd-zen-6-could-let-you-undervolt-each-ryzen-chiplet-separately"
+        }
+      ],
+      "tags": [
+        "AMD",
+        "Zen 6",
+        "Olympic Ridge",
+        "Ryzen",
+        "Leak"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-02T20:54:29.588Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. An overclocker's desk in warm afternoon window light: an unbranded desktop processor with a blank heatspreader seated in a socket on a bare unbranded motherboard on an open test bench, a large tower air cooler set aside, a digital multimeter with a blank unreadable display and probe leads, small dusty teal accent from a fabric pouch, documentary photo, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-02-zen6-6-ghz-chiplet-kurven-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-02-state-of-decay-3-early-access",
+      "datum": "2026-12-02T16:00:00+01:00",
       "label": "News",
       "bereich": "games",
       "themen": [
-        "Hollow Knight"
+        "State of Decay 3",
+        "Xbox"
       ],
       "kategorie": "Spiele",
-      "titel": "Team Cherry kündigt Showcase „Cherry Time“ für 27. November an, mit Update zum Silksong-DLC Sea of Sorrow",
-      "schlagzeile": "Silksong-DLC: Team Cherry kündigt für Freitag ein Update an",
-      "kurz": "Team Cherry zeigt am Freitag, 27. November, eine Präsentation namens „Cherry Time“. Versprochen werden mehrere Ankündigungen und ein Update zum kostenlosen Silksong-DLC Sea of Sorrow. Was genau kommt, sagt das Studio nicht.",
-      "zusammenfassung": "Angekündigt hat Team Cherry die Show auf X mit den Worten, es gebe „eine Menge spannender Ankündigungen“ und ein Update zu Sea of Sorrow. Für den DLC gilt bisher ein Zeitfenster im Jahr 2026. Laut VGC spekulieren Fans von einem Überraschungsstart bis zu einer Verschiebung ins Jahr 2027. Möglich wäre auch ein Termin im Dezember. Sea of Sorrow soll für alle Besitzer von Hollow Knight: Silksong kostenlos erscheinen und neue Gebiete und Bosse bringen. Silksong selbst kam im September 2025 auf den Markt. Ob Team Cherry auch ein neues Spiel zeigt, ist offen. Die genaue Uhrzeit nennt VGC nicht, die Premiere soll auf YouTube laufen.",
+      "titel": "State of Decay 3: Undead Labs findet mit Secret Mode einen neuen Publisher, Early Access startet am 2. März 2027 auf PC",
+      "schlagzeile": "State of Decay 3 überlebt die Xbox-Trennung: Early Access ab 2. März",
+      "kurz": "Das Zombie-Survival-Spiel State of Decay 3 hat nach der Trennung von Xbox einen neuen Publisher: Secret Mode. Am 2. März 2027 startet der Early Access auf Steam und im PC Gaming Preview. Die fertige Version soll später auch für PS5 und Xbox Series X|S erscheinen.",
+      "zusammenfassung": "Entwickler Undead Labs war eines von fünf Studios, von denen sich Microsoft im Zuge des Xbox-Umbaus getrennt hat, damit hing State of Decay 3 in der Luft. Nun übernimmt der britische Publisher Secret Mode die Veröffentlichung, Undead Labs bleibt ein unabhängiges Studio. Der Early Access beginnt am 2. März 2027 auf Steam und im PC Gaming Preview. Während dieser Phase soll es regelmäßige Updates geben, einen Termin für Version 1.0 gibt es noch nicht. Die fertige Fassung soll dann auch auf PS5 und Xbox Series X|S erscheinen und Koop für ein bis vier Spieler bieten. Zur Ankündigung gab es einen neuen Trailer und Screenshots.",
       "quelle": {
-        "name": "Video Games Chronicle (VGC)",
-        "url": "https://www.videogameschronicle.com/news/team-cherry-will-share-an-update-on-silksongs-dlc-on-november-27/"
+        "name": "IGN",
+        "url": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced"
       },
       "weitere_links": [
         {
           "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/hollow-knight-silksong-dlc-livestream-sea-of-sorrows-update"
+          "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
         }
       ],
       "tags": [
-        "Hollow Knight: Silksong",
-        "Sea of Sorrow",
-        "Team Cherry",
-        "DLC"
+        "State of Decay 3",
+        "Undead Labs",
+        "Secret Mode",
+        "Early Access"
       ],
       "approved": true,
       "freigabe": {
         "status": "freigegeben",
         "von": "M-TEC",
-        "am": "2026-11-25T20:59:51.428Z"
+        "am": "2026-12-02T20:54:29.588Z"
       },
       "ki_unterstuetzt": true,
-      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. An original small masked insect-like wanderer with a thin needle sword standing on a wet rock at the edge of a vast underground sea cave, glowing pale-teal bioluminescent coral, warm lantern light from a distant shipwreck, dramatic low camera angle, painterly cinematic illustration, original design not resembling any known game character, no text, no logos.",
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original cinematic survival scene: a small group of original adult survivors in worn practical outdoor gear barricading a rural farmhouse at golden hour, one crouching behind a pickup truck bed with a plausible hunting rifle, dust in the warm low sun, shadowy shambling figures far in the hazy background fields, strong diagonal composition, low camera, non-graphic, no logos, no text.",
       "bild": {
-        "datei": "assets/img/news/2026-11-25-silksong-sea-of-sorrow-cherry-time.webp",
+        "datei": "assets/img/news/2026-12-02-state-of-decay-3-early-access.webp",
         "ki_generiert": true
       }
     },
     {
-      "id": "2026-11-25-diablo-4-season-16-inhalte-bleiben",
-      "datum": "2026-11-25T18:29:00+01:00",
+      "id": "2026-12-02-usb2shell-linux-root-luecke",
+      "datum": "2026-12-02T13:10:00+01:00",
       "label": "News",
-      "bereich": "games",
+      "bereich": "software",
       "themen": [
-        "Diablo 4"
+        "Linux",
+        "Sicherheit"
       ],
-      "kategorie": "Spiele",
-      "titel": "Diablo 4: Season 16 startet am 1. Dezember, beliebte Inhalte aus Season 15 wie Alt-Tristram und Deckard Cain bleiben dauerhaft",
-      "schlagzeile": "Diablo 4 bricht mit der Regel: Beliebte Season-Inhalte bleiben dauerhaft",
-      "kurz": "Blizzard behält in Diablo 4 erstmals viele Inhalte einer Saison dauerhaft im Spiel. Aus der Jubiläumssaison 15 bleiben unter anderem Alt-Tristram und Deckard Cain. Season 16 „Tyrael's Gambit“ startet am 1. Dezember.",
-      "zusammenfassung": "Normalerweise verschwinden saisonale Inhalte in Diablo 4 am Ende einer Season. Die Saison 15 zum 30. Jubiläum der Reihe mit vielen Anspielungen auf Diablo 2 kam laut Polygon aber so gut an, dass Blizzard Teile davon behält. Dazu gehören die Nachbildung von Alt-Tristram und Deckard Cain, dessen Bücher über ein Podest in der Stadt erreichbar sind. Der Kampf gegen die Großen Übel lässt sich künftig als normaler Lair-Boss beschwören. Die Capstone-Dungeons der Saison wandern auf Qual 10 und höher. Die Waking-Nightmares-Dungeons bleiben über spezielle Schlüssel erreichbar. Auch einige Legacy-Unikate wie Annihilus und der Hellfire-Torch-Charm bleiben im Spiel. Season 16 setzt die Geschichte um den Todeskult Úllo Sar fort und bringt neue Gegenstände und Kämpfe. Blizzard betont, Diablo 4 weiter zu unterstützen, obwohl Diablo 5 angekündigt ist.",
+      "kategorie": "Sicherheitslücken",
+      "titel": "USB2SHELL (CVE-2026-98232): Lücke im SCSI-Core des Linux-Kernels ab 6.5 erlaubt Root-Rechte per manipuliertem USB-Gerät, Patches sind verfügbar",
+      "schlagzeile": "USB2SHELL: Präparierter USB-Stick macht Angreifer unter Linux zu Root",
+      "kurz": "Eine Lücke im Linux-Kernel ab Version 6.5 lässt sich mit manipulierter USB-Hardware ausnutzen, um Root-Rechte zu bekommen. Kurzer Zugang zu einem USB-Port reicht. Korrigierte Kernel werden bereits verteilt.",
+      "zusammenfassung": "Die Schwachstelle mit dem Namen USB2SHELL steckt laut heise in der Funktion scsi_cdl_enable() im SCSI-Core: Eine fehlende Längenprüfung führt zu einem Unterlauf und Zugriffen außerhalb eines 64-Byte-Puffers auf dem Stack. Ein präpariertes Gerät kann so schon beim automatischen Erkennen, noch vor dem Einbinden oder einer Anmeldung, die Grundlage legen, dass der Kernel beim Abziehen einen Befehl als root ausführt. Dabei lassen sich laut den Forschern sogar KASLR und das NX-Bit aushebeln. Red Hat stuft die Lücke CVE-2026-98232 mit CVSS 8.4 als wichtig ein, Ubuntu mit 5.4 als mittel. Entdeckt wurde der Fehler zuerst von einem automatischen KI-Code-Review, Forscher von Drivesec bauten daraus einen funktionierenden Exploit für einen Debian-Kernel. Betroffen sind Kernel ab 6.5, auf Android-Geräten bleibt es laut den Forschern bei einem Datenleck. Behoben ist der Fehler unter anderem in 6.6.158, 6.12.112, 6.18.54, 7.2.8 und 7.3, Nutzer sollten die Kernel-Updates ihrer Distribution einspielen.",
       "quelle": {
-        "name": "Polygon",
-        "url": "https://www.polygon.com/diablo-4-season-16-changes-season-15-content/"
+        "name": "heise online",
+        "url": "https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html"
       },
       "weitere_links": [],
       "tags": [
-        "Diablo 4",
-        "Season 16",
-        "Blizzard"
+        "Linux",
+        "Kernel",
+        "Sicherheitslücke",
+        "USB",
+        "CVE-2026-98232"
       ],
       "approved": true,
       "freigabe": {
         "status": "freigegeben",
         "von": "M-TEC",
-        "am": "2026-11-25T20:59:51.708Z"
+        "am": "2026-12-02T20:54:29.588Z"
       },
       "ki_unterstuetzt": true,
-      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. An original dark-fantasy village at dusk with a crumbling stone chapel and a ruined well, an elderly original scholar figure in a hooded robe holding a heavy old book by warm torchlight, an original armored adventurer with a sword arriving down a muddy path, ominous red sky glow on the horizon, low dramatic camera angle, painterly cinematic illustration, original designs, no text, no logos.",
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning office light: an unbranded USB stick with a small exposed circuit board plugged into the side port of an open unbranded laptop, the screen showing a blurred unreadable terminal window, a small screwdriver and a loupe beside it on a wooden desk, small dusty teal accent from a notebook cover, documentary photo, no text, no logos.",
       "bild": {
-        "datei": "assets/img/news/2026-11-25-diablo-4-season-16-inhalte-bleiben.webp",
+        "datei": "assets/img/news/2026-12-02-usb2shell-linux-root-luecke.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-02-arkane-lyon-kaeufer-blade-leak",
+      "datum": "2026-12-02T12:35:00+01:00",
+      "label": "Leak",
+      "bereich": "games",
+      "themen": [
+        "Xbox",
+        "Arkane",
+        "Marvel's Blade"
+      ],
+      "kategorie": "Spiele",
+      "zuverlaessigkeit": {
+        "stufe": "mittel-hoch",
+        "begruendung": "Bericht von The Verge unter Berufung auf mit Xbox-Plänen vertraute Quellen, aufgegriffen von Eurogamer und PC Gamer. Microsoft hat nichts bestätigt, der Deal ist laut Bericht noch nicht unterschrieben, der Käufer wird nicht genannt."
+      },
+      "ursprungsquelle": "The Verge",
+      "titel": "Bericht: Microsoft soll sich für einen Käufer von Arkane Lyon entschieden haben; Marvel's Blade soll fertig werden und 2028 zum Start im Game Pass erscheinen",
+      "schlagzeile": "Leak: Xbox soll Käufer für Arkane gefunden haben – Blade kommt 2028?",
+      "kurz": "Microsoft soll kurz davor sein, das Dishonored-Studio Arkane Lyon zu verkaufen. Laut The Verge darf das Studio Marvel's Blade fertigstellen, das Spiel soll 2028 direkt im Game Pass erscheinen. Wer der Käufer ist, ist nicht bekannt, unterschrieben ist noch nichts.",
+      "zusammenfassung": "Arkane Lyon ist seit fast fünf Monaten in einer Konsultationsphase, die Teil des großen Xbox-Umbaus mit tausenden gestrichenen Stellen ist. Laut The Verge hat sich Microsoft nun für einen Käufer entschieden, Eurogamer und PC Gamer greifen den Bericht auf. Der Deal soll es Arkane erlauben, Marvel's Blade fertigzustellen und zum Start im Xbox Game Pass zu veröffentlichen, allerdings nicht wie einst erwartet 2026, sondern 2028. Ein Management-Buyout unter Studioleiter Dinga Bakaba und angebliches Interesse von Ubisoft soll Microsoft abgelehnt haben. Wer stattdessen kauft, nennt der Bericht nicht. Die Konsultationsphase wurde zuletzt verlängert, um 217 Arbeitsplätze zu retten, und läuft noch im Dezember aus. Bis dahin kann der Deal noch platzen, Microsoft hat nichts bestätigt.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade"
+      },
+      "weitere_links": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
+        }
+      ],
+      "tags": [
+        "Arkane Lyon",
+        "Xbox",
+        "Marvel's Blade",
+        "Game Pass",
+        "Leak"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-02T20:54:29.588Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original cinematic gothic action scene: an original adult vampire hunter in a long dark weathered coat, face mostly in shadow, leaping down a rain-slick old European stone stairway at dusk with a plausible short blade, warm lantern light against cool blue twilight, strong diagonal low-angle composition, motion and spray, non-graphic, not resembling any known character, no logos, no text.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-02-arkane-lyon-kaeufer-blade-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-02-radeon-software-linux-26-17-hdmi-2-1",
+      "datum": "2026-12-02T12:20:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Linux",
+        "AMD",
+        "Treiber"
+      ],
+      "kategorie": "Treiber",
+      "titel": "AMD Radeon Software for Linux 26.17 bringt HDMI 2.1 für Enterprise-Distributionen wie RHEL und Ubuntu LTS, dazu RHEL 10.3 und 9.9",
+      "schlagzeile": "AMD-Treiberpaket für Linux kann jetzt HDMI 2.1 – auch auf älteren Kernels",
+      "kurz": "AMDs Treiberpaket Radeon Software for Linux 26.17 unterstützt jetzt HDMI 2.1. Davon profitieren vor allem Nutzer von Red Hat Enterprise Linux oder Ubuntu LTS mit älteren Kernels. Das Update erschien bereits am 18. November, fiel aber erst jetzt auf.",
+      "zusammenfassung": "Die meisten Linux-Nutzer verwenden den AMD-Grafiktreiber aus Kernel und Mesa ihrer Distribution. Für Enterprise-Distributionen bietet AMD zusätzlich das Paket Radeon Software for Linux an, mit aktuellen Kernel-Modulen und Mesa-Versionen. Version 26.17 bringt nun HDMI 2.1 mit hohen Auflösungen, hohen Bildraten und FreeSync/VRR auch auf Systeme mit älterem Kernel. Der aktuelle Linux-Kernel kann das bereits, etwa auch SteamOS bekam HDMI 2.1 für AMD erst kürzlich in einer Vorschau. Neu sind außerdem Unterstützung für RHEL 10.3 und 9.9, geringerer Stromverbrauch im Leerlauf mit Monitor, mehr Video-Overlay-Ebenen und die Anzeige von GDDR7-Speicher. Phoronix ist eher zufällig auf das Update gestoßen, AMD hatte es ohne Ankündigung am 18. November veröffentlicht.",
+      "quelle": {
+        "name": "Phoronix",
+        "url": "https://www.phoronix.com/news/Radeon-Software-Linux-26.17"
+      },
+      "weitere_links": [],
+      "tags": [
+        "AMD",
+        "Linux",
+        "HDMI 2.1",
+        "Radeon",
+        "Treiber"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-02T20:54:29.588Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. A living-room PC setup in warm evening lamp light: a compact unbranded gaming PC with a side window revealing an unbranded graphics card with two visible axial fans, a thick HDMI cable plugged into its rear connected to a large TV showing a blurred colourful image, small olive accent from a cushion, documentary photo, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-02-radeon-software-linux-26-17-hdmi-2-1.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-02-rtx-60-rubin-zeitplan-leak",
+      "datum": "2026-12-01T21:41:00+01:00",
+      "label": "Leak",
+      "bereich": "hardware",
+      "themen": [
+        "Nvidia",
+        "GPU",
+        "RTX 60"
+      ],
+      "kategorie": "Grafikkarten",
+      "zuverlaessigkeit": {
+        "stufe": "mittel",
+        "begruendung": "kopite7kimi gilt bei Nvidia als treffsicher, seine Aussage ist aber vage ('optimistisch', 'es gibt jetzt Zeitpläne'). Die Chip-Zuordnung GR202 bis GR206 ist Deutung von TechPowerUp und 3DCenter, nicht vom Leaker bestätigt. Nvidia äußert sich nicht."
+      },
+      "ursprungsquelle": "kopite7kimi auf X",
+      "titel": "Leak: Laut kopite7kimi gibt es für die GeForce RTX 60 (Rubin) inzwischen Zeitpläne; vermutet werden die Chips GR202, GR203, GR204 und GR206",
+      "schlagzeile": "Leak: Hat Nvidia jetzt doch einen Fahrplan für die RTX 60?",
+      "kurz": "Der Nvidia-Leaker kopite7kimi schreibt, man könne bei Rubin-Grafikkarten wieder 'optimistisch' sein, es gebe nun Zeitpläne. Kurz darauf postete er nur die Ziffern 2, 3, 4 und 6, gedeutet als vier GPU-Chips. Einen Termin nennt er nicht.",
+      "zusammenfassung": "Bisher hieß es, die RTX-60-Serie mit Rubin-Architektur komme nicht vor 2028, diesen Zeitraum hatte kopite7kimi selbst ins Spiel gebracht. Nun schrieb er auf X, es gebe 'jetzt einige Zeitpläne'. In einem weiteren Post standen nur die Ziffern '2 3 4 6'. TechPowerUp und 3DCenter deuten das als Chips GR202, GR203, GR204 und GR206, also ohne Gegenstücke zu GB205 und GB207 aus RTX 5070 und RTX 5050, zumindest zum Start. Das ist aber Interpretation, der Leaker hat es nicht bestätigt. Beim Termin sind sich Leaker uneinig, genannt werden Ende 2027 oder 2028. Zuletzt hatte ein Bericht über gekürzte RTX-50-Lieferungen auch eine Verschiebung der RTX 60 wegen KI-Boom und Speicherknappheit ins Spiel gebracht. Konkrete Daten, Preise oder Leistungswerte gibt es nicht.",
+      "quelle": {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/355378/nvidia-rtx-60-rubin-plans-reportedly-take-shape"
+      },
+      "weitere_links": [
+        {
+          "name": "3DCenter auf X (Chip-Liste)",
+          "url": "https://x.com/3DCenter_org/status/2127855503338573909"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "RTX 60",
+        "Rubin",
+        "Leak"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-02T20:54:29.588Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. A tech journalist's desk at dusk: an unbranded high-end graphics card with two visible axial fans lying in its open plain cardboard box, a desk calendar with blank unreadable pages beside it, warm desk-lamp light against cool blue evening window light, small terracotta accent from a mug, documentary photo, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-02-rtx-60-rubin-zeitplan-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-02-directstorage-1-4-zstd",
+      "datum": "2026-12-01T18:04:00+01:00",
+      "label": "News",
+      "bereich": "hardware",
+      "themen": [
+        "DirectX",
+        "DirectStorage",
+        "GPU-API"
+      ],
+      "kategorie": "Grafik-APIs",
+      "titel": "Microsoft veröffentlicht DirectStorage 1.4 mit Zstd-Dekompression auf CPU oder GPU und die Game Asset Conditioning Library 1.2 für kleinere Spieltexturen",
+      "schlagzeile": "DirectStorage 1.4 ist fertig: Spiele sollen deutlich weniger Platz brauchen",
+      "kurz": "Microsoft hat DirectStorage 1.4 und die Game Asset Conditioning Library 1.2 aus der Vorschau entlassen. Neu ist Zstd als Kompressionsformat, entpackt wird auf der GPU oder der CPU. Texturen sollen damit laut Microsoft um bis zu 50 Prozent kleiner werden.",
+      "zusammenfassung": "Microsoft hat am 1. Dezember DirectStorage 1.4 und die Game Asset Conditioning Library (GACL) 1.2 veröffentlicht, beide waren seit März beziehungsweise Juni als Vorschau verfügbar. DirectStorage unterstützt neben GDeflate jetzt auch das offene Kompressionsformat Zstd. Entpackt wird per Compute-Shader auf DirectX-12-GPUs oder auf Wunsch auf der CPU, wenn die Grafikkarte fürs Rendern frei bleiben soll. GDeflate entpackt laut Microsoft weiterhin mit geringerer Latenz, Zstd macht Spieldaten aber kleiner, vor allem zusammen mit GACL. GACL bereitet Texturen schon beim Erstellen des Spiels so vor, dass sie sich besser komprimieren lassen. Das verlustfreie Umsortieren spart laut Microsoft bis zu weitere 10 Prozent, ein verlustbehaftetes, einstellbares Verfahren bis zu 50 Prozent bei einer Bildqualität von mindestens 40 dB PSNR. Eine dritte, KI-gestützte Methode ist noch experimentell. Wie viel Platz echte Spiele sparen, hängt davon ab, ob und wie Entwickler die Werkzeuge einsetzen.",
+      "quelle": {
+        "name": "DirectX Developer Blog (Microsoft)",
+        "url": "https://devblogs.microsoft.com/directx/directstorage-1-4-and-the-game-asset-conditioning-library-1-2-are-now-available/"
+      },
+      "weitere_links": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/microsoft-directstorage-1-4-officially-launches-promising-smaller-pc-games-with-up-to-50-smaller-compressed-texture-assets/"
+        }
+      ],
+      "tags": [
+        "DirectStorage",
+        "Zstd",
+        "GACL",
+        "SSD",
+        "DirectX"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-02T20:54:29.588Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up on a wooden desk: a bare unbranded NVMe M.2 SSD resting next to an open small gaming PC case where part of an unbranded graphics card with two visible axial fans is visible, a few game discs without artwork in plain sleeves stacked aside, warm late-morning daylight, small terracotta accent from a pencil cup, documentary photo, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-02-directstorage-1-4-zstd.webp",
         "ki_generiert": true
       }
     }
