@@ -7,6 +7,514 @@
   },
   "eintraege": [
     {
+      "id": "2026-12-03-windows11-firewire-usb-treiber-abgekuendigt",
+      "datum": "2026-12-03T11:06:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Windows"
+      ],
+      "kategorie": "Windows",
+      "titel": "Microsoft kündigt in Windows 11 mehrere alte I/O-Treiber ab: FireWire-Stack (IEEE 1394), EHCI/OHCI/UHCI, USB-C-TCPCI-Erweiterung und SerCx v1",
+      "schlagzeile": "Windows 11 verabschiedet sich langsam von FireWire und alten USB-Treibern",
+      "kurz": "Microsoft hat mehrere alte Treiber in Windows 11 als veraltet eingestuft, darunter den FireWire-Stack und die Treiber für alte USB-1.x- und USB-2.0-Controller. Noch funktioniert alles weiter, ein Entfernungsdatum gibt es nicht. Für alte Hardware kann das später relevant werden.",
+      "zusammenfassung": "Microsoft hat diese Woche eine Reihe von Ein- und Ausgabe-Komponenten in Windows 11 abgekündigt. Dazu gehört der Treiberstapel für IEEE 1394, besser bekannt als FireWire oder i.LINK, der früher für DV-Camcorder, externe Laufwerke und Audio-Interfaces verbreitet war. Ebenfalls abgekündigt sind die alten Host-Controller-Treiber EHCI, OHCI und UHCI für USB 2.0 und USB 1.x. Moderne PCs nutzen laut Neowin xHCI-Controller, die auch alte USB-Geräte bedienen; normale USB-Geräte sind deshalb nicht betroffen. Dazu kommen die USB-C-Erweiterung TCPCI (UcmTcpciCx.sys), der ChipIdea-USB-Function-Treiber und Version 1 des Serial Framework (SerCx). Abkündigung heißt: Die Teile werden nicht weiterentwickelt, funktionieren aber vorerst weiter, ein Entfernungsdatum hat Microsoft nicht genannt. Wer alte FireWire-Karten oder sehr alte Mainboards mit reinen USB-2.0-Controllern nutzt, sollte das im Blick behalten.",
+      "quelle": {
+        "name": "Neowin",
+        "url": "https://www.neowin.net/news/microsoft-hints-windows-11-to-lose-many-usb-components-apple-firewire-and-more/"
+      },
+      "weitere_links": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Windows-Probleme-nach-Update-alte-USB-und-FireWire-Treiber-fliegen-raus-11547304.html"
+        }
+      ],
+      "tags": [
+        "Windows 11",
+        "FireWire",
+        "USB",
+        "Treiber",
+        "Abkündigung"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning window light: an old unbranded FireWire expansion card and a vintage tape camcorder without logos lying on a wooden desk next to a modern laptop, a coiled old cable with a small rectangular plug, a few dusty USB sticks, small terracotta accent from a pencil cup, documentary photo, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-windows11-firewire-usb-treiber-abgekuendigt.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-linux-netfilter-ipv6-luecke-21-jahre",
+      "datum": "2026-12-03T20:21:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Linux",
+        "Sicherheit"
+      ],
+      "kategorie": "Sicherheitslücken",
+      "titel": "Kritische Netfilter-Lücke CVE-2026-139281 im Linux-Kernel seit 2.6.15: Präparierte IPv6-Fragmente können Firewall-Regeln umgehen, Kernel-Patches verfügbar",
+      "schlagzeile": "21 Jahre alte Linux-Lücke: Manipulierte IPv6-Pakete umgehen die Firewall",
+      "kurz": "Eine fast 21 Jahre alte Lücke in der Verbindungsverfolgung von Netfilter lässt Angreifer per manipulierten IPv6-Paketen Firewall-Regeln umgehen. Red Hat stuft sie mit CVSS 9.1 als kritisch ein. Korrigierte Kernel gibt es, Distributionen ziehen nach.",
+      "zusammenfassung": "Die Schwachstelle CVE-2026-139281 steckt im Connection-Tracking-Teil (conntrack) von Netfilter, auf dem viele Linux-Firewalls aufbauen. Laut Red Hat lassen sich mit IPv6-Fragmenten mit langen Erweiterungs-Headern eine Offset-Berechnung zum Überlaufen bringen. Dadurch ordnet conntrack Datenverkehr falsch zu: Ein Paket kann zum Beispiel als DNS-Verkehr auf Port 53 gelten, landet aber auf einem anderen, eigentlich gesperrten Port. Eingeführt wurde der Fehler mit Kernel 2.6.15 im Januar 2006, entdeckt hat ihn ein Forscher der französischen Behörde ANSSI. Red Hat bewertet die Lücke mit CVSS 9.1 als kritisch, Canonical mit 6.9 als mittel; Debian 12 und 13 gelten als betroffen. Behoben ist sie in den Kerneln 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 und 7.4-rc1. Bis Updates kommen, empfiehlt Red Hat, IPv6 auf Systemen abzuschalten, die es nicht brauchen.",
+      "quelle": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+      },
+      "weitere_links": [],
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Netfilter",
+        "IPv6",
+        "CVE-2026-139281",
+        "Firewall"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo in warm late-morning light: a small home-lab rack shelf with an unbranded mini server, a network switch with patch cables in muted colours and blinking status lights, a laptop in front showing a blurred unreadable terminal, a coffee mug, small olive accent from a cable tie bundle, no text, no logos, no faces.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-linux-netfilter-ipv6-luecke-21-jahre.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-windows11-bootschleife-pxhlpa64",
+      "datum": "2026-12-03T08:25:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Windows"
+      ],
+      "kategorie": "Windows",
+      "titel": "Microsoft bestätigt: Windows-11-Updates seit Oktober können mit Speicherintegrität und altem Treiber PxHlpa64.sys eine Neustart- bzw. Wiederherstellungsschleife auslösen",
+      "schlagzeile": "Windows 11 startet nicht mehr? Ein alter Brenner-Treiber kann schuld sein",
+      "kurz": "Microsoft bestätigt Startprobleme nach Windows-11-Updates seit Ende Oktober. Betroffen sind PCs mit alten Versionen des Treibers PxHlpa64.sys, der mit der inzwischen standardmäßig aktiven Speicherintegrität nicht mehr lädt. Microsoft nennt einen Workaround und arbeitet an einer Lösung.",
+      "zusammenfassung": "Mit dem optionalen Update KB5127936 von Ende Oktober hat Microsoft die Speicherintegrität (HVCI) in Windows 11 standardmäßig eingeschaltet. Auf manchen PCs kollidiert das mit dem Treiber PxHlpa64.sys in Version 3.1.16 oder älter. Die Geräte starten dann wiederholt neu oder landen in der Windows-Wiederherstellung. Der Treiber stammt von Corel und gehört zu älterer Brenn- und Multimedia-Software, laut Neowin teils auch zu älteren Photoshop- und Premiere-Elements-Versionen; er kann auch auf PCs ohne optisches Laufwerk liegen. Microsoft rät, vor weiteren Updates die Version unter C:\\Windows\\System32\\drivers zu prüfen und die zugehörige Software zu aktualisieren oder zu deinstallieren. Wer schon in der Schleife steckt, kann den Treiber über die Eingabeaufforderung der Wiederherstellungsumgebung umbenennen; bei BitLocker wird dafür eventuell der Wiederherstellungsschlüssel benötigt. Microsoft arbeitet an einer Korrektur, die in den kommenden Tagen kommen soll.",
+      "quelle": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+      },
+      "weitere_links": [
+        {
+          "name": "Neowin",
+          "url": "https://www.neowin.net/news/kb5127936-microsoft-admits-default-windows-11-memory-integrity-causing-recovery-boot-loop/"
+        }
+      ],
+      "tags": [
+        "Windows 11",
+        "KB5127936",
+        "Speicherintegrität",
+        "HVCI",
+        "Bootschleife"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo in warm late-morning window light: an unbranded desktop PC monitor on a wooden desk showing a blurred unreadable blue recovery screen, a hand resting next to the keyboard, a USB recovery stick and an old blank DVD in a paper sleeve beside it, a cup of coffee, small dusty teal accent from a notebook, no text, no logos, no faces.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-windows11-bootschleife-pxhlpa64.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-adrenalin-26-12-1-ssd-fix-polaris-vega",
+      "datum": "2026-12-03T17:00:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Treiber",
+        "AMD",
+        "GPU"
+      ],
+      "kategorie": "Treiber",
+      "titel": "AMD Adrenalin 26.12.1 behebt den SSD-Schreibfehler jetzt auch für Radeon RX 400, RX 500, RX Vega, Radeon VII und Radeon Pro Duo",
+      "schlagzeile": "Radeon RX 480 bis Radeon VII: AMD stoppt die SSD-Schreibflut jetzt auch hier",
+      "kurz": "AMD hat mit Adrenalin 26.12.1 einen eigenen Treiber für Polaris- und Vega-Grafikkarten veröffentlicht. Er behebt die unnötigen Schreibvorgänge auf das Systemlaufwerk im Leerlauf und beim Verschieben von Fenstern. Für neuere Radeons gelten weiterhin 26.11.1 und 26.11.2.",
+      "zusammenfassung": "Der Treiber Adrenalin 26.12.1 ist nur für ältere Radeon-Karten gedacht: RX 400, RX 500 und 500X, RX Vega, Radeon VII und Radeon Pro Duo, dazu Notebook-Chips der Radeon-600-Serie. Laut den Release Notes, die ComputerBase und TechPowerUp zitieren, behebt er genau zwei Fehler: übermäßige Schreibvorgänge auf das Systemlaufwerk im Leerlauf und beim Verschieben oder Ändern der Größe von Fenstern. Für RX 7000 und RX 9000 kam die Korrektur bereits mit Adrenalin 26.11.1, für RX 5000 und RX 6000 mit 26.11.2. Damit sind jetzt auch Karten versorgt, die teils schon über zehn Jahre alt sind; die Radeon RX 480 erschien im Juni 2016. Weitere Neuerungen oder Fehlerbehebungen enthält der Treiber laut AMD nicht. Wer eine dieser Karten nutzt, gerade auch im Gebrauchtmarkt beliebte RX 570, RX 580 oder Vega 56, sollte das Update einspielen, um die SSD zu schonen.",
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-amd-fixt-ssd-schreibbug-jetzt-auch-auf-alten-grafikkarten.100656/"
+      },
+      "weitere_links": [
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355455/amd-radeon-extends-its-ssd-write-fix-to-polaris-and-vega-with-adrenalin-26-12-1"
+        }
+      ],
+      "tags": [
+        "AMD",
+        "Radeon",
+        "Adrenalin 26.12.1",
+        "Polaris",
+        "Vega",
+        "SSD"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning window light: an older unbranded graphics card with two visible axial fans and a slightly worn backplate lying on a wooden desk next to an M.2 SSD with a blank label and a small screwdriver, in the background an open PC case slightly out of focus, small terracotta accent from a coaster, documentary photo, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-adrenalin-26-12-1-ssd-fix-polaris-vega.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-fortnite-linux-beta-eac",
+      "datum": "2026-12-03T11:47:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Fortnite",
+        "Linux"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Fortnite läuft als Beta unter Linux per Proton und neuem Easy Anti-Cheat ohne Kernel-Treiber, Steam Deck und Steam Machine bleiben vorerst ausgeschlossen",
+      "schlagzeile": "Fortnite läuft jetzt unter Linux – nur nicht auf Valves Steam Deck",
+      "kurz": "Epic Games hat Fortnite für Linux als Beta freigegeben, die Windows-Version läuft über Proton. Möglich macht das eine neue Linux-Variante von Easy Anti-Cheat ohne eigenes Kernel-Modul. Steam Deck und Steam Machine bleiben wegen fehlender Secure-Boot-Funktionen außen vor.",
+      "zusammenfassung": "Seit dem 2. Dezember lässt sich Fortnite unter Linux spielen, bislang ging das nur per Cloud-Gaming. Die Windows-Version läuft über Valves Kompatibilitätsschicht Proton, installiert wird über den Epic Games Launcher für Linux, der seit Oktober als Vorabversion verfügbar ist. Grundlage ist eine neue Linux-Version von Easy Anti-Cheat, die laut heise ohne eigenes Kernel-Modul auskommt und stattdessen Sicherheitsfunktionen des Kernels und eBPF-Programme nutzt. Epic verlangt dafür unter anderem TPM 2.0, Secure Boot, einen signierten Kernel mit signierten Modulen und deaktiviertes kexec. Getestet hat Epic nach eigenen Angaben CachyOS, Fedora, Omarchy, Ubuntu und Bazzite. Steam Deck und Steam Machine werden nicht unterstützt; Epic sieht Valve in der Pflicht, Secure Boot zugänglich zu machen und SteamOS zu signieren. Turniere sind unter Linux noch nicht möglich. Bewährt sich der Schutz, will Epic ihn auch anderen Studios anbieten.",
+      "quelle": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Fortnite-laeuft-jetzt-unter-Linux-aber-nicht-auf-Steam-Deck-und-Steam-Machine-11547623.html"
+      },
+      "weitere_links": [
+        {
+          "name": "Golem.de",
+          "url": "https://www.golem.de/news/fortnite-spielbar-epic-games-bringt-easy-anti-cheat-auf-linux-zum-laufen-2612-215957.html"
+        },
+        {
+          "name": "Thurrott.com",
+          "url": "https://www.thurrott.com/games/344453/epic-games-brings-fortnite-to-linux"
+        }
+      ],
+      "tags": [
+        "Fortnite",
+        "Linux",
+        "Proton",
+        "Easy Anti-Cheat",
+        "Steam Deck"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo in warm late-afternoon window light: a small living-room gaming setup with a compact unbranded mini PC and a full-size gaming laptop side by side on a wooden sideboard, the laptop screen showing a blurred colourful cartoon-style battle scene, a handheld game console without logos lying face-down next to it, a game controller, small olive accent from a plant, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-fortnite-linux-beta-eac.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-gta6-pc-take-two-dmca-hinweis",
+      "datum": "2026-12-03T11:29:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "GTA 6"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Take-Two lässt rund 7.900 GitHub-Repositories zu inoffiziellen GTA-6-PC-Ports sperren und spricht in den DMCA-Anträgen von einer eigenen kommerziellen Veröffentlichung",
+      "schlagzeile": "GTA 6 für PC? Take-Two lässt in Löschanträgen eine eigene Version durchblicken",
+      "kurz": "Take-Two hat bei GitHub elf DMCA-Löschanträge gestellt, betroffen sind fast 7.900 Repositories zu inoffiziellen PC-Ports von GTA 6. In den Anträgen ist von Ports vor der eigenen kommerziellen Veröffentlichung die Rede. Eine offizielle PC-Ankündigung gibt es aber nicht.",
+      "zusammenfassung": "Take-Two Interactive, der Mutterkonzern von Rockstar Games, hat am 1. Dezember elf Löschanträge nach dem US-Urheberrechtsgesetz DMCA bei GitHub eingereicht. Zehn davon betreffen Projekte, die GTA 6 auf den PC bringen wollen; laut Berechnungen, auf die sich Golem und IGN Deutschland beziehen, sind rund 7.855 bis 7.900 Repositories betroffen, großteils Forks. Bereits Ende November hatte Take-Two rund 3.000 Repositories sperren lassen. Neu ist die Formulierung: Take-Two schreibt, Dritte wollten aus illegal verbreiteten Konsolenfassungen eine PC-Version erstellen, noch vor der kommerziellen Veröffentlichung durch Take-Two. Da GTA 6 seit dem 19. November für PS5 und Xbox Series X|S erhältlich ist, deutet Golem das als Hinweis auf eine geplante PC-Version. Eine offizielle Ankündigung oder ein Termin für den PC gibt es nicht, die Deutung bleibt deshalb eine Interpretation. Zum Vergleich: Bei GTA 5 lagen rund 19 Monate zwischen Konsolen- und PC-Start. Take-Two geht auch gegen Projekte vor, die selbst keine Spieldateien enthalten, aber deren Bereitstellung durch Nutzer voraussetzen.",
+      "quelle": {
+        "name": "Golem.de",
+        "url": "https://www.golem.de/news/xbox-leak-take-two-deutet-pc-version-von-gta-6-an-2612-215962.html"
+      },
+      "weitere_links": [
+        {
+          "name": "IGN Deutschland",
+          "url": "https://de.ign.com/grand-theft-auto-vi/157680/gta-6-sauberungsaktion-rund-pc-port-spitzt-sich-zu-take-two-nimmt-7900-github-sammlungen-offline"
+        },
+        {
+          "name": "PC Games",
+          "url": "https://www.pcgames.de/GTA-6-Spiel-55239/News/Take-Two-GitHub-Loeschungen-PC-Ports-1561713/"
+        }
+      ],
+      "tags": [
+        "GTA 6",
+        "Take-Two",
+        "PC",
+        "GitHub",
+        "DMCA"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo in warm evening desk-lamp and window light: a gaming PC tower with a side glass panel and unbranded graphics card with two visible axial fans on a wooden desk, beside it a game controller and a laptop showing a blurred unreadable list of code repositories, a stack of sealed plain game cases without covers, small dusty teal accent from a notebook, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-gta6-pc-take-two-dmca-hinweis.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-arc-raiders-game-pass-shadowdrop",
+      "datum": "2026-12-03T17:07:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Arc Raiders",
+        "Game Pass"
+      ],
+      "kategorie": "Spiele",
+      "titel": "ARC Raiders ist überraschend im Xbox Game Pass Ultimate, Premium und PC Game Pass erschienen, PvE-Modus kehrt am 8. Dezember zurück",
+      "schlagzeile": "ARC Raiders ist plötzlich im Game Pass – kurz vor der PvE-Rückkehr",
+      "kurz": "Embark Studios hat den Extraction-Shooter ARC Raiders ohne Vorankündigung in den Xbox Game Pass gebracht. Abonnenten von Ultimate, Premium und PC Game Pass können ohne Aufpreis spielen. Am 8. Dezember soll ein Update den PvE-Modus in neuer Form zurückbringen.",
+      "zusammenfassung": "ARC Raiders ist seit dem 3. Dezember im Xbox Game Pass Ultimate, Game Pass Premium und PC Game Pass verfügbar. Der Titel stand nicht in der wenige Tage vorher veröffentlichten Dezember-Übersicht, Embark Studios kündigte den Start erst am selben Tag auf X an. Der Multiplayer-Extraction-Shooter erschien im Oktober 2025 und hat sich laut ComputerBase bis November 2026 rund 17 Millionen Mal verkauft. Auf Steam erreichte er zu Spitzenzeiten rund 500.000 gleichzeitige Spieler, inzwischen liegen die Zahlen deutlich darunter. Technisch nutzt das Spiel Unreal Engine 5 mit Fokus auf Nvidias RTX Global Illumination, das trotz des Namens auch auf Radeon und Arc läuft. Für den 8. Dezember ist ein Update geplant, das den PvE-Modus als Kartenbedingung Ceasefire zurückbringt, mit etwas weniger Spielern pro Runde. Wie lange ARC Raiders im Game Pass bleibt, ist nicht bekannt.",
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/gaming/multiplayer-hit-arc-raiders-startet-ueberraschend-im-xbox-game-pass.100662/"
+      },
+      "weitere_links": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/arc-raiders-game-pass-subscription"
+        }
+      ],
+      "tags": [
+        "ARC Raiders",
+        "Game Pass",
+        "Embark Studios",
+        "Xbox",
+        "PC"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original post-apocalyptic extraction-shooter scene, not resembling any known game: low close camera behind two scavengers in patched retro-futuristic outdoor gear sliding into cover behind a rusted overturned bus in a sun-bleached overgrown highway landscape, a huge spider-legged scrap machine silhouetted in dust in the distance, warm golden afternoon light with cool shadows, debris flying, strong diagonals, cinematic scale, no logos, no text.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-arc-raiders-game-pass-shadowdrop.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-marvels-iron-man-ea-2027",
+      "datum": "2026-12-03T17:12:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Marvel's Iron Man",
+        "EA"
+      ],
+      "kategorie": "Spiele",
+      "titel": "EA und Motive enthüllen Marvel's Iron Man: Einzelspieler-Actionspiel erscheint 2027 für PS5, Xbox Series X|S und PC, Iron Man Direct am 20. Januar",
+      "schlagzeile": "Marvel's Iron Man fliegt 2027 los – mit Rüstungs-Werkstatt und Weltreise",
+      "kurz": "Electronic Arts hat das Iron-Man-Spiel von Motive mit einem ersten Trailer offiziell vorgestellt. Es erscheint 2027 für PS5, Xbox Series X|S und PC. Mehr Details soll ein Iron Man Direct am 20. Januar zeigen.",
+      "zusammenfassung": "Vier Jahre nach der ersten Ankündigung hat Electronic Arts Marvel's Iron Man mit einem rund dreiminütigen Trailer gezeigt. Entwickelt wird das Einzelspieler-Actionspiel von Motive in Montreal, das Studio hinter dem Dead-Space-Remake. Das Spiel erzählt eine eigene Entstehungsgeschichte von Tony Stark. Spieler bauen und verändern in Starks Labor verschiedene Rüstungen, die zu unterschiedlichen Spielweisen passen sollen. Geflogen wird unter anderem zwischen den Hochhäusern von Chicago, der Einsatzort ist aber nicht auf eine Stadt beschränkt. Motive verspricht ein Kampfsystem, das nahtlos zwischen Luftangriffen, Schweben, Ausweichen und Nahkampf wechselt. Erscheinen soll das Spiel 2027 für PS5, Xbox Series X|S und PC, ein genaues Datum fehlt. Weitere Details will EA in einem Iron Man Direct am 20. Januar auf YouTube und Disney+ zeigen.",
+      "quelle": {
+        "name": "Video Games Chronicle (VGC)",
+        "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+      },
+      "weitere_links": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal"
+        },
+        {
+          "name": "PlayStation UK auf X",
+          "url": "https://x.com/PlayStationUK"
+        }
+      ],
+      "tags": [
+        "Marvel's Iron Man",
+        "EA",
+        "Motive",
+        "PS5",
+        "Xbox Series",
+        "PC"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original near-future action scene, not resembling any known superhero or armor design: a pilot in a bulky custom-built angular exo-flight suit in matte gunmetal with worn copper panels banking hard between glass skyscrapers at golden hour, small thruster plumes, low dramatic camera angle from a rooftop edge, motion blur on the city below, strong diagonals, warm sunlight and cool shadows, no logos, no text, no glowing chest circle.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-marvels-iron-man-ea-2027.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-witcher-4-game-awards-teaser",
+      "datum": "2026-12-03T18:13:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "The Witcher 4",
+        "The Game Awards"
+      ],
+      "kategorie": "Spiele",
+      "titel": "CD Projekt Red und The Game Awards teasern The Witcher 4 für die Show am 10. Dezember",
+      "schlagzeile": "The Witcher 4: CD Projekt Red deutet Auftritt bei den Game Awards an",
+      "kurz": "The Game Awards und CD Projekt Red haben einen Teaser veröffentlicht, der Witcher-Fans auf die Show in einer Woche hinweist. CD Projekt antwortete mit einem kurzen Clip von Ciri. Es wäre der erste neue Blick auf The Witcher 4 seit der Techdemo im Sommer 2025.",
+      "zusammenfassung": "Die Game Awards und CD Projekt Red haben am 3. Dezember gemeinsam einen kurzen Teaser verbreitet: Zu sehen ist eine tickende Uhr, dazu der Hinweis, Witcher-Fans sollten die Game Awards in einer Woche im Auge behalten. Der offizielle Witcher-Account antwortete laut Eurogamer mit einem kurzen Clip, in dem Ciri, die Hauptfigur von The Witcher 4, die Augen öffnet. Was genau gezeigt wird, ist offen; eine Bestätigung von Gameplay gibt es nicht. Zuletzt war das Spiel im Sommer 2025 in einer Unreal-Engine-Techdemo zu sehen, die laut CD Projekt nicht das fertige Spiel zeigte. The Witcher 4 hat laut Eurogamer einen offiziellen Release-Zeitraum 2028, Ende Oktober arbeiteten 513 Entwickler intern daran. Die Game Awards laufen am Donnerstag, 10. Dezember (Ortszeit USA); in Mitteleuropa beginnt die Show in der Nacht auf Freitag, 11. Dezember.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red"
+      },
+      "weitere_links": [
+        {
+          "name": "IGN Deutschland",
+          "url": "https://de.ign.com/the-witcher-4-1/157698/ankundigung-von-the-witcher-4-bei-den-game-awards-2026-geteased"
+        },
+        {
+          "name": "CD PROJEKT RED auf X",
+          "url": "https://x.com/CDPROJEKTRED"
+        }
+      ],
+      "tags": [
+        "The Witcher 4",
+        "CD Projekt Red",
+        "The Game Awards",
+        "Ciri"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original dark-fantasy scene, not resembling any known character: a lone monster hunter in a weathered hooded leather coat crouched low on a muddy forest path at dusk, a silver blade drawn, mist rolling between old pine trees, an antique brass pocket clock lying open in the mud in the foreground, warm amber lantern light against cool blue fog, close low camera, tension, no logos, no text.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-witcher-4-game-awards-teaser.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-halo-methodical-games-activision",
+      "datum": "2026-12-03T19:18:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Halo",
+        "Xbox"
+      ],
+      "kategorie": "Studios",
+      "titel": "Microsoft übernimmt Methodical Games: Das Studio entwickelt unter Activision das nächste Halo, Halo Studios bleibt laut Berichten für laufende Spiele bestehen",
+      "schlagzeile": "Neues Halo kommt von Methodical Games – einem Studio ohne fertiges Spiel",
+      "kurz": "Microsoft hat das 2022 gegründete Studio Methodical Games gekauft, es soll unter Activision das nächste Halo entwickeln. Das Team besteht aus Veteranen von Call of Duty, Respawn und Epic. Halo Studios wird laut Berichten nicht geschlossen und betreut weiter die aktuellen Spiele.",
+      "zusammenfassung": "Activision hat Methodical Games offiziell als neues Hauptstudio für die Halo-Reihe vorgestellt, Microsoft hat das Studio dafür übernommen. Methodical sitzt in North Carolina, wurde 2022 gegründet und hat bisher kein Spiel veröffentlicht. Studiochef und Game Director Francesco Gigliotti war laut Eurogamer zuvor leitender Software-Ingenieur bei mehreren Call-of-Duty-Teilen sowie bei Respawn und Epic Games. Activision verweist auf Erfahrung des Teams mit Reihen wie Titanfall, Halo, Gears of War, Fortnite, Destiny und Apex Legends. Die Halo-Reihe war im Zuge des Xbox-Umbaus unter Asha Sharma an Activision übergeben worden. Halo Studios wird laut Insider Gaming und XboxDynasty nicht geschlossen, sondern kümmert sich weiter um die laufenden Halo-Spiele. Das neue Halo befindet sich laut einem Variety-Bericht noch in einem sehr frühen Stadium. Weitere Details, Plattformen oder ein Termin wurden nicht genannt.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+      },
+      "weitere_links": [
+        {
+          "name": "Insider Gaming: Halo Studios wird nicht geschlossen",
+          "url": "https://insider-gaming.com/xbox-is-not-shutting-down-halo-studios/"
+        },
+        {
+          "name": "XboxDynasty",
+          "url": "https://www.xboxdynasty.de/news/halo-studios/xbox-laesst-das-geruecht-vom-studio-aus-platzen/"
+        }
+      ],
+      "tags": [
+        "Halo",
+        "Methodical Games",
+        "Activision",
+        "Xbox",
+        "Übernahme"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original sci-fi military action scene, not resembling any known franchise: low close camera behind a futuristic soldier in plain olive-grey armor without insignia sprinting across a dusty alien ridge toward cover, debris and sand kicking up, a crashed angular dropship in the background, warm late-afternoon sunlight with cool blue shadows, strong diagonals, cinematic scale, no logos, no text.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-halo-methodical-games-activision.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-nova-lake-250w-z990-boards-leak",
+      "datum": "2026-12-03T19:15:00+01:00",
+      "label": "Leak",
+      "bereich": "hardware",
+      "themen": [
+        "CPU",
+        "Intel",
+        "Mainboard"
+      ],
+      "kategorie": "Prozessoren",
+      "zuverlaessigkeit": {
+        "stufe": "mittel-hoch",
+        "begruendung": "250-W-Angabe stammt vom X-Leaker jaykihn0, dessen Intel-Leaks sich zuletzt oft bestätigt haben (laut PCGH). Die Z990-Boardbilder stammen von Boardpartnern bzw. aus deren Teasern und gelten als echt; Intel hat Nova Lake-S noch nicht offiziell vorgestellt."
+      },
+      "titel": "Nova Lake-S: Leaker nennt 250 W PL1/PL2 für übertaktbare Core-Ultra-4-Modelle, ASUS und Gigabyte zeigen erste Z990-Mainboards für Sockel LGA1954",
+      "schlagzeile": "Leak: Nova Lake soll bei 250 W bleiben – doch Z990-Boards haben drei EPS-Stecker",
+      "kurz": "Intels kommende Desktop-CPUs Core Ultra 4 (Nova Lake-S) sollen laut einem zuverlässigen Leaker wie ihre Vorgänger mit 250 W PL1 und PL2 arbeiten. Gleichzeitig zeigen ASUS und Gigabyte erste Z990-Mainboards für den neuen Sockel LGA1954. Das ASUS-Topmodell hat drei 8-Pin-EPS-Anschlüsse.",
+      "zusammenfassung": "Laut dem X-Leaker jaykihn0, über den PC Games Hardware berichtet, hat Intel alle übertaktbaren Nova-Lake-S-Modelle mit nur einem Compute-Tile auf 250 W für Power Limit 1 und 2 festgelegt. Das wäre derselbe Wert, den Intel seit 2022 bei seinen K-Prozessoren nutzt; Gerüchte über deutlich höhere Werte bestätigen sich damit vorerst nicht. Gemeint sind die im Frühjahr 2027 erwarteten Modelle mit 8 P-, 16 E- und 4 LP-E-Kernen. Über die später erwarteten Varianten mit zwei Compute-Tiles und bis zu 52 Kernen sagt der Leak nichts. Parallel sind erste Bilder von Z990-Mainboards aufgetaucht: ASUS ROG Maximus Z990 Hero und ROG Strix Z990-E Gaming sowie Gigabytes AORUS Z990 Master Duo X. Der neue Sockel LGA1954 nutzt laut TechPowerUp einen Haltemechanismus mit zwei Hebeln. Das Hero-Board hat drei 8-Pin-EPS-Anschlüsse und ein Display im I/O-Bereich. Die dritte EPS-Buchse passt eher zu den späteren Topmodellen mit mehr Kernen als zu 250-W-Chips. Intel hat Nova Lake-S und die Spezifikationen noch nicht offiziell vorgestellt, die 250 W sind deshalb unbestätigt.",
+      "quelle": {
+        "name": "PC Games Hardware",
+        "url": "https://www.pcgameshardware.de/Nova-Lake-S-Codename-285922/News/nova-lake-tdp-mit-250-w-spezifiziert-1561787/"
+      },
+      "weitere_links": [
+        {
+          "name": "TechPowerUp: ASUS ROG Maximus Z990 Hero und Strix Z990-E",
+          "url": "https://www.techpowerup.com/355441/asus-rog-maximus-z990-hero-and-rog-strix-z990-e-gaming-motherboards-teased"
+        },
+        {
+          "name": "TechPowerUp: Gigabyte AORUS Z990 Master Duo X",
+          "url": "https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard"
+        }
+      ],
+      "tags": [
+        "Intel",
+        "Nova Lake",
+        "Core Ultra 4",
+        "Z990",
+        "LGA1954"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning workshop light: a large unbranded high-end desktop motherboard lying on an anti-static mat on a wooden workbench, the empty CPU socket with a two-lever retention bracket in focus, three 8-pin power connectors along the top edge, heavy dark VRM heatsinks around the socket, a hand-held screwdriver and a small tray of screws beside it, small terracotta accent from a mug, documentary photo, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-nova-lake-250w-z990-boards-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
       "id": "2026-12-02-half-life-3-prototyp-leak",
       "datum": "2026-12-02T21:01:00+01:00",
       "label": "Leak",
