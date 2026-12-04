@@ -1,0 +1,57 @@
+/* GPU Tycoon – Entwicklung / Versionen (eigene Datei, damit style.css unangetastet bleibt) */
+
+.ver-page .lead{max-width:720px;margin:0 0 12px}
+.ver-hint,.ver-count{color:var(--muted);font-size:.92rem;max-width:720px;margin:0 0 8px}
+.ver-page .ai-note{max-width:720px}
+.ver-toolbar{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 20px;margin:36px 0 12px}
+.ver-toolbar h2{font-size:1.05rem;margin:0}
+.ver-jump{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 28px}
+.ver-jump a{text-decoration:none;color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:.8rem;font-weight:500;font-variant-numeric:tabular-nums;line-height:1.3}
+.ver-jump a:hover{color:var(--text);border-color:var(--muted)}
+.ver-jump a.is-latest{color:var(--text);border-color:var(--accent)}
+.ver-langnote{margin:0 0 24px;color:var(--faint);font-size:.85rem}
+html[lang="de"] .ver-langnote{display:none}
+
+.ver-overview{margin:0 0 40px}
+ul.gallery.ver-overview{grid-template-columns:1fr;max-width:560px}
+.ver-overview .shot{max-width:560px;max-height:380px;background:var(--surface-2)}
+.ver-overview .shot img{aspect-ratio:auto;width:100%;height:380px;object-fit:cover;object-position:top center;background:#0a0c10}
+.ver-overview span{max-width:560px}
+
+.ver{padding:44px 0;border-top:1px solid var(--line);scroll-margin-top:84px}
+.ver:first-of-type{border-top:0;padding-top:8px}
+.ver-kicker{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin:0 0 18px}
+.ver-id{font-size:clamp(1.15rem,2.2vw,1.45rem);margin:0;letter-spacing:-.02em}
+.ver-date{color:var(--muted);font-size:.95rem;font-variant-numeric:tabular-nums}
+.ver-badge{display:inline-flex;align-items:center;border:1px solid var(--line-2);border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:600;letter-spacing:.02em;color:var(--muted);line-height:1.5}
+.ver-badge.apk{color:var(--accent);border-color:rgba(63,191,127,.4)}
+.ver-badge.dev{color:var(--leak);border-color:rgba(217,164,65,.45)}
+.ver-sub{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin:0 0 8px}
+.ver-notes{color:var(--muted);font-size:.95rem;padding-left:18px;margin:0 0 8px}
+.ver-notes li{margin:0 0 4px}
+.ver-split{display:grid;grid-template-columns:1fr 1fr;gap:20px 32px;margin:28px 0 8px}
+.ver-block h3{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin:0 0 8px}
+.ver-block p{color:var(--muted);font-size:.95rem;margin:0;line-height:1.65}
+.ver-origin{color:var(--faint);font-size:.82rem;margin:0 0 14px}
+.ver-page .section-title{margin-top:28px}
+
+/* Hochformat: fünf Spalten, damit die 5 Screenshots in einer Reihe stehen */
+.gallery.portrait{grid-template-columns:repeat(5,minmax(0,1fr))}
+.gallery.portrait .shot img{aspect-ratio:9/16;object-fit:cover}
+/* Querformat ab 0.10 */
+.gallery.landscape{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery.landscape .shot img{aspect-ratio:16/9;object-fit:cover}
+/* Making-of: eigene Galerie, natürliche Proportionen, nicht 9:16 */
+.gallery.making-of{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));max-width:920px}
+.gallery.making-of .shot{background:var(--surface-2)}
+.gallery.making-of .shot img{aspect-ratio:auto;width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto;background:#0a0c10}
+
+@media (max-width:900px){
+  .gallery.portrait{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ver-split{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .gallery.portrait{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .gallery.landscape{grid-template-columns:1fr}
+  .ver{padding:32px 0}
+}

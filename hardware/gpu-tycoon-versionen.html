@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="t4a2a124b0c">Entwicklung – GPU Tycoon – M-TEC</title>
+<meta name="description" content="Versionen und Entstehung von GPU Tycoon: von der ersten Test-App bis zum aktuellen Stand – kreativ und technisch, mit Screenshots und Making-of." data-i18n-attr="content:tf85c109972">
+<link rel="icon" href="assets/img/gpu-tycoon-icon.png">
+<link rel="stylesheet" href="assets/style.css?v=gtv3">
+<link rel="stylesheet" href="assets/versionen.css?v=gtv3">
+<script src="assets/i18n.js?v=gtv3"></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><b translate="no">M<i>-</i>TEC</b><small data-i18n="t7fa2831de9">Hardware, Software und Games</small></a>
+<div class="lang-switch" id="lang-switch"></div>
+<button class="nav-toggle" aria-label="Menü" aria-expanded="false" data-i18n-attr="aria-label:t0ebbd1b8c8">≡</button>
+<nav class="nav"><a href="index.html" data-i18n="t952f375412">Start</a><a href="archiv.html" data-i18n="td9431e38c8">Archiv</a><a href="hardware-tests.html" data-i18n="ted1715b227">Hardware-Tests</a><a href="gebraucht.html" data-i18n="tca1c900748">Gebraucht-Hardware</a><a href="downloads.html" class="active" aria-current="page" data-i18n="ta862c2b21b">Downloads</a><a href="ueber-uns.html" data-i18n="t3c8c7b740f">Über uns</a><a href="impressum.html" data-i18n="t5c3175413b">Impressum</a><a href="https://www.youtube.com/@m4-tec" target="_blank" rel="noopener" class="nav-ext" data-i18n="tac9f0132bf">YouTube-Kanal ↗</a></nav>
+</div></header>
+<main>
+
+<section class="page ver-page"><div class="wrap">
+<nav class="breadcrumb" aria-label="Pfad" data-i18n-attr="aria-label:t40f869cdf4"><a href="downloads.html" data-i18n="ta862c2b21b">Downloads</a><span aria-hidden="true">›</span><a href="downloads.html#games" data-i18n="t398ed32981">Games</a><span aria-hidden="true">›</span><a href="gpu-tycoon.html" data-i18n="tb5d5c1a091">GPU Tycoon</a><span aria-hidden="true">›</span><span data-i18n="tcdd07d5a89">Entwicklung</span></nav>
+
+<h1 data-i18n="tcdd07d5a89">Entwicklung</h1>
+<p class="lead" data-i18n="td0e63be8a9">Eine Reise von der ersten Test-App am 21. Oktober 2026 bis zum Lofi-Querformat-Spiel (0.14.0-beta, 2. Dezember 2026).</p>
+<p class="ver-hint" data-i18n="tcb34637978">Interne Test- und Beta-Builds, keine davon im Play Store veröffentlicht. Zeiten in Wiener Zeit.</p>
+<p class="ver-count" data-i18n="t7ba160296c">18 Einträge, von 0.1.0 bis 0.14.0-beta (0.9.3 und 0.9.4 sind zusammengefasst).</p>
+<p class="ai-note" data-i18n="t6d1704475a">Entwickelt wird das Spiel von M-TEC gemeinsam mit einem KI-Assistenten: M-TEC liefert Idee, Spieldesign, Tests und Entscheidungen, die KI schreibt Code, Texte und Grafiken.</p>
+<p class="btn-row"><a class="btn ghost" href="gpu-tycoon.html" data-i18n="t47e9b2f60f">Zurück zu GPU Tycoon</a>
+<a class="btn ghost" href="#v-0-14-0-beta" data-i18n="t9f39fbb730">Zur neuesten Version</a></p>
+
+<div class="ver-toolbar">
+<h2 data-i18n="taf49941c6e">Alle Versionen</h2>
+</div>
+<nav class="ver-jump" aria-label="Alle Versionen" data-i18n-attr="aria-label:taf49941c6e">
+<a href="#v-0-1-0" translate="no">0.1.0</a><a href="#v-0-2-0" translate="no">0.2.0</a><a href="#v-0-3-0" translate="no">0.3.0</a><a href="#v-0-3-1" translate="no">0.3.1</a><a href="#v-0-3-2" translate="no">0.3.2</a><a href="#v-0-3-3" translate="no">0.3.3</a><a href="#v-0-3-4" translate="no">0.3.4</a><a href="#v-0-3-5" translate="no">0.3.5</a><a href="#v-0-9-0-beta" translate="no">0.9.0-beta</a><a href="#v-0-9-1-beta" translate="no">0.9.1-beta</a><a href="#v-0-9-2-beta" translate="no">0.9.2-beta</a><a href="#v-0-9-3-0-9-4-beta" translate="no">0.9.3-0.9.4-beta</a><a href="#v-0-10-0-beta" translate="no">0.10.0-beta</a><a href="#v-0-11-0-beta" translate="no">0.11.0-beta</a><a href="#v-0-12-0-beta" translate="no">0.12.0-beta</a><a href="#v-0-13-0-beta" translate="no">0.13.0-beta</a><a href="#v-0-13-1-beta" translate="no">0.13.1-beta</a><a href="#v-0-14-0-beta" class="is-latest" translate="no">0.14.0-beta</a>
+</nav>
+<p class="ver-langnote" data-i18n="t1e7cd382c9">Die Versionsbeschreibungen, Entstehungstexte und Bildunterschriften sind auf Deutsch.</p>
+
+<figure class="ver-overview" data-i18n-skip>
+<ul class="gallery ver-overview">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/kontaktbogen.webp" data-caption="Alle Versionen auf einen Blick">
+<img src="assets/img/gpu-tycoon/versionen/kontaktbogen.webp" alt="Kontaktbogen mit Screenshots aller GPU-Tycoon-Versionen von 0.1.0 bis 0.14.0-beta" width="1400" height="4903" decoding="async" data-i18n-attr="alt:ta74007591b">
+</button><span data-i18n="t91d6ba7b9d">Alle Versionen auf einen Blick</span></li>
+</ul>
+</figure>
+
+<div class="ver-list" data-i18n-skip>
+<article class="ver" id="v-0-1-0">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.1.0 (intern „v1“)</h2>
+<span class="ver-date" translate="no">21.10.2026, 14:41</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Erste spielbare Test-App (rund 9 MB)</li>
+<li>Auf den PC tippen: 20 Tipps = ein fertiger PC</li>
+<li>10 Grafikkarten mit Witz-Texten, vom „Retro-Pixel 4MB“ bis zum „Ereignishorizont X“</li>
+<li>8 Personal-Stufen für passives Einkommen</li>
+<li>CPU, Netzteil und Kühlung – bei Hitze drosseln die Karten</li>
+<li>Offline-Einnahmen und Test-Werbung (2× Einnahmen)</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Die Idee: ein Idle-/Klicker-Spiel „GPU Tycoon“ rund um das Kanalthema Hardware – ein kleines Spiel, das mit Werbung etwas Geld einbringt, damit M-TEC danach bessere Projekte bauen kann. Der Humor steckt von Anfang an in den Namen („Retro-Pixel 4MB“ aus Opas Keller, „2500-Watt-Brocken“ mit „Kraftwerk im Garten“). Optisch bewusst schlicht: dunkles Design, ein flacher 2D-PC, der sich beim Tippen füllt.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Vite + Vanilla TypeScript, verpackt mit Capacitor 8 als Android-App; Werbung über AdMob (zunächst nur Google-Testanzeigen). Gebaut und im Browser geprüft. Die erste Debug-APK (rund 9 MB) war etwa 30 Minuten nach dem Projektstart fertig – auf einem echten Handy war sie zu diesem Zeitpunkt noch nicht getestet, das Feedback kam danach. Das Spiel wird von M-TEC gemeinsam mit einem KI-Assistenten entwickelt: M-TEC liefert Idee, Spieldesign, Tests und Entscheidungen, die KI schreibt Code, Texte und Grafiken.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.1.0/v0.1.0_01.webp" data-caption="Start: auf den 2D-PC tippen"><img src="assets/img/gpu-tycoon/versionen/v0.1.0/v0.1.0_01.webp" alt="Start: auf den 2D-PC tippen" width="824" height="1830" loading="lazy" decoding="async"></button><span>Start: auf den 2D-PC tippen</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.1.0/v0.1.0_02.webp" data-caption="PC fertig – Konfetti und Bonus"><img src="assets/img/gpu-tycoon/versionen/v0.1.0/v0.1.0_02.webp" alt="PC fertig – Konfetti und Bonus" width="824" height="1830" loading="lazy" decoding="async"></button><span>PC fertig – Konfetti und Bonus</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.1.0/v0.1.0_03.webp" data-caption="Grafikkarten kaufen, Karten sitzen im Regal"><img src="assets/img/gpu-tycoon/versionen/v0.1.0/v0.1.0_03.webp" alt="Grafikkarten kaufen, Karten sitzen im Regal" width="824" height="1830" loading="lazy" decoding="async"></button><span>Grafikkarten kaufen, Karten sitzen im Regal</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.1.0/v0.1.0_04.webp" data-caption="Personal einstellen (passives Einkommen)"><img src="assets/img/gpu-tycoon/versionen/v0.1.0/v0.1.0_04.webp" alt="Personal einstellen (passives Einkommen)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Personal einstellen (passives Einkommen)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.1.0/v0.1.0_05.webp" data-caption="Kühlung im Griff behalten"><img src="assets/img/gpu-tycoon/versionen/v0.1.0/v0.1.0_05.webp" alt="Kühlung im Griff behalten" width="824" height="1830" loading="lazy" decoding="async"></button><span>Kühlung im Griff behalten</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-2-0">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.2.0 (intern „v2“)</h2>
+<span class="ver-date" translate="no">21.10.2026, 17:07</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Neu: PC in 3D – Gehäuse mit Glasseite, Teile fliegen nach und nach hinein</li>
+<li>Ein PC braucht 50 statt 20 Tipps, bringt aber deutlich mehr</li>
+<li>Drei erfundene GPU-Firmen: Smaragd (stark, stromhungrig), Karmin (kühler), Azurit (am billigsten)</li>
+<li>Je 24 Generationen von 1996 bis in die Zukunft – 72 Karten plus 5 Spezialkarten</li>
+<li>Neuer Tab „Forschung“ mit 34 echten Innovationen, von 3D-Beschleunigung bis Frame Generation</li>
+<li>Fortschritt stark verlangsamt, alter Spielstand wird zurückgesetzt</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Nach dem ersten Test kam klares Feedback von M-TEC: Der Fortschritt sei zu schnell, der PC solle in 3D sein, mehr Klicks pro PC dafür mehr Belohnung, mehr GPU-Generationen statt Sprung von „Retro“ auf „9800“. Dazu die Idee mit drei Firmen (Grün = viel Leistung, viel Strom; Rot = etwas weniger, aber kühler; Blau = billigster Einstieg) und einem Tech-Tree mit echten Innovationen, der z. B. Raytracing freischalten muss, bevor die Top-Karte von Team Grün kommt. Wichtig: keine Markenverletzung – aus RTX &amp; Co. wurden freie Fantasienamen (Smaragd, Karmin, Azurit, „Strahl 2080“), die Technik dahinter bleibt aber erkennbar.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Der 3D-PC läuft mit three.js (wird erst bei Bedarf geladen, mit 2D-Fallback für schwache Geräte). 72 + 5 Karten und 34 Forschungsknoten sind datengetrieben aufgebaut; der alte v1-Spielstand wird sauber zurückgesetzt (Migration mit Hinweis-Dialog). Offener Punkt für später: Einige Modellnummern erinnern bewusst an echte Karten und sollen vor dem Store-Start nochmals geprüft werden.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.2.0/v0.2.0_01.webp" data-caption="3D-PC: Teile fliegen ins Gehäuse"><img src="assets/img/gpu-tycoon/versionen/v0.2.0/v0.2.0_01.webp" alt="3D-PC: Teile fliegen ins Gehäuse" width="824" height="1830" loading="lazy" decoding="async"></button><span>3D-PC: Teile fliegen ins Gehäuse</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.2.0/v0.2.0_02.webp" data-caption="Drei Firmen, 72 Karten"><img src="assets/img/gpu-tycoon/versionen/v0.2.0/v0.2.0_02.webp" alt="Drei Firmen, 72 Karten" width="824" height="1830" loading="lazy" decoding="async"></button><span>Drei Firmen, 72 Karten</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.2.0/v0.2.0_03.webp" data-caption="Neuer Reiter „Forschung“ (Tech-Tree)"><img src="assets/img/gpu-tycoon/versionen/v0.2.0/v0.2.0_03.webp" alt="Neuer Reiter „Forschung“ (Tech-Tree)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Neuer Reiter „Forschung“ (Tech-Tree)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.2.0/v0.2.0_04.webp" data-caption="Werkstatt mit CPU, Strom und Kühlung"><img src="assets/img/gpu-tycoon/versionen/v0.2.0/v0.2.0_04.webp" alt="Werkstatt mit CPU, Strom und Kühlung" width="824" height="1830" loading="lazy" decoding="async"></button><span>Werkstatt mit CPU, Strom und Kühlung</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.2.0/v0.2.0_05.webp" data-caption="PC fast fertig, Karten im Regal"><img src="assets/img/gpu-tycoon/versionen/v0.2.0/v0.2.0_05.webp" alt="PC fast fertig, Karten im Regal" width="824" height="1830" loading="lazy" decoding="async"></button><span>PC fast fertig, Karten im Regal</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-3-0">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.3.0 (intern „v3“)</h2>
+<span class="ver-date" translate="no">21.10.2026, 18:22</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Combo-System: schnelles Tippen gibt x1,25 bis x6, mit Ausrufen wie „ON FIRE! 🔥“</li>
+<li>Bildschirmwackeln, Funken und Töne, die mit der Combo höher werden</li>
+<li>Zufällige „KRITISCH!“-Treffer und Jackpot beim fertigen PC mit Münzregen</li>
+<li>Neu: „RGB-Modus“ per Werbung – 50 Sekunden doppelte Klick-Einnahmen</li>
+<li>Regenbogen-Gehäuse und absurd steigender FPS-Zähler: „Wissenschaftlich bewiesen. nicht.“</li>
+<li>Werkstatt mit Reitern für CPU, Strom und Kühlung; Vibration schaltbar</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Feedback von M-TEC nach 0.2.0: Die Werkstatt soll Reiter bekommen wie die GPU-Seite, die Texte dürfen „edgy“ werden und vor allem sollen Effekte „den Körper vor Dopamin explodieren lassen“ – steigende Klicks, Combos, satte Sounds wie im Casino. Einen Wortwitz direkt auf den Namen einer echten Firma haben wir bewusst abgelehnt (Markenrisiko, könnte den Store-Eintrag gefährden); stattdessen gibt es eigene Spitznamen wie „Smaragd Gierwerke“. Die Werbebelohnung wurde von „2× Einnahmen für 30 Minuten“ auf „50 Sekunden doppelte Klick-Einnahmen“ umgebaut – das fordert zum Mitmachen auf – und aus dem „Klick-Rausch“ wurde als Community-Meme der „RGB-Modus“ („mit RGB hat man mehr FPS“).</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Neues Effekt-Paket: Combo-Logik, Partikel, Bildschirmwackeln, Sounds und Vibration (Capacitor-Haptics, eigener Schalter). Sound und Vibration konnten zunächst nur im Browser getestet werden, nicht auf einem echten Handy – deshalb bat die KI um Rückmeldung zu Lautstärke und Vibration. Der Spielstand bleibt erhalten.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.0/v0.3.0_01.webp" data-caption="Combo beim schnellen Tippen"><img src="assets/img/gpu-tycoon/versionen/v0.3.0/v0.3.0_01.webp" alt="Combo beim schnellen Tippen" width="824" height="1830" loading="lazy" decoding="async"></button><span>Combo beim schnellen Tippen</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.0/v0.3.0_02.webp" data-caption="Jackpot: „PC FERTIG!“ mit Münzregen"><img src="assets/img/gpu-tycoon/versionen/v0.3.0/v0.3.0_02.webp" alt="Jackpot: „PC FERTIG!“ mit Münzregen" width="824" height="1830" loading="lazy" decoding="async"></button><span>Jackpot: „PC FERTIG!“ mit Münzregen</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.0/v0.3.0_03.webp" data-caption="RGB-Modus mit FPS-Zähler"><img src="assets/img/gpu-tycoon/versionen/v0.3.0/v0.3.0_03.webp" alt="RGB-Modus mit FPS-Zähler" width="824" height="1830" loading="lazy" decoding="async"></button><span>RGB-Modus mit FPS-Zähler</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.0/v0.3.0_04.webp" data-caption="Werkstatt mit Reitern und FPS-Spruch"><img src="assets/img/gpu-tycoon/versionen/v0.3.0/v0.3.0_04.webp" alt="Werkstatt mit Reitern und FPS-Spruch" width="824" height="1830" loading="lazy" decoding="async"></button><span>Werkstatt mit Reitern und FPS-Spruch</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.0/v0.3.0_05.webp" data-caption="Karten mit bissigen Texten"><img src="assets/img/gpu-tycoon/versionen/v0.3.0/v0.3.0_05.webp" alt="Karten mit bissigen Texten" width="824" height="1830" loading="lazy" decoding="async"></button><span>Karten mit bissigen Texten</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-3-1">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.3.1 (intern „v3.1“)</h2>
+<span class="ver-date" translate="no">21.10.2026, 19:11</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Combo ohne RGB-Modus nur noch bis maximal x3</li>
+<li>Combo startet nach jedem fertigen PC neu</li>
+<li>Seltenere kritische Treffer, kleinerer Jackpot</li>
+<li>2 Minuten Tippen bringen jetzt etwa 1.500 € statt fast 7.000 €</li>
+<li>Im RGB-Modus keine Combo-Grenze – dafür mehr Show: Regenbogen-Rand, Laser, Disco-Spots</li>
+<li>128-BPM-Partybeat, in den letzten 10 Sekunden doppelt so schnell</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Die Combo war zu stark: Beim Test hatte M-TEC nach wenigen Sekunden 6.000 € verdient, ohne je eine Karte gekauft zu haben. Entscheidung: Außerhalb des RGB-Modus höchstens x3 und Neustart nach jedem fertigen PC – im RGB-Modus darf es dafür als Belohnung fürs Werbung-Ansehen „übertrieben gut“ sein, mit noch mehr Lichtshow.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Reine Balancing- und Effekt-Korrektur. Nachgemessen: zwei Minuten reines Tippen ergeben etwa 1.500 € statt fast 7.000 €. Der RGB-Modus bekam Laser, Disco-Spots, blinkendes Gehäuse und einen Beat mit 128 BPM. Das Update war der erste Schritt eines großen Plans in Etappen (Combo-Fix, Tech-Tree &amp; Trophäen, Börsengang &amp; Etappen, Events &amp; Gebrauchtmarkt …).</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.1/v0.3.1_01.webp" data-caption="Combo ohne RGB-Modus: höchstens x3"><img src="assets/img/gpu-tycoon/versionen/v0.3.1/v0.3.1_01.webp" alt="Combo ohne RGB-Modus: höchstens x3" width="824" height="1830" loading="lazy" decoding="async"></button><span>Combo ohne RGB-Modus: höchstens x3</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.1/v0.3.1_02.webp" data-caption="RGB-Modus: mehr Show, Laser, Disco-Spots"><img src="assets/img/gpu-tycoon/versionen/v0.3.1/v0.3.1_02.webp" alt="RGB-Modus: mehr Show, Laser, Disco-Spots" width="824" height="1830" loading="lazy" decoding="async"></button><span>RGB-Modus: mehr Show, Laser, Disco-Spots</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.1/v0.3.1_03.webp" data-caption="RGB-Modus: letzte Sekunden, Gehäuse blinkt"><img src="assets/img/gpu-tycoon/versionen/v0.3.1/v0.3.1_03.webp" alt="RGB-Modus: letzte Sekunden, Gehäuse blinkt" width="824" height="1830" loading="lazy" decoding="async"></button><span>RGB-Modus: letzte Sekunden, Gehäuse blinkt</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.1/v0.3.1_04.webp" data-caption="Jackpot beim fertigen PC (kleiner als zuvor)"><img src="assets/img/gpu-tycoon/versionen/v0.3.1/v0.3.1_04.webp" alt="Jackpot beim fertigen PC (kleiner als zuvor)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Jackpot beim fertigen PC (kleiner als zuvor)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.1/v0.3.1_05.webp" data-caption="Forschung"><img src="assets/img/gpu-tycoon/versionen/v0.3.1/v0.3.1_05.webp" alt="Forschung" width="824" height="1830" loading="lazy" decoding="async"></button><span>Forschung</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-3-2">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.3.2 (intern „v3.2“)</h2>
+<span class="ver-date" translate="no">21.10.2026, 19:43</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Neuer RAM-Reiter in der Werkstatt für AFK-Einnahmen – 13 Stufen von EDO und SDRAM bis DDR5, DDR6 und Witzstufen</li>
+<li>Mehr RAM: Offline-Zeit von 2 auf bis zu 8 Stunden, Offline-Rate bis 66 %</li>
+<li>RAM-Riegel sind im 3D-PC sichtbar</li>
+<li>Zweiter Forschungszweig „Hardware-Labor“ mit 26 Meilensteinen (AGP, GHz-Rennen, Mehrkern, NVMe, PCIe, Chiplets …)</li>
+<li>CPUs nach echten Epochen, vom Einkern-Veteran bis zur Tausendkern-Wolke</li>
+<li>„Schule“: kleines „i“ mit 82 Infotexten zu Forschung, RAM und CPU</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Zwei Ideen von M-TEC prägen diese Version: Für das AFK-Einkommen soll es einen eigenen Reiter geben – am besten mit RAM, denn je mehr Speicher, desto mehr verdient man offline. Und das Spiel soll nebenbei die Geschichte des PCs erklären, „eine Art Schule“: bei jeder Forschung, jedem RAM-Typ und jeder CPU ein kleines „i“ mit 2–3 Sätzen. Die RAM-Reihe folgt deshalb der echten Geschichte (EDO → SDRAM → DDR1 … DDR5), danach darf übertrieben werden. Auch Hardware-Neuheiten (Multi-GPU-Brücken, NVMe, Wasserkühlung …) bekamen ihren eigenen Zweig.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Zweite Forschungs-Spur („Lane“) parallel zur Grafik-Forschung, RAM und CPU hängen an dieser Forschung. 82 Infotexte; der AFK-Verdienst ist so abgestimmt, dass er nie mehr bringt als aktives Spielen. Die Forschungsanzeige wurde für schmale Handys korrigiert.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.2/v0.3.2_01.webp" data-caption="Neuer RAM-Reiter: AFK-Einnahmen"><img src="assets/img/gpu-tycoon/versionen/v0.3.2/v0.3.2_01.webp" alt="Neuer RAM-Reiter: AFK-Einnahmen" width="824" height="1830" loading="lazy" decoding="async"></button><span>Neuer RAM-Reiter: AFK-Einnahmen</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.2/v0.3.2_02.webp" data-caption="Hardware-Labor (zweiter Forschungszweig)"><img src="assets/img/gpu-tycoon/versionen/v0.3.2/v0.3.2_02.webp" alt="Hardware-Labor (zweiter Forschungszweig)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Hardware-Labor (zweiter Forschungszweig)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.2/v0.3.2_03.webp" data-caption="„Schule“: Infotext mit Geschichte (AGP)"><img src="assets/img/gpu-tycoon/versionen/v0.3.2/v0.3.2_03.webp" alt="„Schule“: Infotext mit Geschichte (AGP)" width="824" height="1830" loading="lazy" decoding="async"></button><span>„Schule“: Infotext mit Geschichte (AGP)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.2/v0.3.2_04.webp" data-caption="3D-PC mit sichtbaren RAM-Riegeln"><img src="assets/img/gpu-tycoon/versionen/v0.3.2/v0.3.2_04.webp" alt="3D-PC mit sichtbaren RAM-Riegeln" width="824" height="1830" loading="lazy" decoding="async"></button><span>3D-PC mit sichtbaren RAM-Riegeln</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.2/v0.3.2_05.webp" data-caption="CPUs nach echten Epochen"><img src="assets/img/gpu-tycoon/versionen/v0.3.2/v0.3.2_05.webp" alt="CPUs nach echten Epochen" width="824" height="1830" loading="lazy" decoding="async"></button><span>CPUs nach echten Epochen</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-3-3">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.3.3 (intern „v3.3“)</h2>
+<span class="ver-date" translate="no">21.10.2026, 20:11</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>79 Trophäen in 12 Kategorien (Bronze, Silber, Gold, Platin)</li>
+<li>Jede Trophäe zahlt einmalig aus, Platin bringt eine ganze Stunde Einnahmen</li>
+<li>Trophäen fürs Erkunden und Lesen, z. B. „Wissbegierig“, „Streber“, „Hardware-Professor“</li>
+<li>Täglich drei Aufgaben (leicht, mittel, schwer) plus Tages-Truhe</li>
+<li>7-Tage-Login-Serie mit Jackpot an Tag 7, per Werbung verdoppelbar</li>
+<li>Infotexte jetzt auch für Netzteile, Kühlung und GPU-Generationen (128 Stück)</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Wunsch von M-TEC: Erfolge wie bei PlayStation-Trophäen oder Xbox-Achievements – und wer viel liest, erforscht und ausprobiert, soll dafür belohnt werden. Daraus entstanden Trophäen wie „Wissbegierig“ (10 Infotexte gelesen) oder „Hardware-Professor“ (alle gelesen), „Markenneutral“ (bei allen drei Firmen gekauft) und „Zuschauer“ (Klick auf den Kanal-Button). Dazu kamen Tagesaufgaben und eine Login-Serie als Gründe, täglich wiederzukommen.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Trophäen-System mit Medaillen-Stufen, Statistik-Zähler im Spielstand und Migration älterer Spielstände (nachträgliche Freischaltung in einem Sammel-Popup). Die Login-Serie richtet sich nach der Handyuhr – wer die Uhr verstellt, kann also schummeln; für ein Offline-Spiel nehmen wir das bewusst in Kauf.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.3/v0.3.3_01.webp" data-caption="Trophäen-Übersicht (Bronze bis Platin)"><img src="assets/img/gpu-tycoon/versionen/v0.3.3/v0.3.3_01.webp" alt="Trophäen-Übersicht (Bronze bis Platin)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Trophäen-Übersicht (Bronze bis Platin)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.3/v0.3.3_02.webp" data-caption="Trophäen nach Kategorien"><img src="assets/img/gpu-tycoon/versionen/v0.3.3/v0.3.3_02.webp" alt="Trophäen nach Kategorien" width="824" height="1830" loading="lazy" decoding="async"></button><span>Trophäen nach Kategorien</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.3/v0.3.3_03.webp" data-caption="Tägliche Aufgaben und 7-Tage-Login-Serie"><img src="assets/img/gpu-tycoon/versionen/v0.3.3/v0.3.3_03.webp" alt="Tägliche Aufgaben und 7-Tage-Login-Serie" width="824" height="1830" loading="lazy" decoding="async"></button><span>Tägliche Aufgaben und 7-Tage-Login-Serie</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.3/v0.3.3_04.webp" data-caption="Schule-Infotext zu einer GPU-Generation"><img src="assets/img/gpu-tycoon/versionen/v0.3.3/v0.3.3_04.webp" alt="Schule-Infotext zu einer GPU-Generation" width="824" height="1830" loading="lazy" decoding="async"></button><span>Schule-Infotext zu einer GPU-Generation</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.3/v0.3.3_05.webp" data-caption="Forschung mit Info-Buttons"><img src="assets/img/gpu-tycoon/versionen/v0.3.3/v0.3.3_05.webp" alt="Forschung mit Info-Buttons" width="824" height="1830" loading="lazy" decoding="async"></button><span>Forschung mit Info-Buttons</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-3-4">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.3.4 (intern „v3.4“)</h2>
+<span class="ver-date" translate="no">21.10.2026, 20:32</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>News-Ticker mit 30 Schlagzeilen unter der Kopfzeile</li>
+<li>Events wie Krypto-Boom, Chipknappheit, Scalper, Hitzewelle, LAN-Party – sie verändern Preise, Hitze oder Einnahmen</li>
+<li>Neuer Gebrauchtmarkt mit 4 wechselnden Angeboten von „Wie neu“ bis „Bastlerware“</li>
+<li>Je billiger, desto höher das Risiko – schlechte Verkäufer schicken auch mal einen Ziegelstein</li>
+<li>Reparatur-Minispiel: Staub, Wärmeleitpaste, Lüfter, Kondensator oder BIOS</li>
+<li>94 Trophäen, z. B. „Lazarus“ und „Ziegelstein-Post“</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Diese Version setzt Vorschläge um, die der KI-Assistent als „seinen Senf“ gemacht hatte und die M-TEC komplett übernahm: Hardware-Ereignisse als News-Ticker (Mining-Boom, Chipkrise, Scalper-Welle) und ein Gebrauchtmarkt mit Risiko (M-TECs erfolgreichste Videoreihe auf dem Kanal dreht sich um alte und gebrauchte Karten). Das Reparatur-Minispiel erklärt nebenbei typische Fehler (Staub, Paste, Lüfter, Kondensator, BIOS).</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Event-System mit Zufalls-Timern und Ticker, Marktlogik mit Zustand/Risiko/Verkäufer-Bewertung, Reparatur-Minispiel mit Nadel-Timing und Leben. Zufallsereignisse sind im Test über feste Würfelwerte steuerbar, damit die automatischen Browser-Tests (Playwright) reproduzierbar bleiben. Neue Trophäen (94).</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.4/v0.3.4_01.webp" data-caption="Hardware-News-Ticker und Event (Krypto-Boom)"><img src="assets/img/gpu-tycoon/versionen/v0.3.4/v0.3.4_01.webp" alt="Hardware-News-Ticker und Event (Krypto-Boom)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Hardware-News-Ticker und Event (Krypto-Boom)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.4/v0.3.4_02.webp" data-caption="Gebrauchtmarkt mit Angeboten"><img src="assets/img/gpu-tycoon/versionen/v0.3.4/v0.3.4_02.webp" alt="Gebrauchtmarkt mit Angeboten" width="824" height="1830" loading="lazy" decoding="async"></button><span>Gebrauchtmarkt mit Angeboten</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.4/v0.3.4_03.webp" data-caption="Defekte Karte: Paket ausgepackt"><img src="assets/img/gpu-tycoon/versionen/v0.3.4/v0.3.4_03.webp" alt="Defekte Karte: Paket ausgepackt" width="824" height="1830" loading="lazy" decoding="async"></button><span>Defekte Karte: Paket ausgepackt</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.4/v0.3.4_04.webp" data-caption="Reparatur-Minispiel"><img src="assets/img/gpu-tycoon/versionen/v0.3.4/v0.3.4_04.webp" alt="Reparatur-Minispiel" width="824" height="1830" loading="lazy" decoding="async"></button><span>Reparatur-Minispiel</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.4/v0.3.4_05.webp" data-caption="Betrug: Ziegelstein statt Grafikkarte"><img src="assets/img/gpu-tycoon/versionen/v0.3.4/v0.3.4_05.webp" alt="Betrug: Ziegelstein statt Grafikkarte" width="824" height="1830" loading="lazy" decoding="async"></button><span>Betrug: Ziegelstein statt Grafikkarte</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-3-5">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.3.5 (intern „v3.5“)</h2>
+<span class="ver-date" translate="no">21.10.2026, 21:01</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Fünf Etappen: Garage → Werkstatt → PC-Laden → Fabrik → Chipfabrik</li>
+<li>Jede Etappe mit eigener Kulisse und neuen Mechaniken (Kundenaufträge, Laufkundschaft, Fließbänder)</li>
+<li>Börsengang als Prestige ab der Fabrik – mit Glocken-Zeremonie</li>
+<li>Neustart mit Aktien, die dauerhaft Einnahmen bringen; Aktien-Shop mit 9 Upgrades</li>
+<li>New Game+: Vorstands-Ziele und Sonderkarten nach dem 1., 2. und 3. Börsengang</li>
+<li>113 Trophäen und 139 Infotexte</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Das Spiel muss lange tragen – deshalb die Langzeit-Ideen: Etappen von der Garage bis zur Chipfabrik und der Börsengang als Prestige (Firma verkaufen, neu starten, dauerhafte Aktien-Boni). Die „eigene GPU entwerfen“-Idee von M-TEC wurde bewusst nur als Teaser in die Chipfabrik gestellt und für später aufgehoben. Danach hieß es: erste Beta vorbereiten, exzessiv testen und über den Android-Store verteilen.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Standort-System (Stage) mit je eigener Kulisse, Fließband- und Auftragslogik, Prestige-Rechnung mit Aktien-Shop und Vorstands-Zielen.  Ab hier bereitete die KI die Store-Reife vor (Release-Signierung, Store-Texte, Datenschutzerklärung).</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.5/v0.3.5_01.webp" data-caption="Fabrik mit Fließband und Kundenauftrag"><img src="assets/img/gpu-tycoon/versionen/v0.3.5/v0.3.5_01.webp" alt="Fabrik mit Fließband und Kundenauftrag" width="824" height="1830" loading="lazy" decoding="async"></button><span>Fabrik mit Fließband und Kundenauftrag</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.5/v0.3.5_02.webp" data-caption="PC-Laden als eigener Standort"><img src="assets/img/gpu-tycoon/versionen/v0.3.5/v0.3.5_02.webp" alt="PC-Laden als eigener Standort" width="824" height="1830" loading="lazy" decoding="async"></button><span>PC-Laden als eigener Standort</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.5/v0.3.5_03.webp" data-caption="Börsengang (Prestige)"><img src="assets/img/gpu-tycoon/versionen/v0.3.5/v0.3.5_03.webp" alt="Börsengang (Prestige)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Börsengang (Prestige)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.5/v0.3.5_04.webp" data-caption="Aktien-Shop mit dauerhaften Upgrades"><img src="assets/img/gpu-tycoon/versionen/v0.3.5/v0.3.5_04.webp" alt="Aktien-Shop mit dauerhaften Upgrades" width="824" height="1830" loading="lazy" decoding="async"></button><span>Aktien-Shop mit dauerhaften Upgrades</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.3.5/v0.3.5_05.webp" data-caption="Chipfabrik mit Teaser „Eigene GPU entwerfen“"><img src="assets/img/gpu-tycoon/versionen/v0.3.5/v0.3.5_05.webp" alt="Chipfabrik mit Teaser „Eigene GPU entwerfen“" width="824" height="1830" loading="lazy" decoding="async"></button><span>Chipfabrik mit Teaser „Eigene GPU entwerfen“</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-9-0-beta">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.9.0-beta</h2>
+<span class="ver-date" translate="no">21.10.2026, 21:45</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Erste signierte Release-Version (APK und AAB für den Play Store)</li>
+<li>186 automatische Browser-Tests und ein Dauertest über 30 simulierte Tage</li>
+<li>Fehler behoben: kaputter Spielstand konnte die Offline-Einnahmen ungültig machen</li>
+<li>Fehler behoben: nach zurückgestellter Uhr konnten Timer tagelang hängen</li>
+<li>Fehler behoben: Werbung wurde ohne Datenschutz-Zustimmung angefragt</li>
+<li>Neue Einstellung „Grafik: Niedrig“ (2D statt 3D), automatisch bei Handys mit ≤ 2 GB RAM</li>
+<li>Neu abgestimmt: ohne Werbung/Börsengang ca. 20 Tage bis zur Top-Karte</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Jetzt wird es ernst: Aus den Test-Apps wird die erste Beta, die M-TEC „exzessiv testen und dann gewinnbringend unter die Leute“ bringen will. Der Store-Name wurde „M-TEC GPU Tycoon: PC-Werkstatt“, weil „GPU Tycoon“ im Store schon vergeben war. Das Tempo wurde noch einmal neu abgestimmt: Der erste Börsengang soll etwa an Tag 2 möglich sein, der Anfang bleibt aber gleich.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Erste signierte Release-Builds (APK + AAB, verkleinert mit Mapping-Datei) über Capacitor/Gradle mit JDK 21 und Android-SDK. 186 Browser-Tests (Playwright) und ein Langzeit-Soak-Test über 30 simulierte Tage ; dabei wurden vier Fehler gefunden und behoben (Spielstand, Uhr, Werbe-Zustimmung). Dazu kam ein Datenschutz-Dialog (UMP/Consent), ein Store-Paket (Texte DE/EN, Datenschutzerklärung, Icon, Feature-Grafik, 8 Screenshots je Sprache) und die Option „Grafik: Niedrig“ als Performance-Absicherung. Wegen der neuen Signatur musste die alte Test-App vorher deinstalliert werden.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.0-beta/v0.9.0-beta_01.webp" data-caption="Werkstatt mit Karten und News"><img src="assets/img/gpu-tycoon/versionen/v0.9.0-beta/v0.9.0-beta_01.webp" alt="Werkstatt mit Karten und News" width="824" height="1830" loading="lazy" decoding="async"></button><span>Werkstatt mit Karten und News</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.0-beta/v0.9.0-beta_02.webp" data-caption="Forschung (Tessellation)"><img src="assets/img/gpu-tycoon/versionen/v0.9.0-beta/v0.9.0-beta_02.webp" alt="Forschung (Tessellation)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Forschung (Tessellation)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.0-beta/v0.9.0-beta_03.webp" data-caption="Börsengang"><img src="assets/img/gpu-tycoon/versionen/v0.9.0-beta/v0.9.0-beta_03.webp" alt="Börsengang" width="824" height="1830" loading="lazy" decoding="async"></button><span>Börsengang</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.0-beta/v0.9.0-beta_04.webp" data-caption="Einstellungen / Statistik"><img src="assets/img/gpu-tycoon/versionen/v0.9.0-beta/v0.9.0-beta_04.webp" alt="Einstellungen / Statistik" width="824" height="1830" loading="lazy" decoding="async"></button><span>Einstellungen / Statistik</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.0-beta/v0.9.0-beta_05.webp" data-caption="„Grafik: Niedrig“ – 2D-PC statt 3D"><img src="assets/img/gpu-tycoon/versionen/v0.9.0-beta/v0.9.0-beta_05.webp" alt="„Grafik: Niedrig“ – 2D-PC statt 3D" width="824" height="1830" loading="lazy" decoding="async"></button><span>„Grafik: Niedrig“ – 2D-PC statt 3D</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-9-1-beta">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.9.1-beta</h2>
+<span class="ver-date" translate="no">22.10.2026, 10:30</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Beta-Tester können mit ihrem Nickname als Personal ins Spiel, z. B. „Geselle – Host123“</li>
+<li>Wunschjob wählbar: Praktikant, Azubi, Geselle, Meister oder Roboter</li>
+<li>Neue Seite „Danke, Legion!“ unter Mehr → Einstellungen, mit allen Testern und „JTL“ am Ende</li>
+<li>Neue Trophäe „Yo Legion!“ fürs Öffnen der Danke-Seite</li>
+<li>Erste Version, die auf einem echten Handy lief: Datenschutz-Dialog, RGB-Modus mit Test-Werbung, Sound, Vibration und Offline-Einnahmen getestet</li>
+<li>Hinweis: Die Namen im Screenshot sind Platzhalter, keine echten Tester</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Die Community kommt ins Spiel: Beta-Tester („die Legion“) sollen mit ihrem Nickname als Personal auftauchen und einen Wunschjob wählen können; eine eigene Danke-Seite würdigt alle Tester und endet mit dem Gruß „JTL“. Das ist M-TECs Art, die Community von Anfang an mitzunehmen.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Nicknamen werden gefiltert (Sperrliste, maximale Länge, Doppelte werden aussortiert) und nur zur Anzeige abgeleitet – sie werden nicht im Spielstand gespeichert. Die Namensliste war in dieser Version noch leer und wird mit den Anmeldungen befüllt (die Screenshots hier nutzen Platzhalter-Nicknamen). Erster Praxistest auf einem echten Handy: alles bestanden.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.1-beta/v0.9.1-beta_01.webp" data-caption="Personal mit Tester-Nicknamen („Praktikant – Host123“)"><img src="assets/img/gpu-tycoon/versionen/v0.9.1-beta/v0.9.1-beta_01.webp" alt="Personal mit Tester-Nicknamen („Praktikant – Host123“)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Personal mit Tester-Nicknamen („Praktikant – Host123“)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.1-beta/v0.9.1-beta_02.webp" data-caption="Meister und Roboter mit Namen"><img src="assets/img/gpu-tycoon/versionen/v0.9.1-beta/v0.9.1-beta_02.webp" alt="Meister und Roboter mit Namen" width="824" height="1830" loading="lazy" decoding="async"></button><span>Meister und Roboter mit Namen</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.1-beta/v0.9.1-beta_03.webp" data-caption="Einstellungen mit „Danke, Legion!“-Knopf"><img src="assets/img/gpu-tycoon/versionen/v0.9.1-beta/v0.9.1-beta_03.webp" alt="Einstellungen mit „Danke, Legion!“-Knopf" width="824" height="1830" loading="lazy" decoding="async"></button><span>Einstellungen mit „Danke, Legion!“-Knopf</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.1-beta/v0.9.1-beta_04.webp" data-caption="Seite „Danke, Legion!“"><img src="assets/img/gpu-tycoon/versionen/v0.9.1-beta/v0.9.1-beta_04.webp" alt="Seite „Danke, Legion!“" width="824" height="1830" loading="lazy" decoding="async"></button><span>Seite „Danke, Legion!“</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.1-beta/v0.9.1-beta_05.webp" data-caption="Trophäenliste mit „Yo Legion!“"><img src="assets/img/gpu-tycoon/versionen/v0.9.1-beta/v0.9.1-beta_05.webp" alt="Trophäenliste mit „Yo Legion!“" width="824" height="1830" loading="lazy" decoding="async"></button><span>Trophäenliste mit „Yo Legion!“</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-9-2-beta">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.9.2-beta – Neuer Look</h2>
+<span class="ver-date" translate="no">22.10.2026, 11:45</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Neues App-Icon und Logo: ein Werkstatt-Maskottchen mit „M“-Schürze</li>
+<li>KI-generierte Hintergründe für alle 5 Etappen</li>
+<li>Weiche Überblendung beim Umzug, leichter dunkler Verlauf für bessere Lesbarkeit</li>
+<li>Für jede Etappe ein eigener 3D-PC – vom beigen AGP-Tower bis zum wassergekühlten Multi-GPU-Monster</li>
+<li>Gekaufte Grafikkarten, RAM und RGB-Modus in jedem PC sichtbar</li>
+<li>App wächst von 3,7 auf 5,2 MB</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Drei Auswahlrunden prägten den neuen Look. Logo: Aus 5 Entwürfen (RGB-Karte in Münzexplosion, Techniker-Maskottchen, Chip-Krone, RGB-Tower, flaches „GT“) wählte M-TEC das Maskottchen mit „M“-Schürze – es gibt dem Spiel ein Gesicht; für das Icon wurde der Schriftzug entfernt. Hintergründe: Statt grauer Fläche kommen KI-Bilder je Etappe (Garage, Werkstatt, PC-Laden, Fabrik, Chipfabrik). PC: Zuerst 5 Varianten für einen „realistischeren“ PC (u. a. Schwarz-Klassik, Weiß mit RGB-Lüftern, Showcase mit Wasserkühlung, offener Testaufbau, Gunmetal mit roten Akzenten) – dann die bessere Idee von M-TEC: nicht einen PC, sondern einen pro Etappe, der mit der Firma mitwächst.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Die Hintergründe liegen als Bilder hinter dem Spielfeld, mit Überblendung beim Umzug. Die 5 PCs werden als three.js-Modelle im Code nachgebaut (nach den KI-Vorlagen, bewusst nicht fotorealistisch, damit es auch auf schwächeren Handys flüssig läuft). Das Icon wurde mit einem eigenen Skript aufbereitet (Rand beschneiden, Android-Maske). 221 Tests und der Langzeittest liefen sauber; Update lässt sich über 0.9.1 installieren, Spielstand bleibt.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.2-beta/v0.9.2-beta_01.webp" data-caption="Garage: beiger 90er-Tower mit AGP-Karte"><img src="assets/img/gpu-tycoon/versionen/v0.9.2-beta/v0.9.2-beta_01.webp" alt="Garage: beiger 90er-Tower mit AGP-Karte" width="824" height="1830" loading="lazy" decoding="async"></button><span>Garage: beiger 90er-Tower mit AGP-Karte</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.2-beta/v0.9.2-beta_02.webp" data-caption="Werkstatt: schwarzer Office-PC"><img src="assets/img/gpu-tycoon/versionen/v0.9.2-beta/v0.9.2-beta_02.webp" alt="Werkstatt: schwarzer Office-PC" width="824" height="1830" loading="lazy" decoding="async"></button><span>Werkstatt: schwarzer Office-PC</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.2-beta/v0.9.2-beta_03.webp" data-caption="PC-Laden: Gaming-PC mit RGB-Lüftern"><img src="assets/img/gpu-tycoon/versionen/v0.9.2-beta/v0.9.2-beta_03.webp" alt="PC-Laden: Gaming-PC mit RGB-Lüftern" width="824" height="1830" loading="lazy" decoding="async"></button><span>PC-Laden: Gaming-PC mit RGB-Lüftern</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.2-beta/v0.9.2-beta_04.webp" data-caption="Fabrik: weißer High-End-PC mit AIO-Wasserkühlung"><img src="assets/img/gpu-tycoon/versionen/v0.9.2-beta/v0.9.2-beta_04.webp" alt="Fabrik: weißer High-End-PC mit AIO-Wasserkühlung" width="824" height="1830" loading="lazy" decoding="async"></button><span>Fabrik: weißer High-End-PC mit AIO-Wasserkühlung</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.2-beta/v0.9.2-beta_05.webp" data-caption="Chipfabrik: Monster mit Multi-GPU und Custom-Wasserkühlung"><img src="assets/img/gpu-tycoon/versionen/v0.9.2-beta/v0.9.2-beta_05.webp" alt="Chipfabrik: Monster mit Multi-GPU und Custom-Wasserkühlung" width="824" height="1830" loading="lazy" decoding="async"></button><span>Chipfabrik: Monster mit Multi-GPU und Custom-Wasserkühlung</span></li>
+</ul>
+<h3 class="section-title" data-i18n="t027b1b49b2">Making-of</h3>
+<ul class="gallery making-of">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.2-beta/making-of/logo-maskottchen.webp" data-caption="Gewähltes Logo: Techniker-Maskottchen (aus 5 Entwürfen)"><img src="assets/img/gpu-tycoon/versionen/v0.9.2-beta/making-of/logo-maskottchen.webp" alt="Gewähltes Logo: Techniker-Maskottchen (aus 5 Entwürfen)" width="1024" height="1024" loading="lazy" decoding="async"></button><span>Gewähltes Logo: Techniker-Maskottchen (aus 5 Entwürfen)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.2-beta/making-of/pc-varianten-5.webp" data-caption="5 Varianten für einen realistischeren PC (nicht übernommen – stattdessen ein PC pro Etappe)"><img src="assets/img/gpu-tycoon/versionen/v0.9.2-beta/making-of/pc-varianten-5.webp" alt="5 Varianten für einen realistischeren PC (nicht übernommen – stattdessen ein PC pro Etappe)" width="1560" height="364" loading="lazy" decoding="async"></button><span>5 Varianten für einen realistischeren PC (nicht übernommen – stattdessen ein PC pro Etappe)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.2-beta/making-of/pc-pro-etappe.webp" data-caption="Die 5 PC-Vorlagen pro Etappe (Garage bis Chipfabrik)"><img src="assets/img/gpu-tycoon/versionen/v0.9.2-beta/making-of/pc-pro-etappe.webp" alt="Die 5 PC-Vorlagen pro Etappe (Garage bis Chipfabrik)" width="1560" height="364" loading="lazy" decoding="async"></button><span>Die 5 PC-Vorlagen pro Etappe (Garage bis Chipfabrik)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.2-beta/making-of/hintergruende.webp" data-caption="Die 5 KI-Hintergründe der Etappen"><img src="assets/img/gpu-tycoon/versionen/v0.9.2-beta/making-of/hintergruende.webp" alt="Die 5 KI-Hintergründe der Etappen" width="1240" height="484" loading="lazy" decoding="async"></button><span>Die 5 KI-Hintergründe der Etappen</span></li>
+</ul>
+</article>
+
+<article class="ver" id="v-0-9-3-0-9-4-beta">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.9.3-beta und 0.9.4-beta (zusammengefasst)</h2>
+<span class="ver-date" translate="no">0.9.3: 23.10.2026 · 0.9.4: 31.10.2026</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t8243729790">Hochformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>0.9.3: Das Spiel gibt es jetzt in 9 Sprachen: Deutsch, English, Español, Português (Brasil), Français, Polski, Български, Türkçe, Italiano</li>
+<li>Alle 1285 Texte übersetzt, inkl. Wortwitze, Karten- und News-Texte</li>
+<li>Sprachauswahl beim ersten Start; jederzeit änderbar unter Mehr → Einstellungen</li>
+<li>Zahlen, Geld und Zeiten im Format der jeweiligen Sprache</li>
+<li>Eigene Ersatzschrift für Kyrillisch, Polnisch und Türkisch</li>
+<li>Bestehende Spieler behalten ihren Spielstand</li>
+<li>0.9.4: Echte Werbung eingeschaltet (statt Google-Testanzeigen) – sonst keine Änderungen</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Zunächst war nur an Deutsch, Englisch und Bulgarisch gedacht (M-TEC spricht mehrere Sprachen). Umgesetzt wurden am Ende 9 Sprachen – inklusive der Wortwitze, die sinngemäß übersetzt werden mussten. Namen wie Smaragd, Karmin, Azurit, „M-TEC“ und „Yo Legion!“ bleiben in allen Sprachen unverändert. 0.9.4 ist ein Mini-Build, der nur die echte Werbung einschaltet.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Die Texte stammen aus einer Quelldatei (Deutsch), jede Sprache hat ihre eigene Datei; ein Prüfskript kontrolliert Vollständigkeit, leere Texte, deutsche Reste und Platzhalter, ein Glyph-Check die Zeichen der Ersatzschrift (Noto Sans, Subset). Layout-Tests bei 360 und 412 px Breite für alle Sprachen. Die Übersetzungen entstanden KI-gestützt. Store-Einträge, Screenshots und Feature-Grafiken gibt es für alle Sprachen. 0.9.4 schaltet in der Konfiguration nur von Test- auf echte AdMob-Anzeigen um; das APK wuchs durch Texte und Schrift von 5,2 auf 5,5 MB.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery portrait">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.3-0.9.4-beta/v0.9.3-0.9.4-beta_01.webp" data-caption="Sprachauswahl beim ersten Start (9 Sprachen)"><img src="assets/img/gpu-tycoon/versionen/v0.9.3-0.9.4-beta/v0.9.3-0.9.4-beta_01.webp" alt="Sprachauswahl beim ersten Start (9 Sprachen)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Sprachauswahl beim ersten Start (9 Sprachen)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.3-0.9.4-beta/v0.9.3-0.9.4-beta_02.webp" data-caption="Einstellungen mit „Sprache / Language“"><img src="assets/img/gpu-tycoon/versionen/v0.9.3-0.9.4-beta/v0.9.3-0.9.4-beta_02.webp" alt="Einstellungen mit „Sprache / Language“" width="824" height="1830" loading="lazy" decoding="async"></button><span>Einstellungen mit „Sprache / Language“</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.3-0.9.4-beta/v0.9.3-0.9.4-beta_03.webp" data-caption="Spiel auf Deutsch"><img src="assets/img/gpu-tycoon/versionen/v0.9.3-0.9.4-beta/v0.9.3-0.9.4-beta_03.webp" alt="Spiel auf Deutsch" width="824" height="1830" loading="lazy" decoding="async"></button><span>Spiel auf Deutsch</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.3-0.9.4-beta/v0.9.3-0.9.4-beta_04.webp" data-caption="Dasselbe Spiel auf Englisch (Sprach-Beispiel)"><img src="assets/img/gpu-tycoon/versionen/v0.9.3-0.9.4-beta/v0.9.3-0.9.4-beta_04.webp" alt="Dasselbe Spiel auf Englisch (Sprach-Beispiel)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Dasselbe Spiel auf Englisch (Sprach-Beispiel)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.9.3-0.9.4-beta/v0.9.3-0.9.4-beta_05.webp" data-caption="Polnisch (Sprach-Beispiel)"><img src="assets/img/gpu-tycoon/versionen/v0.9.3-0.9.4-beta/v0.9.3-0.9.4-beta_05.webp" alt="Polnisch (Sprach-Beispiel)" width="824" height="1830" loading="lazy" decoding="async"></button><span>Polnisch (Sprach-Beispiel)</span></li>
+</ul>
+
+</article>
+
+<article class="ver" id="v-0-10-0-beta">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.10.0-beta – Lofi-Querformat</h2>
+<span class="ver-date" translate="no">25.11.2026</span>
+<span class="ver-badge dev" data-i18n="tc6588528e9">Kein APK-Build</span>
+<span class="ver-badge format" data-i18n="t7f75cf96be">Querformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Das Spiel läuft jetzt im Querformat mit gemalten Lofi-Szenen für alle 5 Standorte</li>
+<li>Jeder Standort bei Tag und Nacht (automatischer Wechsel alle 8 Minuten, einstellbar)</li>
+<li>Menüs öffnen sich als Dropdowns über der Szene</li>
+<li>Kundschaft klopft an der gemalten Tür; Tür antippen = Trinkgeld</li>
+<li>Neuer Reiter „Anpassen“: Outfits, Haustiere (Katze, Hund, Hamster, Aquarium), Figur, Ansicht, Tageszeit</li>
+<li>MTEC Coins für Kosmetik – der Coin-Shop ist nur eine DEMO ohne echte Zahlung</li>
+<li>Alte Spielstände werden übernommen</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Der größte Umbau seit dem Start: weg von der Hochformat-Klick-Ansicht, hin zu einer gemütlichen Lofi-Szene im Querformat, in der man dem eigenen Figürchen beim Bauen zusieht. Zuerst wurden 5 Stil-Entwürfe verglichen (gemütlich gemalt, isometrisch, flach/vektoriell, düster-neon …), dann entstand eine eigenständige gemalte Vorschau – zuerst nur die Garage, dann alle 5 Standorte bei Tag und Nacht, später mit Outfits und Haustieren (u. a. süßere Chibi-Katze und -Hund). Die Coins gibt es nur als Kosmetik-Währung; der Shop ist ausdrücklich eine Demo.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Die Vorschau wurde zuerst als eigener Prototyp gebaut und erst nach Freigabe ins echte Spiel übernommen. Die gemalten Szenen entstehen aus generierten Originalbildern, die per Skript aufbereitet werden (Freistellen per Chroma-Key, Kanten-Bereinigung, Zerlegen der Figuren in Körper/Kopf/Arme, Parallax-Ebenen). Die Android-App läuft jetzt im Querformat; Spielstand-Format bleibt kompatibel (neue Kosmetik-Daten werden ergänzt). 59 neue Texte in allen 9 Sprachen; ein neuer Querformat-Test mit 21 Prüfungen inkl. Spielstand-Migration. Bilder ca. 9,7 MB.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Ersatz: Aufnahmen aus dem Entwicklungsstand der Zeit, kein APK-Build vorhanden</p>
+<ul class="gallery landscape">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.10.0-beta/v0.10.0-beta_01.webp" data-caption="Gemalte Garage im Profil (Tag)"><img src="assets/img/gpu-tycoon/versionen/v0.10.0-beta/v0.10.0-beta_01.webp" alt="Gemalte Garage im Profil (Tag)" width="1830" height="824" loading="lazy" decoding="async"></button><span>Gemalte Garage im Profil (Tag)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.10.0-beta/v0.10.0-beta_02.webp" data-caption="Menüs als Dropdown: Partner-Grafikkarten"><img src="assets/img/gpu-tycoon/versionen/v0.10.0-beta/v0.10.0-beta_02.webp" alt="Menüs als Dropdown: Partner-Grafikkarten" width="1830" height="824" loading="lazy" decoding="async"></button><span>Menüs als Dropdown: Partner-Grafikkarten</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.10.0-beta/v0.10.0-beta_03.webp" data-caption="MTEC-Coin-Shop (nur DEMO, keine echte Zahlung)"><img src="assets/img/gpu-tycoon/versionen/v0.10.0-beta/v0.10.0-beta_03.webp" alt="MTEC-Coin-Shop (nur DEMO, keine echte Zahlung)" width="1830" height="824" loading="lazy" decoding="async"></button><span>MTEC-Coin-Shop (nur DEMO, keine echte Zahlung)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.10.0-beta/v0.10.0-beta_04.webp" data-caption="Garage bei Nacht mit Haustieren"><img src="assets/img/gpu-tycoon/versionen/v0.10.0-beta/v0.10.0-beta_04.webp" alt="Garage bei Nacht mit Haustieren" width="1830" height="824" loading="lazy" decoding="async"></button><span>Garage bei Nacht mit Haustieren</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.10.0-beta/v0.10.0-beta_05.webp" data-caption="Fabrik bei Nacht"><img src="assets/img/gpu-tycoon/versionen/v0.10.0-beta/v0.10.0-beta_05.webp" alt="Fabrik bei Nacht" width="1830" height="824" loading="lazy" decoding="async"></button><span>Fabrik bei Nacht</span></li>
+</ul>
+<h3 class="section-title" data-i18n="t027b1b49b2">Making-of</h3>
+<ul class="gallery making-of">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.10.0-beta/making-of/stil-entwuerfe.webp" data-caption="5 Stil-Entwürfe für die Lofi-Szene (Vergleichsrunde)"><img src="assets/img/gpu-tycoon/versionen/v0.10.0-beta/making-of/stil-entwuerfe.webp" alt="5 Stil-Entwürfe für die Lofi-Szene (Vergleichsrunde)" width="1639" height="718" loading="lazy" decoding="async"></button><span>5 Stil-Entwürfe für die Lofi-Szene (Vergleichsrunde)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.10.0-beta/making-of/profil-konzept.webp" data-caption="Konzept der Profilansicht der Garage"><img src="assets/img/gpu-tycoon/versionen/v0.10.0-beta/making-of/profil-konzept.webp" alt="Konzept der Profilansicht der Garage" width="1280" height="720" loading="lazy" decoding="async"></button><span>Konzept der Profilansicht der Garage</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.10.0-beta/making-of/haustiere-chibi.webp" data-caption="Chibi-Katze und -Hund (süßere Haustiere)"><img src="assets/img/gpu-tycoon/versionen/v0.10.0-beta/making-of/haustiere-chibi.webp" alt="Chibi-Katze und -Hund (süßere Haustiere)" width="1280" height="720" loading="lazy" decoding="async"></button><span>Chibi-Katze und -Hund (süßere Haustiere)</span></li>
+</ul>
+</article>
+
+<article class="ver" id="v-0-11-0-beta">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.11.0-beta – Tür-Events</h2>
+<span class="ver-date" translate="no">25.11.2026</span>
+<span class="ver-badge dev" data-i18n="tc6588528e9">Kein APK-Build</span>
+<span class="ver-badge format" data-i18n="t7f75cf96be">Querformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Klopfen an der Tür würfelt jetzt eins von 6 Ereignissen</li>
+<li>Trinkgeld und Kundenaufträge (schon ab der Garage)</li>
+<li>Sonderbesuche mit Ja/Nein-Entscheidung: zwei Gauner-Gäste können dir Teile klauen, der Scalper bietet das Dreifache für deine neueste Karte, der Leaker verkauft Infos – echt oder Fake</li>
+<li>Titelkarte im Anime-Stil mit Sound beim ersten Treffen jedes Gasts</li>
+<li>Die Gäste atmen und bewegen sich leicht</li>
+<li>Cooldowns: keine Diebe in den ersten 10 Spielminuten, Gauner höchstens alle 20 min</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Die Tür wird zur Überraschung: Jedes Klopfen kann etwas anderes bedeuten. Die Gäste sind humorvolle Parodien auf Szenetypen (Gauner, Scalper, Leaker); der Auftritt wird wie in einem Anime inszeniert – Weißblitz, schräge Titelkarte, wuchtiger Sound. Geplant wurden die Ereignisse zunächst als Konzept mit Wahrscheinlichkeiten und erst dann umgesetzt.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Eine zentrale Tabelle (DOOR_CFG) legt Wahrscheinlichkeiten und Cooldowns fest; das Klopfen würfelt daraus. Die Titelkarten-Sounds werden live per WebAudio erzeugt (Woosh, Boom, kurzer Akkord) und respektieren den Ton-Schalter; „Gesehen“-Status liegt im Spielstand. Test-Schalter im Spiel (?door=…) und ein Test-Skript (door-e2e) prüfen Quoten und Abläufe; zusätzlich entstand ein Video-Skript zur Dokumentation.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Ersatz: Aufnahmen aus dem Entwicklungsstand der Zeit, kein APK-Build vorhanden</p>
+<ul class="gallery landscape">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.11.0-beta/v0.11.0-beta_01.webp" data-caption="Trinkgeld-Besuch (Nacht)"><img src="assets/img/gpu-tycoon/versionen/v0.11.0-beta/v0.11.0-beta_01.webp" alt="Trinkgeld-Besuch (Nacht)" width="1830" height="824" loading="lazy" decoding="async"></button><span>Trinkgeld-Besuch (Nacht)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.11.0-beta/v0.11.0-beta_02.webp" data-caption="Kundenauftrag an der Tür"><img src="assets/img/gpu-tycoon/versionen/v0.11.0-beta/v0.11.0-beta_02.webp" alt="Kundenauftrag an der Tür" width="1830" height="824" loading="lazy" decoding="async"></button><span>Kundenauftrag an der Tür</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.11.0-beta/v0.11.0-beta_03.webp" data-caption="Titelkarte im Anime-Stil beim ersten Treffen"><img src="assets/img/gpu-tycoon/versionen/v0.11.0-beta/v0.11.0-beta_03.webp" alt="Titelkarte im Anime-Stil beim ersten Treffen" width="1830" height="824" loading="lazy" decoding="async"></button><span>Titelkarte im Anime-Stil beim ersten Treffen</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.11.0-beta/v0.11.0-beta_04.webp" data-caption="Der Scalper macht ein Angebot"><img src="assets/img/gpu-tycoon/versionen/v0.11.0-beta/v0.11.0-beta_04.webp" alt="Der Scalper macht ein Angebot" width="1830" height="824" loading="lazy" decoding="async"></button><span>Der Scalper macht ein Angebot</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.11.0-beta/v0.11.0-beta_05.webp" data-caption="Der Leaker verkauft Infos"><img src="assets/img/gpu-tycoon/versionen/v0.11.0-beta/v0.11.0-beta_05.webp" alt="Der Leaker verkauft Infos" width="1830" height="824" loading="lazy" decoding="async"></button><span>Der Leaker verkauft Infos</span></li>
+</ul>
+<h3 class="section-title" data-i18n="t027b1b49b2">Making-of</h3>
+<ul class="gallery making-of">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.11.0-beta/making-of/tuer-gaeste-rohbilder.webp" data-caption="Rohbilder der Tür-Gäste (vor dem Freistellen)"><img src="assets/img/gpu-tycoon/versionen/v0.11.0-beta/making-of/tuer-gaeste-rohbilder.webp" alt="Rohbilder der Tür-Gäste (vor dem Freistellen)" width="994" height="484" loading="lazy" decoding="async"></button><span>Rohbilder der Tür-Gäste (vor dem Freistellen)</span></li>
+</ul>
+</article>
+
+<article class="ver" id="v-0-12-0-beta">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.12.0-beta – Tür-Gäste mit Gesichtern</h2>
+<span class="ver-date" translate="no">25.11.2026</span>
+<span class="ver-badge dev" data-i18n="tc6588528e9">Kein APK-Build</span>
+<span class="ver-badge format" data-i18n="t7f75cf96be">Querformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Sonderbesuche erscheinen zuerst in voller Größe an der Tür, dann zoomt die Kamera auf Halbnah</li>
+<li>Text und Ja/Nein in einer Comic-Sprechblase, der Text tippt sich ein</li>
+<li>Eigene Gesichter je Gast: einladend, grinsend, lachend, enttäuscht</li>
+<li>Echtes Blinzeln alle paar Sekunden; Brille des Scalpers/Leakers dimmt kurz</li>
+<li>Körper bewegt sich nicht mehr (kein Wackeln des ganzen Bilds)</li>
+<li>Trinkgeld/Auftrag: kurze Nahaufnahme mit Sprechblase</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Aus statischen Figuren werden Charaktere: Jeder Gast bekommt Ausdrücke passend zur Situation – einladend beim Fragen, Lachen nach dem Klau, Enttäuschung bei einem Nein. Das Blinzeln verleiht Leben; das Atmen und Wackeln des ganzen Bilds wurde wieder entfernt. Die Inszenierung folgt einem Comic-Stil mit Sprechblase und Kamera-Zoom.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Pro Ausdruck gibt es ein eigenes Bild (face_*.webp) – ein Blink-Timer blendet alle 2–5 s für ca. 120 ms das Augen-zu-Bild ein. Die Kamera zoomt per Skript von „voller Figur“ auf Halbnah. Tests und Screenshots laufen automatisiert (Playwright).</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Ersatz: Aufnahmen aus dem Entwicklungsstand der Zeit, kein APK-Build vorhanden</p>
+<ul class="gallery landscape">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.12.0-beta/v0.12.0-beta_01.webp" data-caption="Trinkgeld: Nahaufnahme mit Sprechblase"><img src="assets/img/gpu-tycoon/versionen/v0.12.0-beta/v0.12.0-beta_01.webp" alt="Trinkgeld: Nahaufnahme mit Sprechblase" width="1830" height="824" loading="lazy" decoding="async"></button><span>Trinkgeld: Nahaufnahme mit Sprechblase</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.12.0-beta/v0.12.0-beta_02.webp" data-caption="Auftritt in voller Größe an der Tür"><img src="assets/img/gpu-tycoon/versionen/v0.12.0-beta/v0.12.0-beta_02.webp" alt="Auftritt in voller Größe an der Tür" width="1830" height="824" loading="lazy" decoding="async"></button><span>Auftritt in voller Größe an der Tür</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.12.0-beta/v0.12.0-beta_03.webp" data-caption="Zoom auf Halbnah: Lachen nach erfolgreichem Klau"><img src="assets/img/gpu-tycoon/versionen/v0.12.0-beta/v0.12.0-beta_03.webp" alt="Zoom auf Halbnah: Lachen nach erfolgreichem Klau" width="1830" height="824" loading="lazy" decoding="async"></button><span>Zoom auf Halbnah: Lachen nach erfolgreichem Klau</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.12.0-beta/v0.12.0-beta_04.webp" data-caption="Der Scalper spricht"><img src="assets/img/gpu-tycoon/versionen/v0.12.0-beta/v0.12.0-beta_04.webp" alt="Der Scalper spricht" width="1830" height="824" loading="lazy" decoding="async"></button><span>Der Scalper spricht</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.12.0-beta/v0.12.0-beta_05.webp" data-caption="Der Leaker – selbstgefällig (Fake-Leak)"><img src="assets/img/gpu-tycoon/versionen/v0.12.0-beta/v0.12.0-beta_05.webp" alt="Der Leaker – selbstgefällig (Fake-Leak)" width="1830" height="824" loading="lazy" decoding="async"></button><span>Der Leaker – selbstgefällig (Fake-Leak)</span></li>
+</ul>
+<h3 class="section-title" data-i18n="t027b1b49b2">Making-of</h3>
+<ul class="gallery making-of">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.12.0-beta/making-of/gesichter-ausdruecke.webp" data-caption="Gesichts-Ausdrücke der Tür-Gäste (mit Blinzel-Varianten)"><img src="assets/img/gpu-tycoon/versionen/v0.12.0-beta/making-of/gesichter-ausdruecke.webp" alt="Gesichts-Ausdrücke der Tür-Gäste (mit Blinzel-Varianten)" width="1330" height="384" loading="lazy" decoding="async"></button><span>Gesichts-Ausdrücke der Tür-Gäste (mit Blinzel-Varianten)</span></li>
+</ul>
+</article>
+
+<article class="ver" id="v-0-13-0-beta">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.13.0-beta – Nachbarinnen</h2>
+<span class="ver-date" translate="no">25.11.2026</span>
+<span class="ver-badge dev" data-i18n="tc6588528e9">Kein APK-Build</span>
+<span class="ver-badge format" data-i18n="t7f75cf96be">Querformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Drei Nachbarinnen klopfen selten an die Tür: Mandy, Cassy und Betty</li>
+<li>Jede hat Wünsche (1–2 Artikel) – der Vorrat dafür wird im Coin-Shop gekauft (Zitrone, Zucker, Milch, Eier, Honig, Schokolade, Blumenstrauß …)</li>
+<li>Belohnungen: Mandy verkürzt die Forschung, Cassy kocht (Einkommen + Coins), Betty gibt einen Einkommens-Bonus und Kekse</li>
+<li>Herzen 0–5 je Dame; bei 5 Herzen gibt es ein Geschenk – und sie kommen ab und zu zum Abhängen</li>
+<li>Solange eine Dame da ist, kann dich kein Gauner abzocken – die Gäste erschrecken und gehen</li>
+<li>Texte in allen 9 Sprachen</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Die Nachbarinnen entstanden aus je einer Konzeptrunde mit 5 Varianten pro Figur (Frisur, Outfit, Ausdruck): für die blonde Nachbarin wurde Variante 2 (Platin-Bob, Strickkleid) gewählt, für die dunkelhaarige ein Kombi-Look aus mehreren Varianten, die dritte ist schüchtern mit roten Haaren und Sommersprossen. Wichtige Leitplanken von M-TEC: freundlich und SFW (12+), Erwachsene, angezogen, nur harmloses Flirten im Text – und kein Gratis-RGB als Belohnung; stattdessen „kocht“ Cassy. Die Figuren trugen zuerst Arbeitsnamen (Candy, Mandy, Sandy) und heißen jetzt Mandy, Cassy und Betty; ältere Vorschaubilder zeigen deshalb noch die alten Namen.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Eigener Wunsch-/Herz-Mechanismus mit Quoten und Cooldowns, aus dem Trinkgeld-Anteil abgezweigt (zusammen ca. 6 % je Klopfen). Neuer Vorrat im Coin-Shop mit Preisskalierung nach Standort. Die Auftritte nutzen dieselbe Inszenierung wie die Sonderbesuche (Titelkarte, Zoom, Sprechblase, Blinzeln). Test-Schalter ?door=… und ?hang=…; neues Test-Skript ladies-e2e, door-e2e um die Quoten erweitert. Zuvor wurde das Konzept als Plan mit Rechnungen (Spar-Zeiten je Spielstufe) festgehalten.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Ersatz: Aufnahmen aus dem Entwicklungsstand der Zeit, kein APK-Build vorhanden</p>
+<ul class="gallery landscape">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.0-beta/v0.13.0-beta_01.webp" data-caption="Neuer Bereich „Vorrat“ im Coin-Shop"><img src="assets/img/gpu-tycoon/versionen/v0.13.0-beta/v0.13.0-beta_01.webp" alt="Neuer Bereich „Vorrat“ im Coin-Shop" width="1830" height="824" loading="lazy" decoding="async"></button><span>Neuer Bereich „Vorrat“ im Coin-Shop</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.0-beta/v0.13.0-beta_02.webp" data-caption="Titelkarte MANDY"><img src="assets/img/gpu-tycoon/versionen/v0.13.0-beta/v0.13.0-beta_02.webp" alt="Titelkarte MANDY" width="1830" height="824" loading="lazy" decoding="async"></button><span>Titelkarte MANDY</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.0-beta/v0.13.0-beta_03.webp" data-caption="Cassy hat einen Wunsch"><img src="assets/img/gpu-tycoon/versionen/v0.13.0-beta/v0.13.0-beta_03.webp" alt="Cassy hat einen Wunsch" width="1830" height="824" loading="lazy" decoding="async"></button><span>Cassy hat einen Wunsch</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.0-beta/v0.13.0-beta_04.webp" data-caption="Betty hat einen Wunsch"><img src="assets/img/gpu-tycoon/versionen/v0.13.0-beta/v0.13.0-beta_04.webp" alt="Betty hat einen Wunsch" width="1830" height="824" loading="lazy" decoding="async"></button><span>Betty hat einen Wunsch</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.0-beta/v0.13.0-beta_05.webp" data-caption="Mandy bei 5 Herzen"><img src="assets/img/gpu-tycoon/versionen/v0.13.0-beta/v0.13.0-beta_05.webp" alt="Mandy bei 5 Herzen" width="1830" height="824" loading="lazy" decoding="async"></button><span>Mandy bei 5 Herzen</span></li>
+</ul>
+<h3 class="section-title" data-i18n="t027b1b49b2">Making-of</h3>
+<ul class="gallery making-of">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.0-beta/making-of/konzept-nachbarin-blond.webp" data-caption="Gewähltes Konzept der blonden Nachbarin (Variante 2 aus Runde 2)"><img src="assets/img/gpu-tycoon/versionen/v0.13.0-beta/making-of/konzept-nachbarin-blond.webp" alt="Gewähltes Konzept der blonden Nachbarin (Variante 2 aus Runde 2)" width="720" height="1280" loading="lazy" decoding="async"></button><span>Gewähltes Konzept der blonden Nachbarin (Variante 2 aus Runde 2)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.0-beta/making-of/konzept-nachbarin-rot.webp" data-caption="Konzeptbild der rothaarigen Nachbarin"><img src="assets/img/gpu-tycoon/versionen/v0.13.0-beta/making-of/konzept-nachbarin-rot.webp" alt="Konzeptbild der rothaarigen Nachbarin" width="720" height="1280" loading="lazy" decoding="async"></button><span>Konzeptbild der rothaarigen Nachbarin</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.0-beta/making-of/nachbarinnen-lineup.webp" data-caption="Die drei Nachbarinnen zusammen (Wachen-Pose, ernst/streng, nicht anzüglich)"><img src="assets/img/gpu-tycoon/versionen/v0.13.0-beta/making-of/nachbarinnen-lineup.webp" alt="Die drei Nachbarinnen zusammen (Wachen-Pose, ernst/streng, nicht anzüglich)" width="1280" height="720" loading="lazy" decoding="async"></button><span>Die drei Nachbarinnen zusammen (Wachen-Pose, ernst/streng, nicht anzüglich)</span></li>
+</ul>
+</article>
+
+<article class="ver" id="v-0-13-1-beta">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.13.1-beta – Abhäng-Posen, Wache, Ich-Form</h2>
+<span class="ver-date" translate="no">25.11.2026</span>
+<span class="ver-badge dev" data-i18n="tc6588528e9">Kein APK-Build</span>
+<span class="ver-badge format" data-i18n="t7f75cf96be">Querformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Die Nachbarinnen hängen jetzt in 4 Posen ab: auf dem Tisch sitzen, am Tisch anlehnen, in den PC schauen, im Sessel lesen</li>
+<li>Posenwechsel alle 1,5–3 Minuten mit Überblendung; Blinzeln</li>
+<li>Klopft ein Gauner, während eine Dame da ist, steht sie als Wache neben der Tür</li>
+<li>Sprechblasen jetzt in Ich-Form der Figur; Belohnungen als Hinweis-Toast</li>
+<li>Alle 9 Sprachen</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Die Damen sollen nicht nur an der Tür vorbeikommen, sondern ins Spiel hineinwachsen – abhängen, zuschauen, blinzeln. Das war ein Weg über mehrere Iterationen: Die ersten Versuche zeigten die Dame noch klein im Hintergrund und nicht passend zum Raum, dann kam eine gemalte, an den Raum angepasste Version; eine Variante mit rosa Haartönung wurde verworfen. Zusätzlich bekam jede Dame eine eigene Wachen-Pose (Arme verschränkt), und die Sprechblasen wurden in die Ich-Form umgeschrieben, damit es persönlicher klingt.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Posen werden relativ zu Spieler und Tisch skaliert (Profil und Frontansicht, Tag/Nacht), mit Überblendung und Blink-Bild. Ein Screenshot-Skript (hangpose-shots) fotografiert alle Posen und Wachen automatisch zur Kontrolle; ladies-e2e und door-e2e wurden angepasst. Der frühere Sessel-Platz in der Werkstatt wurde entfernt.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Ersatz: Aufnahmen aus dem Entwicklungsstand der Zeit, kein APK-Build vorhanden</p>
+<ul class="gallery landscape">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.1-beta/v0.13.1-beta_01.webp" data-caption="Auf dem Tisch sitzen (Profil-Garage, Tag)"><img src="assets/img/gpu-tycoon/versionen/v0.13.1-beta/v0.13.1-beta_01.webp" alt="Auf dem Tisch sitzen (Profil-Garage, Tag)" width="1830" height="824" loading="lazy" decoding="async"></button><span>Auf dem Tisch sitzen (Profil-Garage, Tag)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.1-beta/v0.13.1-beta_02.webp" data-caption="Am Tisch anlehnen (Werkstatt, Nacht)"><img src="assets/img/gpu-tycoon/versionen/v0.13.1-beta/v0.13.1-beta_02.webp" alt="Am Tisch anlehnen (Werkstatt, Nacht)" width="1830" height="824" loading="lazy" decoding="async"></button><span>Am Tisch anlehnen (Werkstatt, Nacht)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.1-beta/v0.13.1-beta_03.webp" data-caption="Neugierig in den PC schauen"><img src="assets/img/gpu-tycoon/versionen/v0.13.1-beta/v0.13.1-beta_03.webp" alt="Neugierig in den PC schauen" width="1830" height="824" loading="lazy" decoding="async"></button><span>Neugierig in den PC schauen</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.1-beta/v0.13.1-beta_04.webp" data-caption="Im Sessel im Hintergrund lesen"><img src="assets/img/gpu-tycoon/versionen/v0.13.1-beta/v0.13.1-beta_04.webp" alt="Im Sessel im Hintergrund lesen" width="1830" height="824" loading="lazy" decoding="async"></button><span>Im Sessel im Hintergrund lesen</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.1-beta/v0.13.1-beta_05.webp" data-caption="Wache an der Tür: der Gauner erschrickt"><img src="assets/img/gpu-tycoon/versionen/v0.13.1-beta/v0.13.1-beta_05.webp" alt="Wache an der Tür: der Gauner erschrickt" width="1830" height="824" loading="lazy" decoding="async"></button><span>Wache an der Tür: der Gauner erschrickt</span></li>
+</ul>
+<h3 class="section-title" data-i18n="t027b1b49b2">Making-of</h3>
+<ul class="gallery making-of">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.1-beta/making-of/posen-uebersicht.webp" data-caption="Die 4 Posen der Nachbarinnen (Sitzen, Anlehnen, Reinschauen, Lesen)"><img src="assets/img/gpu-tycoon/versionen/v0.13.1-beta/making-of/posen-uebersicht.webp" alt="Die 4 Posen der Nachbarinnen (Sitzen, Anlehnen, Reinschauen, Lesen)" width="946" height="1162" loading="lazy" decoding="async"></button><span>Die 4 Posen der Nachbarinnen (Sitzen, Anlehnen, Reinschauen, Lesen)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.13.1-beta/making-of/iteration-peek.webp" data-caption="Iterationen der „Reinschauen“-Pose: aufgeklebt → gemalt (rosa Variante verworfen) → Endversion"><img src="assets/img/gpu-tycoon/versionen/v0.13.1-beta/making-of/iteration-peek.webp" alt="Iterationen der „Reinschauen“-Pose: aufgeklebt → gemalt (rosa Variante verworfen) → Endversion" width="1310" height="838" loading="lazy" decoding="async"></button><span>Iterationen der „Reinschauen“-Pose: aufgeklebt → gemalt (rosa Variante verworfen) → Endversion</span></li>
+</ul>
+</article>
+
+<article class="ver" id="v-0-14-0-beta">
+<header class="ver-head">
+<div class="ver-kicker">
+<h2 class="ver-id" translate="no">Version 0.14.0-beta – Abhäng-Szenen in allen Räumen</h2>
+<span class="ver-date" translate="no">02.12.2026</span>
+<span class="ver-badge apk" data-i18n="ta9f76dffbc">Aus dem APK-Build</span>
+<span class="ver-badge format" data-i18n="t7f75cf96be">Querformat</span>
+</div>
+</header>
+<h3 class="ver-sub" data-i18n="tb53bf9e4e9">Was neu ist</h3>
+<ul class="ver-notes" lang="de"><li>Die Nachbarinnen hängen in jedem Raum ab: Profil-Garage, Front-Garage, Werkstatt, Laden, Fabrik und Chipfabrik – Tag und Nacht</li>
+<li>Zwei Posen: neben dem Spieler in den PC schauen oder im vorhandenen Sessel lesen</li>
+<li>Posenwechsel alle 1,5–3 Minuten mit Überblendung</li>
+<li>Nachts mit angepasster Beleuchtung (Lampen- bzw. Monitor-Schimmer)</li>
+<li>Wache an der Tür mit verschränkten Armen</li>
+<li>Alte Pose „auf dem Tisch sitzen“ und „anlehnen“ entfällt</li>
+<li>Hinweis: interner Testbuild, nicht veröffentlicht</li></ul>
+<div class="ver-split">
+<div class="ver-block">
+<h3 data-i18n="t9391d19932">Entstehung – kreativ</h3>
+<p lang="de">Die Posen wurden von 4 auf 2 reduziert, dafür in jedem Raum gemalt und passend beleuchtet: Wenn sie nicht stimmig im Raum sitzt, wirkt sie wie ein Aufkleber. Deshalb liegen Dame und überdeckende Möbelkante (Armlehne, Decke) als eigene Ebenen auf der Raumplatte, mit Kontaktschatten, und bei Nacht ist die Helligkeit raumtypisch abgestimmt. Auch die Wachen-Pose ging durch mehrere Fassungen (ernster und etwas milder) – umgesetzt wurde die gemalte Pose mit verschränkten Armen. Ergebnisse jeder Runde wurden von M-TEC in Kontaktbögen begutachtet, bevor sie ins Spiel kamen.</p>
+</div>
+<div class="ver-block">
+<h3 data-i18n="t2045afeacb">Entstehung – technisch</h3>
+<p lang="de">Die lebende Spielerfigur bleibt unverändert (Outfits, weibliche Figur); nur Dame und Kantenüberdeckung sind Overlays. Tests: ladies-e2e, door-e2e und lofi-e2e sowie ein Screenshot-Skript für alle Posen. Prüfungen: 9 Sprachen × 1432 Textschlüssel, Glyph-Check, TypeScript-Build. Wie alle Builds entsteht auch dieser mit KI-Hilfe, in Zusammenarbeit mit M-TEC. Verpackt als signierte Android-App (Capacitor, versionCode 19, minSdk 24, targetSdk 36) mit JDK 21 und Android-SDK 36; APK 19,5 MB. Nichts davon ist veröffentlicht – der Play-Store-Upload braucht die Freigabe von M-TEC.</p>
+</div>
+</div>
+<h3 class="section-title" data-i18n="t597b6356e6">Screenshots</h3>
+<p class="ver-origin" lang="de">Original aus dem gebauten Release/Debug-APK (Web-Build, im Browser gerendert)</p>
+<ul class="gallery landscape">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.14.0-beta/v0.14.0-beta_01.webp" data-caption="Garage (Tag): Mandy schaut in den PC"><img src="assets/img/gpu-tycoon/versionen/v0.14.0-beta/v0.14.0-beta_01.webp" alt="Garage (Tag): Mandy schaut in den PC" width="1830" height="824" loading="lazy" decoding="async"></button><span>Garage (Tag): Mandy schaut in den PC</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.14.0-beta/v0.14.0-beta_02.webp" data-caption="Werkstatt (Nacht): Cassy schaut zu"><img src="assets/img/gpu-tycoon/versionen/v0.14.0-beta/v0.14.0-beta_02.webp" alt="Werkstatt (Nacht): Cassy schaut zu" width="1830" height="824" loading="lazy" decoding="async"></button><span>Werkstatt (Nacht): Cassy schaut zu</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.14.0-beta/v0.14.0-beta_03.webp" data-caption="PC-Laden: Betty schaut zu"><img src="assets/img/gpu-tycoon/versionen/v0.14.0-beta/v0.14.0-beta_03.webp" alt="PC-Laden: Betty schaut zu" width="1830" height="824" loading="lazy" decoding="async"></button><span>PC-Laden: Betty schaut zu</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.14.0-beta/v0.14.0-beta_04.webp" data-caption="Chipfabrik (Nacht)"><img src="assets/img/gpu-tycoon/versionen/v0.14.0-beta/v0.14.0-beta_04.webp" alt="Chipfabrik (Nacht)" width="1830" height="824" loading="lazy" decoding="async"></button><span>Chipfabrik (Nacht)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.14.0-beta/v0.14.0-beta_05.webp" data-caption="Wache an der Tür: der Scalper fragt, Cassy passt auf"><img src="assets/img/gpu-tycoon/versionen/v0.14.0-beta/v0.14.0-beta_05.webp" alt="Wache an der Tür: der Scalper fragt, Cassy passt auf" width="1830" height="824" loading="lazy" decoding="async"></button><span>Wache an der Tür: der Scalper fragt, Cassy passt auf</span></li>
+</ul>
+<h3 class="section-title" data-i18n="t027b1b49b2">Making-of</h3>
+<ul class="gallery making-of">
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.14.0-beta/making-of/wache-varianten.webp" data-caption="Wachen-Pose: zwei Fassungen (ernster und etwas milder)"><img src="assets/img/gpu-tycoon/versionen/v0.14.0-beta/making-of/wache-varianten.webp" alt="Wachen-Pose: zwei Fassungen (ernster und etwas milder)" width="1522" height="484" loading="lazy" decoding="async"></button><span>Wachen-Pose: zwei Fassungen (ernster und etwas milder)</span></li>
+<li><button type="button" class="shot" data-full="assets/img/gpu-tycoon/versionen/v0.14.0-beta/making-of/peek-endversion.webp" data-caption="Endgültige gemalte „Reinschauen“-Posen der drei Nachbarinnen (Profil)"><img src="assets/img/gpu-tycoon/versionen/v0.14.0-beta/making-of/peek-endversion.webp" alt="Endgültige gemalte „Reinschauen“-Posen der drei Nachbarinnen (Profil)" width="997" height="584" loading="lazy" decoding="async"></button><span>Endgültige gemalte „Reinschauen“-Posen der drei Nachbarinnen (Profil)</span></li>
+</ul>
+</article>
+</div>
+
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div data-i18n="t42ddd58251">© 2026 M-TEC · <a href="https://www.youtube.com/@m4-tec" target="_blank" rel="noopener">YouTube-Kanal @m4-tec</a> · Kontakt: <a href="mailto:mtec.yt@yahoo.com">mtec.yt@yahoo.com</a></div>
+<div><a href="archiv.html" data-i18n="t83c33d3e51">News-Archiv</a> · <a href="quellen.html" data-i18n="t606e08cdd5">Quellenliste</a> · <a href="impressum.html" data-i18n="t5c3175413b">Impressum</a> · <a href="datenschutz.html" data-i18n="t606838b247">Datenschutz</a> · <a href="https://mtecyt.github.io/gpu-tycoon/privacy/" data-i18n="tdf00029c14">Datenschutz GPU Tycoon (App)</a></div>
+<div style="flex-basis:100%" data-i18n="tce05a1577e">Inhalte teilweise KI-gestützt erstellt. Alle Markennamen gehören ihren Inhabern.</div>
+</div></footer>
+<dialog class="lightbox" id="lightbox" aria-label="Screenshot-Großansicht" data-i18n-attr="aria-label:te59fec0d12">
+<button type="button" class="lb-close" aria-label="Schließen" data-i18n-attr="aria-label:t44424b1870">×</button>
+<button type="button" class="lb-nav lb-prev" aria-label="Vorheriger Screenshot" data-i18n-attr="aria-label:tc209be0342">←</button>
+<figure><img alt=""><figcaption></figcaption></figure>
+<button type="button" class="lb-nav lb-next" aria-label="Nächster Screenshot" data-i18n-attr="aria-label:t7e89e2f31a">→</button>
+</dialog>
+<script src="assets/app.js?v=gtv3" defer></script>
+<script src="assets/versionen.js?v=gtv3" defer></script>
+</body>
+</html>
