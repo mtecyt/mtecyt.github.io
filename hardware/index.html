@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title data-i18n="t9a94773467">News &amp; Leaks zu Hardware, Software und Games – M-TEC</title>
-<meta name="description" content="M-TEC: News und Leaks zu Hardware, Software und Games, dazu Hardware-Tests und Gebraucht-Hardware – vom Team M-TEC." data-i18n-attr="content:tddb9b400e4">
+<title data-i18n="tb782aa1c36">News &amp; Leaks zu Hardware, Software, Games und Finanzen – M-TEC</title>
+<meta name="description" content="M-TEC: News und Leaks zu Hardware, Software, Games und Finanzen, dazu Hardware-Tests und Gebraucht-Hardware – vom Team M-TEC." data-i18n-attr="content:t96b8eeb205">
 <link rel="icon" href="assets/img/gpu-tycoon-icon.png">
-<link rel="stylesheet" href="assets/style.css?v=5b510d694f1c">
-<link rel="stylesheet" href="assets/hot.css?v=5b510d694f1c">
-<script src="assets/i18n.js?v=5b510d694f1c"></script>
+<link rel="stylesheet" href="assets/style.css?v=fd3101d18e25">
+<link rel="stylesheet" href="assets/hot.css?v=fd3101d18e25">
+<script src="assets/i18n.js?v=fd3101d18e25"></script>
 </head>
 <body>
 <header class="site-header"><div class="wrap">
-<a class="brand" href="index.html"><b translate="no">M<i>-</i>TEC</b><small data-i18n="t7fa2831de9">Hardware, Software und Games</small></a>
+<a class="brand" href="index.html"><b translate="no">M<i>-</i>TEC</b><small data-i18n="tc78dfeb592">Hardware, Software, Games und Finanzen</small></a>
 <div class="lang-switch" id="lang-switch"></div>
 <button class="nav-toggle" aria-label="Menü" aria-expanded="false" data-i18n-attr="aria-label:t0ebbd1b8c8">≡</button>
 <nav class="nav"><a href="index.html" class="active" aria-current="page" data-i18n="t952f375412">Start</a><a href="archiv.html" data-i18n="td9431e38c8">Archiv</a><a href="hardware-tests.html" data-i18n="ted1715b227">Hardware-Tests</a><a href="gebraucht.html" data-i18n="tca1c900748">Gebraucht-Hardware</a><a href="downloads.html" data-i18n="ta862c2b21b">Downloads</a><a href="ueber-uns.html" data-i18n="t3c8c7b740f">Über uns</a><a href="impressum.html" data-i18n="t5c3175413b">Impressum</a><a href="https://www.youtube.com/@m4-tec" target="_blank" rel="noopener" class="nav-ext" data-i18n="tac9f0132bf">YouTube-Kanal ↗</a></nav>
@@ -21,8 +21,8 @@
 
 <section class="hero"><div class="wrap">
 <p class="eyebrow" data-i18n="t7fde5affce">News-Ticker · Stand <span id="news-updated">–</span></p>
-<h1 data-i18n="t88607320c9">Hardware, Software und Games: News und Leaks.</h1>
-<p data-i18n="t1a45617d60">Grafikkarten, Prozessoren, Speicher und Gebraucht-Hardware – und jetzt auch Windows, Linux und Games. Jede Meldung mit Quelle und klarer Kennzeichnung: <b>News</b> ist bestätigt, <b>Leak</b> ist unbestätigt.</p>
+<h1 data-i18n="t73dfa980f4">Hardware, Software, Games und Finanzen: News und Leaks.</h1>
+<p data-i18n="tfd36958b8a">Grafikkarten, Prozessoren, Speicher und Gebraucht-Hardware – dazu Windows, Linux, Games und neu Finanzen: Tech-News mit Börsen- oder Krypto-Bezug. Jede Meldung mit Quelle und klarer Kennzeichnung: <b>News</b> ist bestätigt, <b>Leak</b> ist unbestätigt.</p>
 </div></section>
 <section class="section" aria-label="News-Ticker" data-i18n-attr="aria-label:t1eef4440e5"><div class="wrap">
 <p class="preview-note" id="preview-banner" hidden></p>
@@ -41,12 +41,14 @@
 <button type="button" class="chip" data-group="bereich" data-filter="hardware" aria-pressed="false" data-i18n="tb76ab65957">Hardware</button>
 <button type="button" class="chip" data-group="bereich" data-filter="software" aria-pressed="false" data-i18n="t9ad052271e">Software</button>
 <button type="button" class="chip" data-group="bereich" data-filter="games" aria-pressed="false" data-i18n="t398ed32981">Games</button>
+<button type="button" class="chip" data-group="bereich" data-filter="finanzen" aria-pressed="false" data-i18n="t8fb9bcfb18">Finanzen</button>
 </div>
 </div>
 <div class="carousel-tools"><span class="count" id="news-count" aria-live="polite"></span>
 <button class="arrow" id="car-prev" type="button" aria-label="Vorherige Meldungen" data-i18n-attr="aria-label:t621ac6cf44">&#8592;</button>
 <button class="arrow" id="car-next" type="button" aria-label="Nächste Meldungen" data-i18n-attr="aria-label:t1a8d270922">&#8594;</button></div>
 </div>
+<p class="fin-note" id="fin-note" hidden></p>
 <div class="carousel" id="carousel" role="region" aria-roledescription="Karussell" aria-label="Aktuelle Meldungen" data-i18n-attr="aria-label:tbf174c265d">
 <div class="track" id="news-list" tabindex="-1"><p class="empty" data-i18n="t385286f3c2">Lade Ticker …</p></div>
 <div class="progress" aria-hidden="true"><span id="car-progress"></span></div>
@@ -68,7 +70,7 @@
 <div><h3 data-i18n="tda879d3d5c">So lesen Sie den Ticker</h3><ul>
 <li data-i18n="t007e06af63"><span class="badge news">News</span>&nbsp; offiziell bestätigt oder selbst getestet</li>
 <li data-i18n="t3452939e85"><span class="badge leak">Leak</span>&nbsp; unbestätigt, mit Zuverlässigkeit</li>
-<li data-i18n="td380a9e4f9"><span class="badge area">Hardware</span> <span class="badge area">Windows</span>&nbsp; Bereich bzw. Thema – oben nach Hardware, Software oder Games filtern</li>
+<li data-i18n="t70f973bcc6"><span class="badge area">Hardware</span> <span class="badge area">Windows</span>&nbsp; Bereich bzw. Thema – oben nach Hardware, Software, Games oder Finanzen filtern</li>
 <li data-i18n="t7c5ca39caa">Die Zuverlässigkeit ist unsere Einschätzung der Quelle, keine Garantie. <a href="quellen.html">Quellenliste</a></li></ul></div>
 <div><h3 data-i18n="tac42f84884">Neu bei M-TEC</h3><ul>
 <li data-i18n="tc2425719fa"><a href="hardware-tests.html">Hardware-Tests</a> von M-TEC (bald)</li>
@@ -91,10 +93,10 @@
 <script>
 window.MTEC_HOT_CONFIG = { mode: "http", endpoint: "https://mtec-hot-news.mtec-hot.workers.dev" };
 </script>
-<script src="assets/hot-votes.js?v=5b510d694f1c"></script>
-<script src="assets/hot.js?v=5b510d694f1c"></script>
-<script src="assets/app.js?v=5b510d694f1c" defer></script>
-<script src="data/news.js?v=5b510d694f1c"></script>
-<script src="data/latest-video.js?v=5b510d694f1c"></script>
+<script src="assets/hot-votes.js?v=fd3101d18e25"></script>
+<script src="assets/hot.js?v=fd3101d18e25"></script>
+<script src="assets/app.js?v=fd3101d18e25" defer></script>
+<script src="data/news.js?v=fd3101d18e25"></script>
+<script src="data/latest-video.js?v=fd3101d18e25"></script>
 </body>
 </html>

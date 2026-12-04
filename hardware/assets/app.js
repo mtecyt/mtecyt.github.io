@@ -119,8 +119,8 @@ I18N.ready.then(function () {
     var f = e.bild && e.bild.datei;
     return /^assets\/img\/news\/[\w.-]+\.webp$/.test(f || "") ? f : "";
   }
-  // Bereich: "hardware" (Standard, auch für ältere Einträge ohne Feld), "software" oder "games"
-  var AREA_NAMES = { hardware: T("area_hardware"), software: T("area_software"), games: T("area_games") };
+  // Bereich: "hardware" (Standard, auch für ältere Einträge ohne Feld), "software", "games" oder "finanzen"
+  var AREA_NAMES = { hardware: T("area_hardware"), software: T("area_software"), games: T("area_games"), finanzen: T("area_finanzen") };
   function area(e) { return AREA_NAMES[e.bereich] ? e.bereich : "hardware"; }
   function areaName(e) { return AREA_NAMES[area(e)]; }
   function topic(e) { return (e.themen && e.themen[0]) || areaName(e); }
@@ -156,7 +156,7 @@ I18N.ready.then(function () {
     var rel = e.zuverlaessigkeit || {};
     var h = '<div class="labels"><span class="badge ' + (isLeak ? "leak" : "news") + '">' + esc(T("label_" + e.label)) + "</span>";
     if (isLeak) h += '<span class="badge plain" title="' + esc(T("reliability_title")) + '">' + esc(T("reliability", { stufe: level(rel.stufe) })) + "</span>";
-    h += '<span class="badge area" title="' + esc(T("area_title", { name: areaName(e) })) + '">' + esc(topic(e)) + "</span>";
+    h += '<span class="badge area' + (area(e) === "finanzen" ? " fin" : "") + '" title="' + esc(T("area_title", { name: areaName(e) })) + '">' + esc(topic(e)) + "</span>";
     if (!e.approved) h += '<span class="badge draft" title="' + esc(T("draft_title")) + '">' + esc(T("draft")) + "</span>";
     return h + "</div>";
   }
@@ -192,6 +192,7 @@ I18N.ready.then(function () {
     // Stufe 1: Kurzfassung (2–4 Sätze). Stufe 2 (Weiterlesen): voller Bericht + Quell-Links.
     h += '<p class="kurz"' + la + ">" + esc(shortText(e)) + "</p>";
     if (isLeak) h += '<p class="rel-note"><b>' + esc(T("leak_unconfirmed")) + "</b> " + esc(T("reliability", { stufe: level(rel.stufe) })) + (rel.hinweis ? '. <span' + la + ">" + esc(rel.hinweis) + "</span>" : "") + "</p>";
+    if (area(e) === "finanzen") h += '<p class="rel-note fin-hint"><b>' + esc(T("fin_note_lead")) + "</b> " + esc(T("fin_note")) + "</p>";
     h += '<button type="button" class="more-btn" data-expand aria-expanded="false" aria-controls="detail-full">' + esc(T("read_more")) + ' <span aria-hidden="true">↓</span></button>';
     h += '<div class="detail-full" id="detail-full" hidden>';
     h += '<h3 class="full-h">' + esc(T("full_report")) + '</h3><p class="body"' + la + ">" + esc(e.zusammenfassung) + "</p>";
@@ -254,12 +255,12 @@ I18N.ready.then(function () {
       if (m) { if (m.classList.contains("detail-media")) m.remove(); else { m.classList.add("noimg"); t.remove(); } }
     }
   }, true);
-  // Zwei Filtergruppen: Art (alle/News/Leak) und Bereich (alle/hardware/software/games).
+  // Zwei Filtergruppen: Art (alle/News/Leak) und Bereich (alle/hardware/software/games/finanzen).
   // Chips sind echte <button>s (Tastatur: Tab + Enter/Leertaste), aria-pressed zeigt die Auswahl je Gruppe.
   // Die Auswahl steht nur in der Adresse (?art=…&bereich=…), es wird nichts gespeichert (keine Cookies/kein Storage).
-  var FILTER_VALUES = { art: ["alle", "News", "Leak"], bereich: ["alle", "hardware", "software", "games"] };
+  var FILTER_VALUES = { art: ["alle", "News", "Leak"], bereich: ["alle", "hardware", "software", "games", "finanzen"] };
   // Alte bzw. alternative Adress-Werte weiterleiten statt zu ignorieren (z. B. ?bereich=Software, ?bereich=spiele).
-  var FILTER_ALIASES = { bereich: { sw: "software", spiele: "games", game: "games", gaming: "games", hw: "hardware" }, art: { news: "News", leak: "Leak", leaks: "Leak" } };
+  var FILTER_ALIASES = { bereich: { sw: "software", spiele: "games", game: "games", gaming: "games", hw: "hardware", finance: "finanzen", finanz: "finanzen", fin: "finanzen", boerse: "finanzen", "börse": "finanzen", markets: "finanzen" }, art: { news: "News", leak: "Leak", leaks: "Leak" } };
   function readFilterState() {
     var st = { art: "alle", bereich: "alle" };
     try {
@@ -286,6 +287,9 @@ I18N.ready.then(function () {
       var g = x.getAttribute("data-group") || "art";
       x.setAttribute("aria-pressed", st[g] === x.getAttribute("data-filter") ? "true" : "false");
     });
+    // Hinweis "Keine Anlageberatung" nur in der Finanzen-Ansicht
+    var fn = document.getElementById("fin-note");
+    if (fn) { if (!fn.firstChild) fn.innerHTML = "<b>" + esc(T("fin_note_lead")) + "</b> " + esc(T("fin_note")); fn.hidden = st.bereich !== "finanzen"; }
   }
   function matchesFilter(e, st) {
     return (st.art === "alle" || e.label === st.art) && (st.bereich === "alle" || area(e) === st.bereich);

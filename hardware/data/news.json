@@ -7,45 +7,458 @@
   },
   "eintraege": [
     {
-      "id": "2026-12-03-windows11-firewire-usb-treiber-abgekuendigt",
-      "datum": "2026-12-03T11:06:00+01:00",
+      "id": "2026-12-04-trump-tsmc-arizona-spatenstich",
+      "datum": "2026-12-04T17:30:00+01:00",
       "label": "News",
-      "bereich": "software",
+      "bereich": "finanzen",
       "themen": [
-        "Windows"
+        "TSMC",
+        "Chipfertigung"
       ],
-      "kategorie": "Windows",
-      "titel": "Microsoft kündigt in Windows 11 mehrere alte I/O-Treiber ab: FireWire-Stack (IEEE 1394), EHCI/OHCI/UHCI, USB-C-TCPCI-Erweiterung und SerCx v1",
-      "schlagzeile": "Windows 11 verabschiedet sich langsam von FireWire und alten USB-Treibern",
-      "kurz": "Microsoft hat mehrere alte Treiber in Windows 11 als veraltet eingestuft, darunter den FireWire-Stack und die Treiber für alte USB-1.x- und USB-2.0-Controller. Noch funktioniert alles weiter, ein Entfernungsdatum gibt es nicht. Für alte Hardware kann das später relevant werden.",
-      "zusammenfassung": "Microsoft hat diese Woche eine Reihe von Ein- und Ausgabe-Komponenten in Windows 11 abgekündigt. Dazu gehört der Treiberstapel für IEEE 1394, besser bekannt als FireWire oder i.LINK, der früher für DV-Camcorder, externe Laufwerke und Audio-Interfaces verbreitet war. Ebenfalls abgekündigt sind die alten Host-Controller-Treiber EHCI, OHCI und UHCI für USB 2.0 und USB 1.x. Moderne PCs nutzen laut Neowin xHCI-Controller, die auch alte USB-Geräte bedienen; normale USB-Geräte sind deshalb nicht betroffen. Dazu kommen die USB-C-Erweiterung TCPCI (UcmTcpciCx.sys), der ChipIdea-USB-Function-Treiber und Version 1 des Serial Framework (SerCx). Abkündigung heißt: Die Teile werden nicht weiterentwickelt, funktionieren aber vorerst weiter, ein Entfernungsdatum hat Microsoft nicht genannt. Wer alte FireWire-Karten oder sehr alte Mainboards mit reinen USB-2.0-Controllern nutzt, sollte das im Blick behalten.",
+      "kategorie": null,
+      "titel": "Trump setzt Spatenstich für die fünfte Ausbaustufe von TSMC Arizona – Teil einer Investition von 265 Milliarden Dollar",
+      "schlagzeile": "TSMC Arizona: Trump setzt Spatenstich für fünfte Ausbaustufe",
+      "kurz": "Präsident Trump hat am Freitag den Spatenstich für die fünfte Phase des TSMC-Campus in Phoenix gesetzt, Teil einer Investition von 265 Milliarden US-Dollar. Jensen Huang war nicht dabei, Nvidia schickte andere Führungskräfte. Trump sagte, TSMC werde wahrscheinlich auch in Texas bauen.",
+      "zusammenfassung": "Der Spatenstich für die fünfte Phase des TSMC-Campus in Phoenix gehört laut Reuters zu einer Investition von 265 Milliarden US-Dollar und gilt als Test für den Plan, modernste Chipfertigung in die USA zurückzuholen. Für die jüngste Ausbaustufe werden laut ABC News und Fox News mehr als 10.000 direkte Arbeitsplätze erwartet. Im Juli hatte TSMC eine Erweiterung seiner US-Investitionen um 100 Milliarden Dollar angekündigt. Die erste Fabrik in Arizona läuft in Serie, die zweite soll im dritten Quartal 2027 starten. Insgesamt soll der Standort aus 12 Fertigungs- und Packaging-Anlagen sowie einem Forschungszentrum bestehen. Nvidia ist TSMCs größter Kunde, Apple folgt dicht dahinter. Jensen Huang reiste nicht mit, Nvidia teilte mit, er sei nach einer Woche in Washington in Santa Clara bei der Arbeit, und andere Führungskräfte vertreten das Unternehmen. Trump sagte am Freitag, TSMC werde wahrscheinlich auch eine Anlage in Texas bauen. TSMC prüft dort laut Reuters eine geplante Fabrik für 22,6 Milliarden Dollar, bei der eine Grundsteuererleichterung entscheidend sei. Mit einer Aktienbewegung von TSMC hat die Meldung in unseren Quellen keinen belegten Zusammenhang.",
       "quelle": {
-        "name": "Neowin",
-        "url": "https://www.neowin.net/news/microsoft-hints-windows-11-to-lose-many-usb-components-apple-firewire-and-more/"
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push-5066896"
       },
       "weitere_links": [
         {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/Windows-Probleme-nach-Update-alte-USB-und-FireWire-Treiber-fliegen-raus-11547304.html"
+          "name": "azfamily: Trump beim TSMC-Spatenstich (Live)",
+          "url": "https://www.azfamily.com/2026/12/03/trump-expected-tsmc-groundbreaking-latest-arizona-expansion/"
+        },
+        {
+          "name": "CBS News: Trump besucht TSMC-Standort in Phoenix",
+          "url": "https://www.cbsnews.com/news/trump-visit-tsmc-semiconductor-facility-phoenix-nvidia/"
         }
       ],
       "tags": [
-        "Windows 11",
-        "FireWire",
-        "USB",
-        "Treiber",
-        "Abkündigung"
+        "TSMC",
+        "Arizona",
+        "Trump",
+        "Chipfertigung",
+        "Nvidia"
       ],
       "approved": true,
       "freigabe": {
         "status": "freigegeben",
         "von": "M-TEC",
-        "am": "2026-12-03T22:35:41.266Z"
+        "am": "2026-12-04T18:53:51.759Z"
       },
       "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning window light: an old unbranded FireWire expansion card and a vintage tape camcorder without logos lying on a wooden desk next to a modern laptop, a coiled old cable with a small rectangular plug, a few dusty USB sticks, small terracotta accent from a pencil cup, documentary photo, no text, no logos.",
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo of a desert construction site in Arizona at the start of a new building phase: yellow excavator beside freshly turned sandy soil, a row of plain unmarked silver ceremonial shovels upright in a sand mound, orange survey stakes, distant mountains, clear blue sky, teal water tank; no people, no signs, no text.",
       "bild": {
-        "datei": "assets/img/news/2026-12-03-windows11-firewire-usb-treiber-abgekuendigt.webp",
+        "datei": "assets/img/news/2026-12-04-trump-tsmc-arizona-spatenstich.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-04-nvidia-10q-verspaetung-aktie-minus-8-prozent",
+      "datum": "2026-12-04T15:20:00+01:00",
+      "label": "Leak",
+      "bereich": "finanzen",
+      "themen": [
+        "Nvidia",
+        "SEC"
+      ],
+      "kategorie": null,
+      "zuverlaessigkeit": {
+        "stufe": "mittel-hoch",
+        "hinweis": "Quelle ist ein Reporter von Semafor (ungenannte Quellen), Reuters, CNBC und Bloomberg berichten darüber. Nvidia hat sich nicht geäußert, die SEC lehnte einen Kommentar ab.",
+        "begruendung": "Meldung stammt von Semafor-Reporter Rohan Goswami auf X, von Reuters, Investing.com, Benzinga und CNBC aufgegriffen. Nvidia hat laut Reuters nicht reagiert; ein EconoTimes-Artikel, wonach Nvidia die Einreichung für die kommenden Wochen angekündigt habe, ist nicht durch Nvidia oder die SEC belegt. EDGAR (data.sec.gov) zeigte am 4.12. gegen 19:16 Uhr Wiener Zeit weder 10-Q noch NT 10-Q."
+      },
+      "titel": "Nvidia soll Frist für den Quartalsbericht (10-Q) verpassen – Aktie verliert im Handel rund 9 %",
+      "schlagzeile": "Leak: Nvidia soll 10-Q verspäten – Aktie fällt zeitweise um rund 9 %",
+      "kurz": "Ein Reporter von Semafor meldet, dass Nvidia die Frist für den Quartalsbericht 10-Q bei der US-Börsenaufsicht am Freitag verpasst. Die Aktie fiel daraufhin um bis zu rund 9 %. Nvidia hat sich nicht geäußert, der Grund für die Verspätung ist unbekannt.",
+      "zusammenfassung": "Nvidia soll den am Freitag (4.12.) fälligen Quartalsbericht 10-Q für das dritte Geschäftsquartal nicht rechtzeitig bei der US-Börsenaufsicht SEC einreichen, berichtete ein Semafor-Reporter auf X unter Berufung auf ungenannte Quellen. Der Grund sei nicht bekannt, Nvidia antwortete auf eine Reuters-Anfrage nicht und die SEC lehnte einen Kommentar ab. Die Aktie fiel laut Yahoo Finance bis auf 136,51 Dollar, 9,3 % unter dem Vortagesschluss von 150,57 Dollar (Stand 19:48 Uhr Wiener Zeit, UTC+1); zuletzt notierte sie bei 139,21 Dollar, minus 7,5 %. Der Kurs liegt gemessen am Tagestief rund 43 % unter dem Rekordschluss von 239,24 Dollar (6.10.). Ungewöhnlich ist die Verspätung, weil Nvidia den 10-Q sonst am Tag der Zahlen einreicht. Finanzchefin Colette Kress hatte am Dienstag (1.12.) gesagt, man habe mehr Sorgfalt bei den Risikoangaben gebraucht und der Bericht komme bald. Unternehmen können mit dem Formular 12b-25 fünf zusätzliche Tage beantragen, in diesem Fall bis 9.12. Im SEC-Register EDGAR war am Freitag gegen 19:16 Uhr Wiener Zeit weder ein 10-Q noch eine Verspätungsmeldung gelistet. Ein Artikel von EconoTimes, Nvidia habe die Einreichung für die kommenden Wochen angekündigt, ist durch Nvidia oder die SEC nicht belegt. Hintergrund sind laufende Untersuchungen: Der US-Kongress prüft Nvidias Exportkontrollen und den Verbleib von KI-Chips in China, laut Reuters untersucht die SEC mögliche Bilanzfragen, und S&P Global Ratings stellte Nvidia wegen Zweifeln an der Unabhängigkeit des Verwaltungsrats auf Beobachtung für eine mögliche Herabstufung. Analyst Gil Luria von Davidson hält es für wahrscheinlich, dass Nvidia Angaben zur Aussage von Jensen Huang im Kongress ergänzt und die Verspätung dann nicht wesentlich wäre. Größere Sorge wären Korrekturen früherer Zahlen.",
+      "datum_hinweis": "Alle Kurse sind Zwischenstände vom Handelstag (Freitag, 4.12., 19:48 Uhr Wiener Zeit, UTC+1) laut Yahoo Finance; der Schlusskurs stand bei Redaktionsschluss noch nicht fest.",
+      "quelle": {
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539"
+      },
+      "weitere_links": [
+        {
+          "name": "Benzinga: Nvidia fällt um 7,7 %",
+          "url": "https://www.benzinga.com/markets/equities/26/12/63884869/stock-market-today-nvidia-10q-filing-delay-health-care-jobs-report"
+        },
+        {
+          "name": "CFO Dive: Kress zur Verzögerung des 10-Q",
+          "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
+        },
+        {
+          "name": "SEC EDGAR: Nvidia-Einreichungen",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q&dateb=&owner=include&count=10"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "10-Q",
+        "SEC",
+        "Aktie",
+        "Quartalsbericht"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:50.822Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm window-light desk: a thick stack of plain unmarked white paper held by a black binder clip with blank yellow sticky tabs beside an unbranded graphics card with two visible axial fans; terracotta plant pot blurred behind; no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-04-nvidia-10q-verspaetung-aktie-minus-8-prozent.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-04-oecd-warnt-ki-korrektur-weltwirtschaft",
+      "datum": "2026-12-04T14:57:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "OECD",
+        "KI-Aktien"
+      ],
+      "kategorie": null,
+      "titel": "OECD warnt: Eine Korrektur bei KI-Aktien könnte das Weltwirtschaftswachstum bremsen",
+      "schlagzeile": "OECD warnt: KI-Kurskorrektur könnte die Weltwirtschaft bremsen",
+      "kurz": "Die OECD hebt ihre Wachstumsprognose leicht an, nennt eine Neubewertung von KI-Aktien aber als großes Risiko. Hohe Schulden und gegenseitige Finanzierungen könnten sie verstärken. Zusammen mit hohen Energiepreisen würde das Wachstum 2027 um rund 0,7 Prozentpunkte drücken.",
+      "zusammenfassung": "Die OECD erwartet in ihrem am Freitag (4.12.) veröffentlichten Wirtschaftsausblick ein globales Wachstum von 3,2 % für 2026 und 3,3 % für 2027 und 2028, etwas mehr als in ihrer Juni-Prognose. Die Weltwirtschaft habe den Energieschock durch den Nahost-Konflikt besser verkraftet als erwartet, auch dank KI-Investitionen. Als großes Risiko nennt die OECD aber eine Neubewertung an den Finanzmärkten, falls die erwarteten Erträge der KI-Investitionen ausbleiben. Wachsende KI-bezogene Schulden und komplexe Finanzierungsmodelle könnten eine Korrektur verstärken und aufs Finanzsystem übergreifen. Simulationen zeigen laut OECD: Dauerhaft hohe Energiepreise zusammen mit einer zusätzlichen Korrektur der Aktienkurse und höheren Risikoaufschlägen könnten das globale Wachstum 2027 um etwa 0,7 und 2028 um etwa 0,6 Prozentpunkte senken. OECD-Generalsekretär Mathias Cormann sagte, die Puffer für den nächsten Schock seien dünn geworden. CNBC verweist darauf, dass am selben Tag ein breiter Tech-Ausverkauf nach Huangs Aussage im Senat und dem Bericht über OpenAIs Umsatz wieder einsetzte.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+      },
+      "weitere_links": [
+        {
+          "name": "OECD: Pressemitteilung zum Wirtschaftsausblick",
+          "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
+        }
+      ],
+      "tags": [
+        "OECD",
+        "KI-Blase",
+        "Wirtschaftsausblick",
+        "Aktienmarkt"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:51.468Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm window-light table: a tall, plausibly balanced stack of bare green circuit boards separated by cardboard spacers, olive and terracotta tones, window and plants blurred behind; no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-04-oecd-warnt-ki-korrektur-weltwirtschaft.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-04-bitcoin-50000-verschluesselung-angst",
+      "datum": "2026-12-04T13:04:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Bitcoin",
+        "Krypto"
+      ],
+      "kategorie": null,
+      "titel": "Bitcoin fällt nach NSA-Warnung zur Verschlüsselung unter 50.000 US-Dollar – größter Kapitulationstag laut Glassnode",
+      "schlagzeile": "Bitcoin fällt auf 50.000 Dollar – Angst vor KI-Angriffen auf Verschlüsselung",
+      "kurz": "Bitcoin ist nach Warnungen von US-Behörden und Tech-Konzernen zur Verschlüsselung am Donnerstag zweistellig eingebrochen und am Freitag bis an und zeitweise unter die Marke von 50.000 US-Dollar gefallen. Laut Reuters ist das der tiefste Stand seit August 2024. Ein Quantencomputer, der Bitcoin knacken kann, ist nicht bekannt; belegt ist bisher kein Angriff auf Bitcoin.",
+      "zusammenfassung": "Bitcoin ist am Donnerstag (3.12.) zeitweise um fast 14 % eingebrochen und fiel am Freitag (4.12.) unter 50.000 US-Dollar. Um 19:48 Uhr Wiener Zeit (UTC+1) notierte er bei Coinbase bei 49.562,97 Dollar, Yahoo Finance nannte 49.579,11 Dollar und ein Tagestief von 49.509,87 Dollar. Laut Reuters ist das der tiefste Stand seit August 2024, der Kryptomarkt verlor am Freitagvormittag weitere 100 Milliarden Dollar und Bitcoin binnen 48 Stunden rund 15 %. Auslöser war eine gemeinsame Erklärung von NSA, Cybersicherheitsbehörde CISA und dem Nationalen Cyberdirektor vom Mittwoch (2.12.): Die neuesten KI-Modelle hätten schwierige mathematische Probleme gelöst, was Folgen für heute genutzte Verschlüsselung habe. Die Behörden schreiben, das sei derzeit keine unmittelbare, weit verbreitete Bedrohung, nennen aber weder die betroffenen Verfahren noch Bitcoin. Dazu riefen unter anderem OpenAI, Anthropic, Apple, Google, Oracle und Cloudflare in fast gleichlautenden Mitteilungen zum schnellen Umstieg auf Post-Quanten-Verschlüsselung auf. Ein Quantencomputer, der Bitcoin knacken könnte, ist nicht bekannt: Die bisher gebauten Maschinen sind laut Reuters zu klein und fehleranfällig, und laut Decrypt gibt es keinen öffentlich belegten Angriff auf Bitcoins Verschlüsselung. Die Financial Times berichtete außerdem, die Entdeckungen beträfen den Algorithmus RSA nicht; Bitcoin nutzt ohnehin andere Verfahren. Laut Glassnode war Donnerstag der größte Kapitulationstag aller Zeiten, Anleger realisierten 4 Milliarden Dollar Verlust nach dem bisherigen Rekord von 3,2 Milliarden im Juni 2022. Dazu kamen laut CNBC über 2,7 Milliarden Dollar an Liquidationen im gesamten Kryptomarkt. Bitcoin lag zudem schon vorher mehr als 60 % unter dem Rekord von über 126.000 Dollar vom Oktober 2025 und litt laut CNBC unter höheren Zinsen und dem Anleger-Fokus auf KI-Aktien. Ob die Entdeckungen Bitcoin überhaupt betreffen, ist offen.",
+      "datum_hinweis": "Kurse und Prozentwerte laut den genannten Quellen, Stand Freitag (4.12.), 19:48 Uhr Wiener Zeit (UTC+1); sie ändern sich laufend. Die Quellen nennen leicht unterschiedliche Kurse und Tiefstwerte.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+      },
+      "weitere_links": [
+        {
+          "name": "Reuters (via Investing.com): Bitcoin fällt Richtung 50.000 Dollar",
+          "url": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+        },
+        {
+          "name": "Reuters: NSA und Tech-Konzerne warnen",
+          "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+        },
+        {
+          "name": "CISA/NSA/ONCD: Joint Statement (2.12.2026)",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+        },
+        {
+          "name": "CoinDesk: Die Mathematik hinter der NSA-Warnung",
+          "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning"
+        }
+      ],
+      "tags": [
+        "Bitcoin",
+        "Quantencomputer",
+        "Post-Quanten",
+        "NSA",
+        "Krypto"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:50.362Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning window light: an old heavy brass padlock with its shackle sprung open on a wooden desk next to a small unbranded black USB device and a few blank round gold-colored metal discs, dusty teal ceramic mug blurred behind. Metaphor for cracked encryption; no symbols, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-04-bitcoin-50000-verschluesselung-angst.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-04-standard-chartered-halbiert-bitcoin-prognosen",
+      "datum": "2026-12-04T11:30:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Bitcoin",
+        "Analysten"
+      ],
+      "kategorie": null,
+      "titel": "Standard Chartered halbiert langfristige Bitcoin-Prognosen und nennt KI- und Quantenrisiken für ältere Wallets",
+      "schlagzeile": "Standard Chartered halbiert Bitcoin-Prognosen: 2026 nur noch 60.000 Dollar",
+      "kurz": "Die Bank Standard Chartered erwartet Bitcoin Ende 2026 nur noch bei 60.000 statt 100.000 US-Dollar. Als Grund nennt sie KI- und Quantenrisiken für ältere Wallets mit offen liegenden Schlüsseln, nicht für das Netzwerk selbst. Eine Prognose ist eine Einschätzung, keine Tatsache.",
+      "zusammenfassung": "Die Bank Standard Chartered hat am Freitag (4.12.) ihre langfristigen Bitcoin-Prognosen gesenkt, berichtet Reuters (über Investing.com), The Block bestätigt die Zahlen. Für Ende 2026 erwartet Analyst Geoffrey Kendrick nun 60.000 statt 100.000 US-Dollar, für Ende 2027 100.000 statt 200.000 Dollar. Die Ziele für 2028, 2029 und 2030 liegen laut The Block bei 150.000, 200.000 und 250.000 Dollar, jeweils der Hälfte der bisherigen Prognose. Als Grund nennt er die stark gestiegenen wahrgenommenen Risiken durch KI und Quantencomputer für ältere Wallets. Betroffen seien laut Bank rund 2 Millionen Bitcoin in selbst verwahrten Wallets mit offen liegenden öffentlichen Schlüsseln, darunter Coins, die Satoshi Nakamoto zugerechnet werden. The Block gibt zusätzlich an, insgesamt könnten rund 6,5 Millionen Bitcoin gefährdet sein, davon etwa 4,5 Millionen bei großen Verwahrern. Dass das Bitcoin-Netzwerk selbst gefährdet sei, nennt Kendrick weitgehend ein Missverständnis. Schwerer lösbar als bei anderen Netzwerken sei das Problem, weil sich ein Umzug auf neue Wallets bei Bitcoin nicht zentral koordinieren lasse. Ethereum habe dagegen seinen Fahrplan für 2027 und 2028 bekräftigt, laut Kendrick sei es ein Bitcoin-Problem und kein Problem aller digitalen Assets. Mittelfristig bleibt die Bank für digitale Assets optimistisch. Die Financial Times berichtete zudem, die KI-Entdeckungen hätten RSA-2048 nicht gebrochen, und Bitcoin nutzt dieses Verfahren nicht.",
+      "datum_hinweis": "Prognosen einer Bank sind Einschätzungen und können sich ändern. Die Zahlen stammen aus einer Notiz von Geoffrey Kendrick am Freitag (4.12.), wiedergegeben von Reuters (via Investing.com) und The Block.",
+      "quelle": {
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/cryptocurrency-news/standard-chartered-warns-of-bitcoin-vulnerabilities-cuts-forecasts-through-2030-5067748"
+      },
+      "weitere_links": [
+        {
+          "name": "The Block: Standard Chartered halbiert Ziele bis 2030",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"
+        },
+        {
+          "name": "Decrypt: Standard Chartered halbiert langfristige Prognosen",
+          "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
+        }
+      ],
+      "tags": [
+        "Bitcoin",
+        "Standard Chartered",
+        "Prognose",
+        "Quantenrisiko"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:50.673Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm window-light desk: a plain sheet of blank graph paper with a single pencil line sloping downward, a pencil, a calculator with blank keys and blank display, a small black unbranded USB key, terracotta coffee cup blurred behind; no text, no numbers, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-04-standard-chartered-halbiert-bitcoin-prognosen.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-04-openai-umsatzziel-wsj-ki-aktien-fallen",
+      "datum": "2026-12-04T10:13:00+01:00",
+      "label": "Leak",
+      "bereich": "finanzen",
+      "themen": [
+        "OpenAI",
+        "KI-Aktien"
+      ],
+      "kategorie": null,
+      "zuverlaessigkeit": {
+        "stufe": "mittel-hoch",
+        "hinweis": "Basiert auf anonymen Quellen des Wall Street Journal. OpenAI widerspricht nicht direkt, relativiert aber: Interne Ziele könnten schwanken, der Trend sei stark.",
+        "begruendung": "WSJ-Bericht (anonyme Quellen), von CNBC, Yahoo Finance, IBD und Handelsblatt/heise aufgegriffen. OpenAI-Sprecherin nannte Nutzer- und Enterprise-Zahlen, bestritt die 50-Milliarden-Angabe aber nicht."
+      },
+      "titel": "Wall Street Journal: OpenAI liegt mit rund 50 Milliarden Dollar Jahresumsatz fast 20 % unter dem Quartalsziel – KI-Aktien geben nach",
+      "schlagzeile": "Leak: OpenAI soll 20 % hinter dem Umsatzziel liegen – KI-Aktien fallen",
+      "kurz": "Laut Wall Street Journal lag OpenAI Ende November bei rund 50 Milliarden Dollar annualisiertem Umsatz, fast 20 % unter dem internen Ziel fürs vierte Quartal. Daraufhin fielen am Freitag Chip- und Cloud-Aktien deutlich, der Nasdaq verlor zeitweise rund 2,7 %. OpenAI relativiert den Bericht.",
+      "zusammenfassung": "Das Wall Street Journal berichtete am Donnerstagabend (3.12.), OpenAI habe den November mit rund 50 Milliarden Dollar annualisiertem Umsatz beendet. Das seien fast 20 % weniger als das interne Ziel für das vierte Quartal und kaum mehr als Ende September. Laut CNBC ließ das Wachstum nach dem verhaltenen Start des Modells GPT-6.2 nach. OpenAI hatte Investoren laut CNBC gesagt, Ende September rund 50 Milliarden erreicht zu haben, weniger als die zuvor oft genannten 68 Milliarden. Eine OpenAI-Sprecherin verwies auf 1,2 Milliarden wöchentliche ChatGPT-Nutzer, einen verdoppelten Umsatz im Unternehmensgeschäft im dritten Quartal und eine wachsende Werbesparte. Eine Quelle sagte CNBC, interne Ziele könnten schwanken. Am Freitag (4.12.) lag der Nasdaq um 19:49 Uhr Wiener Zeit (UTC+1) laut Yahoo Finance 2,3 % im Minus, das Tagestief lag bei minus 2,7 %. CoreWeave verlor 11,6 %, Nebius 11,1 %, Iren 9,9 %, Arm 9,0 %, AMD 8,3 %, Broadcom 7,7 % und Intel 5,1 %. Oracle fiel um 9,8 % (97,12 Dollar), weil OpenAI mit rund 300 Milliarden Dollar über etwa fünf Jahre sein Ankerkunde für die KI-Cloud ist und Oracle den Ausbau großteils mit Schulden bezahlt. OpenAI hat laut Investor's Business Daily insgesamt rund 750 Milliarden Dollar an mehrjährigen Rechenzusagen gemacht. Nvidia fiel gleichzeitig wegen der Meldung zum Quartalsbericht, die Verluste lassen sich also nicht allein OpenAI zuordnen. Ein flacher Monat kann ein Ausreißer sein, und die Angaben beruhen auf anonymen Quellen.",
+      "datum_hinweis": "Prozentwerte sind Zwischenstände vom Handelstag (Freitag, 4.12., 19:49 Uhr Wiener Zeit, UTC+1) laut Yahoo Finance; sie ändern sich bis Handelsschluss.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+      },
+      "weitere_links": [
+        {
+          "name": "Investor's Business Daily: Oracle und CoreWeave unter Druck",
+          "url": "https://www.investors.com/news/technology/oracle-stock-openai-coreweave-stock-ai-fears/"
+        },
+        {
+          "name": "Yahoo Finance: OpenAI-Sorgen belasten den KI-Handel",
+          "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
+        },
+        {
+          "name": "Motley Fool: Warum die Oracle-Aktie fällt",
+          "url": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Oracle",
+        "CoreWeave",
+        "KI-Aktien",
+        "Nasdaq"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:51.112Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm golden-hour documentary photo inside a large data center hall under construction: sunlight through an open loading door across a concrete floor, rows of black steel server racks partly filled and partly empty, cable trays overhead, pallet with plain cardboard boxes, coil of teal cable; no people, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-04-openai-umsatzziel-wsj-ki-aktien-fallen.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-04-cyber-quanten-aktien-krypto-faellt",
+      "datum": "2026-12-04T10:00:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Cybersecurity",
+        "Quanten"
+      ],
+      "kategorie": null,
+      "titel": "Cybersecurity- und Quantenaktien legen zu, während Kryptowährungen fallen – „quantensichere“ Coins gefragt",
+      "schlagzeile": "Cyber- und Quantenaktien springen, während Krypto abstürzt",
+      "kurz": "Die Verschlüsselungs-Warnung vom Mittwoch hat Börse und Kryptomarkt in entgegengesetzte Richtungen geschickt. Aktien von Sicherheitsfirmen und Quantencomputing-Anbietern stiegen am Donnerstag um mehr als 13 %, während die meisten Kryptowährungen fielen. Nur Coins mit Quantenschutz-Versprechen legten zu.",
+      "zusammenfassung": "Die Warnung vor KI-Fortschritten bei der Verschlüsselung hat am Donnerstag (3.12.) nicht nur Bitcoin getroffen, sie hat auch Aktien gewinnen lassen. Laut Reuters stiegen die Papiere der US-Sicherheitsfirmen CrowdStrike und Palo Alto Networks um mehr als 13 %. Quantencomputing-Aktien zogen ebenfalls an: D-Wave Quantum legte um 13 % zu, IonQ um mehr als 20 %. Am Kryptomarkt flüchteten Anleger in Coins, die sich als quantensicher bezeichnen. Laut Reuters stieg Zcash binnen 24 Stunden um rund 30 %, das kleinere Token Quantus um fast 40 % und NEAR um knapp 10 %, was etwa 500 Millionen Dollar Marktwert entspricht (Daten von CoinMarketCap). Ether fiel dagegen auf ein 20-Monats-Tief und erholte sich nur leicht. Martin Moloney vom Financial Stability Board sagte, Aufseher kämen mit der Geschwindigkeit der Cyber- und Quantenbedrohungen kaum hinterher. Cloudflare-Chef Matthew Prince hatte zuerst eindringlich gewarnt, löschte einen Post und erklärte später, man sei nicht verloren und habe Zeit, bevor mögliche Verfahren veröffentlicht werden. Was genau entdeckt wurde, ist weiter nicht öffentlich.",
+      "datum_hinweis": "Prozentwerte sind Tages- bzw. 24-Stunden-Bewegungen laut Reuters und können je nach Zeitfenster und Datenquelle abweichen.",
+      "quelle": {
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+      },
+      "weitere_links": [
+        {
+          "name": "Reuters: NSA und Tech-Konzerne warnen",
+          "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+        },
+        {
+          "name": "Investing.com: Quanten- und Sicherheitsaktien steigen",
+          "url": "https://www.investing.com/news/stock-market-news/quantum-security-stocks-rally-as-crypto-shares-sink-on-encryption-warning-5063963"
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "Quantencomputing",
+        "CrowdStrike",
+        "IonQ",
+        "Krypto"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:50.511Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photograph of a gold-and-copper quantum computer dilution refrigerator with tiered gold plates and bundled cables inside a real research lab, bright window behind, small teal lab cart in the blurred background; no people, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-04-cyber-quanten-aktien-krypto-faellt.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-anthropic-nasdaq-100-aufnahme",
+      "datum": "2026-12-04T02:18:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Anthropic",
+        "Nasdaq-100"
+      ],
+      "kategorie": null,
+      "titel": "Anthropic zieht per Fast-Entry-Regel in den Nasdaq-100 ein – Aktie schließt 8 % im Plus",
+      "schlagzeile": "Anthropic zieht am 21.12. in den Nasdaq-100 ein",
+      "kurz": "Die Nasdaq hat angekündigt, Anthropic vor Handelsbeginn am 21. Dezember in den Nasdaq-100 aufzunehmen. Die Aktie schloss am Donnerstag 8 % höher bei 121,04 US-Dollar. Der Einzug läuft über die Schnellregel für neu notierte Unternehmen.",
+      "zusammenfassung": "Anthropic wird in den Nasdaq-100 aufgenommen, teilte die Nasdaq am Donnerstagabend (3.12.) mit. Die Aufnahme gilt vor Handelsbeginn am Montag (21.12.) und läuft über die Fast-Entry-Regel, die neu notierten Unternehmen den Einzug schon nach 15 Handelstagen erlaubt. Die Anthropic-Aktie schloss am Donnerstag 8 % höher bei 121,04 US-Dollar und damit über dem Eröffnungskurs von 111,50 Dollar am ersten Handelstag, nachbörslich legte sie um etwa 2 % zu. Laut CNBC sind an den Index mehr als 800 Milliarden Dollar Vermögen gekoppelt, die Aufnahme kann daher Nachfrage von Indexfonds und ETFs auslösen. SpaceX hat nach seinem Börsengang im Juni dieselbe Regel genutzt. Weitere Zugänge und Abgänge der jährlichen Neuordnung gibt die Nasdaq nach Handelsschluss am 11.12. bekannt. Beim Börsengang lag die Bewertung laut CNBC bei rund 1,5 Billionen Dollar (voll verwässert). Rivale OpenAI steht dagegen unter Druck, weil sein Umsatz laut Wall Street Journal hinter den Zielen zurückliegt.",
+      "datum_hinweis": "Kurse laut CNBC, Handelsschluss Donnerstag (3.12.) New Yorker Zeit; die Aktie hat am Freitag weiter gehandelt.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+      },
+      "weitere_links": [
+        {
+          "name": "Reuters (via StreetInsider): Anthropic sichert sich Nasdaq-100-Platz",
+          "url": "https://www.streetinsider.com/Reuters/Anthropic+secures+Nasdaq+100+spot+after+volatile+post-IPO+ride/27436264.html"
+        },
+        {
+          "name": "Nasdaq: Methodik des Nasdaq-100",
+          "url": "https://indexes.nasdaqomx.com/docs/Methodology_NDX_Effective_May_1_2026.pdf"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Nasdaq-100",
+        "Börsengang",
+        "Indexfonds"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:51.267Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo: a polished brass hand bell with a dark wooden handle on a plain wooden podium in a bright empty hall with stone floor, window light, teal curtain far in background; no screens, no people, no text.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-anthropic-nasdaq-100-aufnahme.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-bitcoin-entwickler-quanten-coinbase-code-red",
+      "datum": "2026-12-03T22:15:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Bitcoin",
+        "Coinbase"
+      ],
+      "kategorie": null,
+      "titel": "Bitcoin-Entwickler machen Post-Quanten-Signaturen zur Top-Priorität, Coinbase ruft „Code Red“ aus",
+      "schlagzeile": "Bitcoin-Entwickler und Coinbase reagieren: Quantenschutz hat jetzt Vorrang",
+      "kurz": "Neun Bitcoin-Entwickler wollen bis Ende Januar Vorschläge für quantensichere Signaturen vorlegen. Coinbase-Chef Brian Armstrong rief intern „Code Red“ aus und stellt den Post-Quanten-Schutz bis Jahresende an die erste Stelle. Beide betonen, es gebe keinen bekannten Angriff.",
+      "zusammenfassung": "Neun Bitcoin-Entwickler erklärten am Donnerstag (3.12.), Post-Quanten-Signaturen hätten für sie jetzt oberste Priorität, und kündigten Vorschläge bis Ende Januar 2027 an. Sie unterschreiben als Einzelpersonen und nicht für Organisationen, darunter sind Pieter Wuille und Matt Corallo. Geplant sind ein neues Signaturverfahren, seine Einbindung in Bitcoin Script und mindestens ein neuer Ausgabetyp. Sie schreiben, ihnen sei kein konkreter Angriff bekannt und sie hätten keine nicht öffentlichen Informationen, aber die Zeit zu handeln sei jetzt. Änderungen würden öffentlich geprüft und nichts werde erzwungen, die Annahme hänge von den Nutzern ab. Am selben Tag rief Coinbase-Chef Brian Armstrong in einer internen Nachricht „Code Red“ aus: Bis Jahresende hat der Post-Quanten-Schutz Vorrang vor anderen Projekten. Armstrong betonte, es gebe keine unmittelbare Gefahr, und der Großteil der von Coinbase verwahrten Bitcoin liege auf Adressen mit unveröffentlichten öffentlichen Schlüsseln. Coinbase hält laut Decrypt rund 12 % aller Bitcoin und verwahrte Ende September Vermögen von 377 Milliarden Dollar. Die Börse kann aber nur die eigene Infrastruktur umbauen, nicht festlegen, welche Signaturen das Bitcoin-Netzwerk akzeptiert. Bitcoin war am selben Tag zweistellig eingebrochen.",
+      "quelle": {
+        "name": "Bitcoin Magazine",
+        "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures"
+      },
+      "weitere_links": [
+        {
+          "name": "Decrypt: Coinbase-Chef ordnet „Code Red“ an",
+          "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum"
+        },
+        {
+          "name": "ForkLog: Entwickler wollen Vorschläge bis Januar 2027",
+          "url": "https://forklog.com/en/bitcoin-developers-to-draft-post-quantum-security-proposals-by-january-2027/"
+        }
+      ],
+      "tags": [
+        "Bitcoin",
+        "Coinbase",
+        "Post-Quanten",
+        "BIP-360"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:51.609Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm window-light desk: a large old black wrought-iron skeleton key beside a small modern black unbranded USB security key, open notebook with blank pages and a pencil, terracotta mug blurred behind; no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-bitcoin-entwickler-quanten-coinbase-code-red.webp",
         "ki_generiert": true
       }
     },
@@ -90,34 +503,96 @@
       }
     },
     {
-      "id": "2026-12-03-windows11-bootschleife-pxhlpa64",
-      "datum": "2026-12-03T08:25:00+01:00",
+      "id": "2026-12-03-huang-senat-anhoerung-nvidia-aktie",
+      "datum": "2026-12-03T19:30:00+01:00",
       "label": "News",
-      "bereich": "software",
+      "bereich": "finanzen",
       "themen": [
-        "Windows"
+        "Nvidia",
+        "Jensen Huang"
       ],
-      "kategorie": "Windows",
-      "titel": "Microsoft bestätigt: Windows-11-Updates seit Oktober können mit Speicherintegrität und altem Treiber PxHlpa64.sys eine Neustart- bzw. Wiederherstellungsschleife auslösen",
-      "schlagzeile": "Windows 11 startet nicht mehr? Ein alter Brenner-Treiber kann schuld sein",
-      "kurz": "Microsoft bestätigt Startprobleme nach Windows-11-Updates seit Ende Oktober. Betroffen sind PCs mit alten Versionen des Treibers PxHlpa64.sys, der mit der inzwischen standardmäßig aktiven Speicherintegrität nicht mehr lädt. Microsoft nennt einen Workaround und arbeitet an einer Lösung.",
-      "zusammenfassung": "Mit dem optionalen Update KB5127936 von Ende Oktober hat Microsoft die Speicherintegrität (HVCI) in Windows 11 standardmäßig eingeschaltet. Auf manchen PCs kollidiert das mit dem Treiber PxHlpa64.sys in Version 3.1.16 oder älter. Die Geräte starten dann wiederholt neu oder landen in der Windows-Wiederherstellung. Der Treiber stammt von Corel und gehört zu älterer Brenn- und Multimedia-Software, laut Neowin teils auch zu älteren Photoshop- und Premiere-Elements-Versionen; er kann auch auf PCs ohne optisches Laufwerk liegen. Microsoft rät, vor weiteren Updates die Version unter C:\\Windows\\System32\\drivers zu prüfen und die zugehörige Software zu aktualisieren oder zu deinstallieren. Wer schon in der Schleife steckt, kann den Treiber über die Eingabeaufforderung der Wiederherstellungsumgebung umbenennen; bei BitLocker wird dafür eventuell der Wiederherstellungsschlüssel benötigt. Microsoft arbeitet an einer Korrektur, die in den kommenden Tagen kommen soll.",
+      "kategorie": null,
+      "titel": "Jensen Huang sagt vor dem US-Senat aus: Nvidia-Aktie schließt kaum verändert – nach Rücktritt, Rückkehr und Kurs-Achterbahn",
+      "schlagzeile": "Huang im Senat: Nvidia-Aktie bleibt ruhig nach wilden zwei Wochen",
+      "kurz": "Jensen Huang hat am Donnerstag vor dem Bankenausschuss des US-Senats ausgesagt, die Nvidia-Aktie schloss nur 0,8 % im Minus. Zwei Wochen zuvor war er als Chef zurückgetreten und wieder eingesetzt worden, die Aktie sprang an einem Tag um 31,5 %. Es ging um KI-Chips, die nach China gelangt sein sollen.",
+      "zusammenfassung": "Die Anhörung vor dem Bankenausschuss des US-Senats dauerte rund dreieinhalb Stunden, Senatoren beider Parteien griffen Huang laut CNBC und Reuters hart an. Es ging um Nvidias Kontrollen gegen die Umleitung moderner KI-Chips nach China, um eine Beziehung Huangs zu einer Frau, der US-Behörden Verbindungen zum chinesischen Geheimdienst vorwerfen (Peking bestreitet das), und um fehlende Nachfolgeplanung. Huang sagte, er glaube, dass Computer mit Nvidia-Chips nach China geschmuggelt wurden, nannte einen Fall bei einem Systemhersteller und sagte, es sei schwer nachzuverfolgen, wo Chips nach dem Einbau landen. Nvidia habe nach seiner Überzeugung nicht an Kunden verkauft, von denen es eine Umleitung vermutete. Die Aktie fiel im Tagesverlauf bis rund 146 Dollar und schloss laut Markets.com bei 150,57 Dollar, minus 0,76 %. Davor hatte sie eine Achterbahn hinter sich: Vor dem Skandal (6.11.) lag der Schlusskurs bei 186,64 Dollar, nach Huangs Eingeständnis einer Affäre (8.11.) verlor sie bis zur Wiedereinsetzung knapp 33 %. Am 13.11. trat Huang als Chef zurück, Finanzchefin Colette Kress übernahm kommissarisch, und der Verwaltungsrat sagte zunächst, er werde ihn nicht zurückholen. Am 23.11. setzte der Verwaltungsrat ihn einstimmig wieder als Chef und Direktor ein, nach Gesprächen und Hinweisen von hoher Regierungsebene, er stelle kein Sicherheitsrisiko dar; US-Präsident Trump hatte zuvor Druck gemacht. Die Aktie schloss an diesem Tag laut Reuters 31,5 % höher und fiel am nächsten Tag um 5,86 %. Ein unabhängiger Ausschuss des Verwaltungsrats untersucht den Fall weiter, und Nvidia sucht erstmals einen Chef für Compliance. Am Freitag (4.12.) fiel die Aktie erneut deutlich, siehe den Eintrag zum verspäteten Quartalsbericht.",
+      "datum_hinweis": "Kurse laut Markets.com und CNBC (Handelsschluss Donnerstag, 3.12., New Yorker Zeit). Der Rücktritt am 13.11. und die Wiedereinsetzung am 23.11. sind durch Nvidia-Mitteilungen und CNBC belegt.",
       "quelle": {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
       },
       "weitere_links": [
         {
-          "name": "Neowin",
-          "url": "https://www.neowin.net/news/kb5127936-microsoft-admits-default-windows-11-memory-integrity-causing-recovery-boot-loop/"
+          "name": "Reuters: Die wichtigsten Punkte der Anhörung",
+          "url": "https://www.reuters.com/5f374b32b07b/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
+        },
+        {
+          "name": "Nvidia: Verwaltungsrat setzt Huang wieder ein (23.11.2026)",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+        },
+        {
+          "name": "CNBC: Huang wieder Chef, Aktie springt um 31 %",
+          "url": "https://www.cnbc.com/amp/2026/11/23/nvidia-jensen-huang-ceo.html"
+        },
+        {
+          "name": "Markets.com: Nvidia-Aktie nach der Anhörung",
+          "url": "https://www.markets.com/news/nvidia-stock-huang-senate-hearing-chip-exports"
         }
       ],
       "tags": [
-        "Windows 11",
-        "KB5127936",
-        "Speicherintegrität",
-        "HVCI",
-        "Bootschleife"
+        "Nvidia",
+        "Jensen Huang",
+        "Senat",
+        "Exportkontrollen",
+        "Aktie"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:50.958Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo of an empty government hearing room: long dark-wood witness table with one microphone and a glass of water, rows of empty leather chairs and a wooden dais blurred behind, warm light from tall windows; no flags with text, no people, no text.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-huang-senat-anhoerung-nvidia-aktie.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-halo-methodical-games-activision",
+      "datum": "2026-12-03T19:18:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Halo",
+        "Xbox"
+      ],
+      "kategorie": "Studios",
+      "titel": "Microsoft übernimmt Methodical Games: Das Studio entwickelt unter Activision das nächste Halo, Halo Studios bleibt laut Berichten für laufende Spiele bestehen",
+      "schlagzeile": "Neues Halo kommt von Methodical Games – einem Studio ohne fertiges Spiel",
+      "kurz": "Microsoft hat das 2022 gegründete Studio Methodical Games gekauft, es soll unter Activision das nächste Halo entwickeln. Das Team besteht aus Veteranen von Call of Duty, Respawn und Epic. Halo Studios wird laut Berichten nicht geschlossen und betreut weiter die aktuellen Spiele.",
+      "zusammenfassung": "Activision hat Methodical Games offiziell als neues Hauptstudio für die Halo-Reihe vorgestellt, Microsoft hat das Studio dafür übernommen. Methodical sitzt in North Carolina, wurde 2022 gegründet und hat bisher kein Spiel veröffentlicht. Studiochef und Game Director Francesco Gigliotti war laut Eurogamer zuvor leitender Software-Ingenieur bei mehreren Call-of-Duty-Teilen sowie bei Respawn und Epic Games. Activision verweist auf Erfahrung des Teams mit Reihen wie Titanfall, Halo, Gears of War, Fortnite, Destiny und Apex Legends. Die Halo-Reihe war im Zuge des Xbox-Umbaus unter Asha Sharma an Activision übergeben worden. Halo Studios wird laut Insider Gaming und XboxDynasty nicht geschlossen, sondern kümmert sich weiter um die laufenden Halo-Spiele. Das neue Halo befindet sich laut einem Variety-Bericht noch in einem sehr frühen Stadium. Weitere Details, Plattformen oder ein Termin wurden nicht genannt.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+      },
+      "weitere_links": [
+        {
+          "name": "Insider Gaming: Halo Studios wird nicht geschlossen",
+          "url": "https://insider-gaming.com/xbox-is-not-shutting-down-halo-studios/"
+        },
+        {
+          "name": "XboxDynasty",
+          "url": "https://www.xboxdynasty.de/news/halo-studios/xbox-laesst-das-geruecht-vom-studio-aus-platzen/"
+        }
+      ],
+      "tags": [
+        "Halo",
+        "Methodical Games",
+        "Activision",
+        "Xbox",
+        "Übernahme"
       ],
       "approved": true,
       "freigabe": {
@@ -126,9 +601,202 @@
         "am": "2026-12-03T22:35:41.266Z"
       },
       "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo in warm late-morning window light: an unbranded desktop PC monitor on a wooden desk showing a blurred unreadable blue recovery screen, a hand resting next to the keyboard, a USB recovery stick and an old blank DVD in a paper sleeve beside it, a cup of coffee, small dusty teal accent from a notebook, no text, no logos, no faces.",
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original sci-fi military action scene, not resembling any known franchise: low close camera behind a futuristic soldier in plain olive-grey armor without insignia sprinting across a dusty alien ridge toward cover, debris and sand kicking up, a crashed angular dropship in the background, warm late-afternoon sunlight with cool blue shadows, strong diagonals, cinematic scale, no logos, no text.",
       "bild": {
-        "datei": "assets/img/news/2026-12-03-windows11-bootschleife-pxhlpa64.webp",
+        "datei": "assets/img/news/2026-12-03-halo-methodical-games-activision.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-nova-lake-250w-z990-boards-leak",
+      "datum": "2026-12-03T19:15:00+01:00",
+      "label": "Leak",
+      "bereich": "hardware",
+      "themen": [
+        "CPU",
+        "Intel",
+        "Mainboard"
+      ],
+      "kategorie": "Prozessoren",
+      "zuverlaessigkeit": {
+        "stufe": "mittel-hoch",
+        "begruendung": "250-W-Angabe stammt vom X-Leaker jaykihn0, dessen Intel-Leaks sich zuletzt oft bestätigt haben (laut PCGH). Die Z990-Boardbilder stammen von Boardpartnern bzw. aus deren Teasern und gelten als echt; Intel hat Nova Lake-S noch nicht offiziell vorgestellt."
+      },
+      "titel": "Nova Lake-S: Leaker nennt 250 W PL1/PL2 für übertaktbare Core-Ultra-4-Modelle, ASUS und Gigabyte zeigen erste Z990-Mainboards für Sockel LGA1954",
+      "schlagzeile": "Leak: Nova Lake soll bei 250 W bleiben – doch Z990-Boards haben drei EPS-Stecker",
+      "kurz": "Intels kommende Desktop-CPUs Core Ultra 4 (Nova Lake-S) sollen laut einem zuverlässigen Leaker wie ihre Vorgänger mit 250 W PL1 und PL2 arbeiten. Gleichzeitig zeigen ASUS und Gigabyte erste Z990-Mainboards für den neuen Sockel LGA1954. Das ASUS-Topmodell hat drei 8-Pin-EPS-Anschlüsse.",
+      "zusammenfassung": "Laut dem X-Leaker jaykihn0, über den PC Games Hardware berichtet, hat Intel alle übertaktbaren Nova-Lake-S-Modelle mit nur einem Compute-Tile auf 250 W für Power Limit 1 und 2 festgelegt. Das wäre derselbe Wert, den Intel seit 2022 bei seinen K-Prozessoren nutzt; Gerüchte über deutlich höhere Werte bestätigen sich damit vorerst nicht. Gemeint sind die im Frühjahr 2027 erwarteten Modelle mit 8 P-, 16 E- und 4 LP-E-Kernen. Über die später erwarteten Varianten mit zwei Compute-Tiles und bis zu 52 Kernen sagt der Leak nichts. Parallel sind erste Bilder von Z990-Mainboards aufgetaucht: ASUS ROG Maximus Z990 Hero und ROG Strix Z990-E Gaming sowie Gigabytes AORUS Z990 Master Duo X. Der neue Sockel LGA1954 nutzt laut TechPowerUp einen Haltemechanismus mit zwei Hebeln. Das Hero-Board hat drei 8-Pin-EPS-Anschlüsse und ein Display im I/O-Bereich. Die dritte EPS-Buchse passt eher zu den späteren Topmodellen mit mehr Kernen als zu 250-W-Chips. Intel hat Nova Lake-S und die Spezifikationen noch nicht offiziell vorgestellt, die 250 W sind deshalb unbestätigt.",
+      "quelle": {
+        "name": "PC Games Hardware",
+        "url": "https://www.pcgameshardware.de/Nova-Lake-S-Codename-285922/News/nova-lake-tdp-mit-250-w-spezifiziert-1561787/"
+      },
+      "weitere_links": [
+        {
+          "name": "TechPowerUp: ASUS ROG Maximus Z990 Hero und Strix Z990-E",
+          "url": "https://www.techpowerup.com/355441/asus-rog-maximus-z990-hero-and-rog-strix-z990-e-gaming-motherboards-teased"
+        },
+        {
+          "name": "TechPowerUp: Gigabyte AORUS Z990 Master Duo X",
+          "url": "https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard"
+        }
+      ],
+      "tags": [
+        "Intel",
+        "Nova Lake",
+        "Core Ultra 4",
+        "Z990",
+        "LGA1954"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning workshop light: a large unbranded high-end desktop motherboard lying on an anti-static mat on a wooden workbench, the empty CPU socket with a two-lever retention bracket in focus, three 8-pin power connectors along the top edge, heavy dark VRM heatsinks around the socket, a hand-held screwdriver and a small tray of screws beside it, small terracotta accent from a mug, documentary photo, no text, no logos.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-nova-lake-250w-z990-boards-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-witcher-4-game-awards-teaser",
+      "datum": "2026-12-03T18:13:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "The Witcher 4",
+        "The Game Awards"
+      ],
+      "kategorie": "Spiele",
+      "titel": "CD Projekt Red und The Game Awards teasern The Witcher 4 für die Show am 10. Dezember",
+      "schlagzeile": "The Witcher 4: CD Projekt Red deutet Auftritt bei den Game Awards an",
+      "kurz": "The Game Awards und CD Projekt Red haben einen Teaser veröffentlicht, der Witcher-Fans auf die Show in einer Woche hinweist. CD Projekt antwortete mit einem kurzen Clip von Ciri. Es wäre der erste neue Blick auf The Witcher 4 seit der Techdemo im Sommer 2025.",
+      "zusammenfassung": "Die Game Awards und CD Projekt Red haben am 3. Dezember gemeinsam einen kurzen Teaser verbreitet: Zu sehen ist eine tickende Uhr, dazu der Hinweis, Witcher-Fans sollten die Game Awards in einer Woche im Auge behalten. Der offizielle Witcher-Account antwortete laut Eurogamer mit einem kurzen Clip, in dem Ciri, die Hauptfigur von The Witcher 4, die Augen öffnet. Was genau gezeigt wird, ist offen; eine Bestätigung von Gameplay gibt es nicht. Zuletzt war das Spiel im Sommer 2025 in einer Unreal-Engine-Techdemo zu sehen, die laut CD Projekt nicht das fertige Spiel zeigte. The Witcher 4 hat laut Eurogamer einen offiziellen Release-Zeitraum 2028, Ende Oktober arbeiteten 513 Entwickler intern daran. Die Game Awards laufen am Donnerstag, 10. Dezember (Ortszeit USA); in Mitteleuropa beginnt die Show in der Nacht auf Freitag, 11. Dezember.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red"
+      },
+      "weitere_links": [
+        {
+          "name": "IGN Deutschland",
+          "url": "https://de.ign.com/the-witcher-4-1/157698/ankundigung-von-the-witcher-4-bei-den-game-awards-2026-geteased"
+        },
+        {
+          "name": "CD PROJEKT RED auf X",
+          "url": "https://x.com/CDPROJEKTRED"
+        }
+      ],
+      "tags": [
+        "The Witcher 4",
+        "CD Projekt Red",
+        "The Game Awards",
+        "Ciri"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original dark-fantasy scene, not resembling any known character: a lone monster hunter in a weathered hooded leather coat crouched low on a muddy forest path at dusk, a silver blade drawn, mist rolling between old pine trees, an antique brass pocket clock lying open in the mud in the foreground, warm amber lantern light against cool blue fog, close low camera, tension, no logos, no text.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-witcher-4-game-awards-teaser.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-marvels-iron-man-ea-2027",
+      "datum": "2026-12-03T17:12:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Marvel's Iron Man",
+        "EA"
+      ],
+      "kategorie": "Spiele",
+      "titel": "EA und Motive enthüllen Marvel's Iron Man: Einzelspieler-Actionspiel erscheint 2027 für PS5, Xbox Series X|S und PC, Iron Man Direct am 20. Januar",
+      "schlagzeile": "Marvel's Iron Man fliegt 2027 los – mit Rüstungs-Werkstatt und Weltreise",
+      "kurz": "Electronic Arts hat das Iron-Man-Spiel von Motive mit einem ersten Trailer offiziell vorgestellt. Es erscheint 2027 für PS5, Xbox Series X|S und PC. Mehr Details soll ein Iron Man Direct am 20. Januar zeigen.",
+      "zusammenfassung": "Vier Jahre nach der ersten Ankündigung hat Electronic Arts Marvel's Iron Man mit einem rund dreiminütigen Trailer gezeigt. Entwickelt wird das Einzelspieler-Actionspiel von Motive in Montreal, das Studio hinter dem Dead-Space-Remake. Das Spiel erzählt eine eigene Entstehungsgeschichte von Tony Stark. Spieler bauen und verändern in Starks Labor verschiedene Rüstungen, die zu unterschiedlichen Spielweisen passen sollen. Geflogen wird unter anderem zwischen den Hochhäusern von Chicago, der Einsatzort ist aber nicht auf eine Stadt beschränkt. Motive verspricht ein Kampfsystem, das nahtlos zwischen Luftangriffen, Schweben, Ausweichen und Nahkampf wechselt. Erscheinen soll das Spiel 2027 für PS5, Xbox Series X|S und PC, ein genaues Datum fehlt. Weitere Details will EA in einem Iron Man Direct am 20. Januar auf YouTube und Disney+ zeigen.",
+      "quelle": {
+        "name": "Video Games Chronicle (VGC)",
+        "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+      },
+      "weitere_links": [
+        {
+          "name": "Eurogamer",
+          "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal"
+        },
+        {
+          "name": "PlayStation UK auf X",
+          "url": "https://x.com/PlayStationUK"
+        }
+      ],
+      "tags": [
+        "Marvel's Iron Man",
+        "EA",
+        "Motive",
+        "PS5",
+        "Xbox Series",
+        "PC"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original near-future action scene, not resembling any known superhero or armor design: a pilot in a bulky custom-built angular exo-flight suit in matte gunmetal with worn copper panels banking hard between glass skyscrapers at golden hour, small thruster plumes, low dramatic camera angle from a rooftop edge, motion blur on the city below, strong diagonals, warm sunlight and cool shadows, no logos, no text, no glowing chest circle.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-marvels-iron-man-ea-2027.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-03-arc-raiders-game-pass-shadowdrop",
+      "datum": "2026-12-03T17:07:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Arc Raiders",
+        "Game Pass"
+      ],
+      "kategorie": "Spiele",
+      "titel": "ARC Raiders ist überraschend im Xbox Game Pass Ultimate, Premium und PC Game Pass erschienen, PvE-Modus kehrt am 8. Dezember zurück",
+      "schlagzeile": "ARC Raiders ist plötzlich im Game Pass – kurz vor der PvE-Rückkehr",
+      "kurz": "Embark Studios hat den Extraction-Shooter ARC Raiders ohne Vorankündigung in den Xbox Game Pass gebracht. Abonnenten von Ultimate, Premium und PC Game Pass können ohne Aufpreis spielen. Am 8. Dezember soll ein Update den PvE-Modus in neuer Form zurückbringen.",
+      "zusammenfassung": "ARC Raiders ist seit dem 3. Dezember im Xbox Game Pass Ultimate, Game Pass Premium und PC Game Pass verfügbar. Der Titel stand nicht in der wenige Tage vorher veröffentlichten Dezember-Übersicht, Embark Studios kündigte den Start erst am selben Tag auf X an. Der Multiplayer-Extraction-Shooter erschien im Oktober 2025 und hat sich laut ComputerBase bis November 2026 rund 17 Millionen Mal verkauft. Auf Steam erreichte er zu Spitzenzeiten rund 500.000 gleichzeitige Spieler, inzwischen liegen die Zahlen deutlich darunter. Technisch nutzt das Spiel Unreal Engine 5 mit Fokus auf Nvidias RTX Global Illumination, das trotz des Namens auch auf Radeon und Arc läuft. Für den 8. Dezember ist ein Update geplant, das den PvE-Modus als Kartenbedingung Ceasefire zurückbringt, mit etwas weniger Spielern pro Runde. Wie lange ARC Raiders im Game Pass bleibt, ist nicht bekannt.",
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/gaming/multiplayer-hit-arc-raiders-startet-ueberraschend-im-xbox-game-pass.100662/"
+      },
+      "weitere_links": [
+        {
+          "name": "IGN",
+          "url": "https://www.ign.com/articles/arc-raiders-game-pass-subscription"
+        }
+      ],
+      "tags": [
+        "ARC Raiders",
+        "Game Pass",
+        "Embark Studios",
+        "Xbox",
+        "PC"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-03T22:35:41.266Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original post-apocalyptic extraction-shooter scene, not resembling any known game: low close camera behind two scavengers in patched retro-futuristic outdoor gear sliding into cover behind a rusted overturned bus in a sun-bleached overgrown highway landscape, a huge spider-legged scrap machine silhouetted in dust in the distance, warm golden afternoon light with cool shadows, debris flying, strong diagonals, cinematic scale, no logos, no text.",
+      "bild": {
+        "datei": "assets/img/news/2026-12-03-arc-raiders-game-pass-shadowdrop.webp",
         "ki_generiert": true
       }
     },
@@ -274,35 +942,34 @@
       }
     },
     {
-      "id": "2026-12-03-arc-raiders-game-pass-shadowdrop",
-      "datum": "2026-12-03T17:07:00+01:00",
+      "id": "2026-12-03-windows11-firewire-usb-treiber-abgekuendigt",
+      "datum": "2026-12-03T11:06:00+01:00",
       "label": "News",
-      "bereich": "games",
+      "bereich": "software",
       "themen": [
-        "Arc Raiders",
-        "Game Pass"
+        "Windows"
       ],
-      "kategorie": "Spiele",
-      "titel": "ARC Raiders ist überraschend im Xbox Game Pass Ultimate, Premium und PC Game Pass erschienen, PvE-Modus kehrt am 8. Dezember zurück",
-      "schlagzeile": "ARC Raiders ist plötzlich im Game Pass – kurz vor der PvE-Rückkehr",
-      "kurz": "Embark Studios hat den Extraction-Shooter ARC Raiders ohne Vorankündigung in den Xbox Game Pass gebracht. Abonnenten von Ultimate, Premium und PC Game Pass können ohne Aufpreis spielen. Am 8. Dezember soll ein Update den PvE-Modus in neuer Form zurückbringen.",
-      "zusammenfassung": "ARC Raiders ist seit dem 3. Dezember im Xbox Game Pass Ultimate, Game Pass Premium und PC Game Pass verfügbar. Der Titel stand nicht in der wenige Tage vorher veröffentlichten Dezember-Übersicht, Embark Studios kündigte den Start erst am selben Tag auf X an. Der Multiplayer-Extraction-Shooter erschien im Oktober 2025 und hat sich laut ComputerBase bis November 2026 rund 17 Millionen Mal verkauft. Auf Steam erreichte er zu Spitzenzeiten rund 500.000 gleichzeitige Spieler, inzwischen liegen die Zahlen deutlich darunter. Technisch nutzt das Spiel Unreal Engine 5 mit Fokus auf Nvidias RTX Global Illumination, das trotz des Namens auch auf Radeon und Arc läuft. Für den 8. Dezember ist ein Update geplant, das den PvE-Modus als Kartenbedingung Ceasefire zurückbringt, mit etwas weniger Spielern pro Runde. Wie lange ARC Raiders im Game Pass bleibt, ist nicht bekannt.",
+      "kategorie": "Windows",
+      "titel": "Microsoft kündigt in Windows 11 mehrere alte I/O-Treiber ab: FireWire-Stack (IEEE 1394), EHCI/OHCI/UHCI, USB-C-TCPCI-Erweiterung und SerCx v1",
+      "schlagzeile": "Windows 11 verabschiedet sich langsam von FireWire und alten USB-Treibern",
+      "kurz": "Microsoft hat mehrere alte Treiber in Windows 11 als veraltet eingestuft, darunter den FireWire-Stack und die Treiber für alte USB-1.x- und USB-2.0-Controller. Noch funktioniert alles weiter, ein Entfernungsdatum gibt es nicht. Für alte Hardware kann das später relevant werden.",
+      "zusammenfassung": "Microsoft hat diese Woche eine Reihe von Ein- und Ausgabe-Komponenten in Windows 11 abgekündigt. Dazu gehört der Treiberstapel für IEEE 1394, besser bekannt als FireWire oder i.LINK, der früher für DV-Camcorder, externe Laufwerke und Audio-Interfaces verbreitet war. Ebenfalls abgekündigt sind die alten Host-Controller-Treiber EHCI, OHCI und UHCI für USB 2.0 und USB 1.x. Moderne PCs nutzen laut Neowin xHCI-Controller, die auch alte USB-Geräte bedienen; normale USB-Geräte sind deshalb nicht betroffen. Dazu kommen die USB-C-Erweiterung TCPCI (UcmTcpciCx.sys), der ChipIdea-USB-Function-Treiber und Version 1 des Serial Framework (SerCx). Abkündigung heißt: Die Teile werden nicht weiterentwickelt, funktionieren aber vorerst weiter, ein Entfernungsdatum hat Microsoft nicht genannt. Wer alte FireWire-Karten oder sehr alte Mainboards mit reinen USB-2.0-Controllern nutzt, sollte das im Blick behalten.",
       "quelle": {
-        "name": "ComputerBase",
-        "url": "https://www.computerbase.de/news/gaming/multiplayer-hit-arc-raiders-startet-ueberraschend-im-xbox-game-pass.100662/"
+        "name": "Neowin",
+        "url": "https://www.neowin.net/news/microsoft-hints-windows-11-to-lose-many-usb-components-apple-firewire-and-more/"
       },
       "weitere_links": [
         {
-          "name": "IGN",
-          "url": "https://www.ign.com/articles/arc-raiders-game-pass-subscription"
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Windows-Probleme-nach-Update-alte-USB-und-FireWire-Treiber-fliegen-raus-11547304.html"
         }
       ],
       "tags": [
-        "ARC Raiders",
-        "Game Pass",
-        "Embark Studios",
-        "Xbox",
-        "PC"
+        "Windows 11",
+        "FireWire",
+        "USB",
+        "Treiber",
+        "Abkündigung"
       ],
       "approved": true,
       "freigabe": {
@@ -311,47 +978,41 @@
         "am": "2026-12-03T22:35:41.266Z"
       },
       "ki_unterstuetzt": true,
-      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original post-apocalyptic extraction-shooter scene, not resembling any known game: low close camera behind two scavengers in patched retro-futuristic outdoor gear sliding into cover behind a rusted overturned bus in a sun-bleached overgrown highway landscape, a huge spider-legged scrap machine silhouetted in dust in the distance, warm golden afternoon light with cool shadows, debris flying, strong diagonals, cinematic scale, no logos, no text.",
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning window light: an old unbranded FireWire expansion card and a vintage tape camcorder without logos lying on a wooden desk next to a modern laptop, a coiled old cable with a small rectangular plug, a few dusty USB sticks, small terracotta accent from a pencil cup, documentary photo, no text, no logos.",
       "bild": {
-        "datei": "assets/img/news/2026-12-03-arc-raiders-game-pass-shadowdrop.webp",
+        "datei": "assets/img/news/2026-12-03-windows11-firewire-usb-treiber-abgekuendigt.webp",
         "ki_generiert": true
       }
     },
     {
-      "id": "2026-12-03-marvels-iron-man-ea-2027",
-      "datum": "2026-12-03T17:12:00+01:00",
+      "id": "2026-12-03-windows11-bootschleife-pxhlpa64",
+      "datum": "2026-12-03T08:25:00+01:00",
       "label": "News",
-      "bereich": "games",
+      "bereich": "software",
       "themen": [
-        "Marvel's Iron Man",
-        "EA"
+        "Windows"
       ],
-      "kategorie": "Spiele",
-      "titel": "EA und Motive enthüllen Marvel's Iron Man: Einzelspieler-Actionspiel erscheint 2027 für PS5, Xbox Series X|S und PC, Iron Man Direct am 20. Januar",
-      "schlagzeile": "Marvel's Iron Man fliegt 2027 los – mit Rüstungs-Werkstatt und Weltreise",
-      "kurz": "Electronic Arts hat das Iron-Man-Spiel von Motive mit einem ersten Trailer offiziell vorgestellt. Es erscheint 2027 für PS5, Xbox Series X|S und PC. Mehr Details soll ein Iron Man Direct am 20. Januar zeigen.",
-      "zusammenfassung": "Vier Jahre nach der ersten Ankündigung hat Electronic Arts Marvel's Iron Man mit einem rund dreiminütigen Trailer gezeigt. Entwickelt wird das Einzelspieler-Actionspiel von Motive in Montreal, das Studio hinter dem Dead-Space-Remake. Das Spiel erzählt eine eigene Entstehungsgeschichte von Tony Stark. Spieler bauen und verändern in Starks Labor verschiedene Rüstungen, die zu unterschiedlichen Spielweisen passen sollen. Geflogen wird unter anderem zwischen den Hochhäusern von Chicago, der Einsatzort ist aber nicht auf eine Stadt beschränkt. Motive verspricht ein Kampfsystem, das nahtlos zwischen Luftangriffen, Schweben, Ausweichen und Nahkampf wechselt. Erscheinen soll das Spiel 2027 für PS5, Xbox Series X|S und PC, ein genaues Datum fehlt. Weitere Details will EA in einem Iron Man Direct am 20. Januar auf YouTube und Disney+ zeigen.",
+      "kategorie": "Windows",
+      "titel": "Microsoft bestätigt: Windows-11-Updates seit Oktober können mit Speicherintegrität und altem Treiber PxHlpa64.sys eine Neustart- bzw. Wiederherstellungsschleife auslösen",
+      "schlagzeile": "Windows 11 startet nicht mehr? Ein alter Brenner-Treiber kann schuld sein",
+      "kurz": "Microsoft bestätigt Startprobleme nach Windows-11-Updates seit Ende Oktober. Betroffen sind PCs mit alten Versionen des Treibers PxHlpa64.sys, der mit der inzwischen standardmäßig aktiven Speicherintegrität nicht mehr lädt. Microsoft nennt einen Workaround und arbeitet an einer Lösung.",
+      "zusammenfassung": "Mit dem optionalen Update KB5127936 von Ende Oktober hat Microsoft die Speicherintegrität (HVCI) in Windows 11 standardmäßig eingeschaltet. Auf manchen PCs kollidiert das mit dem Treiber PxHlpa64.sys in Version 3.1.16 oder älter. Die Geräte starten dann wiederholt neu oder landen in der Windows-Wiederherstellung. Der Treiber stammt von Corel und gehört zu älterer Brenn- und Multimedia-Software, laut Neowin teils auch zu älteren Photoshop- und Premiere-Elements-Versionen; er kann auch auf PCs ohne optisches Laufwerk liegen. Microsoft rät, vor weiteren Updates die Version unter C:\\Windows\\System32\\drivers zu prüfen und die zugehörige Software zu aktualisieren oder zu deinstallieren. Wer schon in der Schleife steckt, kann den Treiber über die Eingabeaufforderung der Wiederherstellungsumgebung umbenennen; bei BitLocker wird dafür eventuell der Wiederherstellungsschlüssel benötigt. Microsoft arbeitet an einer Korrektur, die in den kommenden Tagen kommen soll.",
       "quelle": {
-        "name": "Video Games Chronicle (VGC)",
-        "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
       },
       "weitere_links": [
         {
-          "name": "Eurogamer",
-          "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal"
-        },
-        {
-          "name": "PlayStation UK auf X",
-          "url": "https://x.com/PlayStationUK"
+          "name": "Neowin",
+          "url": "https://www.neowin.net/news/kb5127936-microsoft-admits-default-windows-11-memory-integrity-causing-recovery-boot-loop/"
         }
       ],
       "tags": [
-        "Marvel's Iron Man",
-        "EA",
-        "Motive",
-        "PS5",
-        "Xbox Series",
-        "PC"
+        "Windows 11",
+        "KB5127936",
+        "Speicherintegrität",
+        "HVCI",
+        "Bootschleife"
       ],
       "approved": true,
       "freigabe": {
@@ -360,157 +1021,9 @@
         "am": "2026-12-03T22:35:41.266Z"
       },
       "ki_unterstuetzt": true,
-      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original near-future action scene, not resembling any known superhero or armor design: a pilot in a bulky custom-built angular exo-flight suit in matte gunmetal with worn copper panels banking hard between glass skyscrapers at golden hour, small thruster plumes, low dramatic camera angle from a rooftop edge, motion blur on the city below, strong diagonals, warm sunlight and cool shadows, no logos, no text, no glowing chest circle.",
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo in warm late-morning window light: an unbranded desktop PC monitor on a wooden desk showing a blurred unreadable blue recovery screen, a hand resting next to the keyboard, a USB recovery stick and an old blank DVD in a paper sleeve beside it, a cup of coffee, small dusty teal accent from a notebook, no text, no logos, no faces.",
       "bild": {
-        "datei": "assets/img/news/2026-12-03-marvels-iron-man-ea-2027.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-03-witcher-4-game-awards-teaser",
-      "datum": "2026-12-03T18:13:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "The Witcher 4",
-        "The Game Awards"
-      ],
-      "kategorie": "Spiele",
-      "titel": "CD Projekt Red und The Game Awards teasern The Witcher 4 für die Show am 10. Dezember",
-      "schlagzeile": "The Witcher 4: CD Projekt Red deutet Auftritt bei den Game Awards an",
-      "kurz": "The Game Awards und CD Projekt Red haben einen Teaser veröffentlicht, der Witcher-Fans auf die Show in einer Woche hinweist. CD Projekt antwortete mit einem kurzen Clip von Ciri. Es wäre der erste neue Blick auf The Witcher 4 seit der Techdemo im Sommer 2025.",
-      "zusammenfassung": "Die Game Awards und CD Projekt Red haben am 3. Dezember gemeinsam einen kurzen Teaser verbreitet: Zu sehen ist eine tickende Uhr, dazu der Hinweis, Witcher-Fans sollten die Game Awards in einer Woche im Auge behalten. Der offizielle Witcher-Account antwortete laut Eurogamer mit einem kurzen Clip, in dem Ciri, die Hauptfigur von The Witcher 4, die Augen öffnet. Was genau gezeigt wird, ist offen; eine Bestätigung von Gameplay gibt es nicht. Zuletzt war das Spiel im Sommer 2025 in einer Unreal-Engine-Techdemo zu sehen, die laut CD Projekt nicht das fertige Spiel zeigte. The Witcher 4 hat laut Eurogamer einen offiziellen Release-Zeitraum 2028, Ende Oktober arbeiteten 513 Entwickler intern daran. Die Game Awards laufen am Donnerstag, 10. Dezember (Ortszeit USA); in Mitteleuropa beginnt die Show in der Nacht auf Freitag, 11. Dezember.",
-      "quelle": {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red"
-      },
-      "weitere_links": [
-        {
-          "name": "IGN Deutschland",
-          "url": "https://de.ign.com/the-witcher-4-1/157698/ankundigung-von-the-witcher-4-bei-den-game-awards-2026-geteased"
-        },
-        {
-          "name": "CD PROJEKT RED auf X",
-          "url": "https://x.com/CDPROJEKTRED"
-        }
-      ],
-      "tags": [
-        "The Witcher 4",
-        "CD Projekt Red",
-        "The Game Awards",
-        "Ciri"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-03T22:35:41.266Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original dark-fantasy scene, not resembling any known character: a lone monster hunter in a weathered hooded leather coat crouched low on a muddy forest path at dusk, a silver blade drawn, mist rolling between old pine trees, an antique brass pocket clock lying open in the mud in the foreground, warm amber lantern light against cool blue fog, close low camera, tension, no logos, no text.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-03-witcher-4-game-awards-teaser.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-03-halo-methodical-games-activision",
-      "datum": "2026-12-03T19:18:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "Halo",
-        "Xbox"
-      ],
-      "kategorie": "Studios",
-      "titel": "Microsoft übernimmt Methodical Games: Das Studio entwickelt unter Activision das nächste Halo, Halo Studios bleibt laut Berichten für laufende Spiele bestehen",
-      "schlagzeile": "Neues Halo kommt von Methodical Games – einem Studio ohne fertiges Spiel",
-      "kurz": "Microsoft hat das 2022 gegründete Studio Methodical Games gekauft, es soll unter Activision das nächste Halo entwickeln. Das Team besteht aus Veteranen von Call of Duty, Respawn und Epic. Halo Studios wird laut Berichten nicht geschlossen und betreut weiter die aktuellen Spiele.",
-      "zusammenfassung": "Activision hat Methodical Games offiziell als neues Hauptstudio für die Halo-Reihe vorgestellt, Microsoft hat das Studio dafür übernommen. Methodical sitzt in North Carolina, wurde 2022 gegründet und hat bisher kein Spiel veröffentlicht. Studiochef und Game Director Francesco Gigliotti war laut Eurogamer zuvor leitender Software-Ingenieur bei mehreren Call-of-Duty-Teilen sowie bei Respawn und Epic Games. Activision verweist auf Erfahrung des Teams mit Reihen wie Titanfall, Halo, Gears of War, Fortnite, Destiny und Apex Legends. Die Halo-Reihe war im Zuge des Xbox-Umbaus unter Asha Sharma an Activision übergeben worden. Halo Studios wird laut Insider Gaming und XboxDynasty nicht geschlossen, sondern kümmert sich weiter um die laufenden Halo-Spiele. Das neue Halo befindet sich laut einem Variety-Bericht noch in einem sehr frühen Stadium. Weitere Details, Plattformen oder ein Termin wurden nicht genannt.",
-      "quelle": {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
-      },
-      "weitere_links": [
-        {
-          "name": "Insider Gaming: Halo Studios wird nicht geschlossen",
-          "url": "https://insider-gaming.com/xbox-is-not-shutting-down-halo-studios/"
-        },
-        {
-          "name": "XboxDynasty",
-          "url": "https://www.xboxdynasty.de/news/halo-studios/xbox-laesst-das-geruecht-vom-studio-aus-platzen/"
-        }
-      ],
-      "tags": [
-        "Halo",
-        "Methodical Games",
-        "Activision",
-        "Xbox",
-        "Übernahme"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-03T22:35:41.266Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Original thematic AI editorial gaming illustration, never a copy of a known character, costume silhouette, game map or UI. Match the actual news topic, genre, era and culture. For action-game stories, create compelling dynamic scenes, not boring passive portraits: close low camera, strong diagonals, urgent movement, cover, dust/debris, coherent non-graphic combat and cinematic scale when relevant. For medieval combat topics use original knights or appropriate units in action; for Roman topics a period-plausible Roman legion or appropriate soldiers; for other ancient cultures use their own appropriate units, never default to Romans. Do not force battles into noncombat stories such as building, economy or platform news. Approved energy/composition reference only: /workspace/news-img-raw/rechte-beispiele/ki-original-shooter-action-v2.jpg; do not copy a franchise design. Preserve Variante A: warm natural light, natural rich colors, readable warm/cool contrast, no garish neon, no drab or washed-out palette. Polished illustrative art may be cinematic/fantastical, not constrained to documentary hardware photography. Strong focal subject and news-card readability. Original adult characters, coherent anatomy, hands, weapons, armor and equipment. No recognizable protected characters (including 2B, Ratchet or Ghost), logos, text, watermarks, copied maps, trademarks or game UI. 16:9 landscape. Label KI-generiertes Bild and clearly identify as thematic AI illustration, not a real screenshot, actual game character, new reveal or confirmed leaked design. No legal guarantees. Original sci-fi military action scene, not resembling any known franchise: low close camera behind a futuristic soldier in plain olive-grey armor without insignia sprinting across a dusty alien ridge toward cover, debris and sand kicking up, a crashed angular dropship in the background, warm late-afternoon sunlight with cool blue shadows, strong diagonals, cinematic scale, no logos, no text.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-03-halo-methodical-games-activision.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-03-nova-lake-250w-z990-boards-leak",
-      "datum": "2026-12-03T19:15:00+01:00",
-      "label": "Leak",
-      "bereich": "hardware",
-      "themen": [
-        "CPU",
-        "Intel",
-        "Mainboard"
-      ],
-      "kategorie": "Prozessoren",
-      "zuverlaessigkeit": {
-        "stufe": "mittel-hoch",
-        "begruendung": "250-W-Angabe stammt vom X-Leaker jaykihn0, dessen Intel-Leaks sich zuletzt oft bestätigt haben (laut PCGH). Die Z990-Boardbilder stammen von Boardpartnern bzw. aus deren Teasern und gelten als echt; Intel hat Nova Lake-S noch nicht offiziell vorgestellt."
-      },
-      "titel": "Nova Lake-S: Leaker nennt 250 W PL1/PL2 für übertaktbare Core-Ultra-4-Modelle, ASUS und Gigabyte zeigen erste Z990-Mainboards für Sockel LGA1954",
-      "schlagzeile": "Leak: Nova Lake soll bei 250 W bleiben – doch Z990-Boards haben drei EPS-Stecker",
-      "kurz": "Intels kommende Desktop-CPUs Core Ultra 4 (Nova Lake-S) sollen laut einem zuverlässigen Leaker wie ihre Vorgänger mit 250 W PL1 und PL2 arbeiten. Gleichzeitig zeigen ASUS und Gigabyte erste Z990-Mainboards für den neuen Sockel LGA1954. Das ASUS-Topmodell hat drei 8-Pin-EPS-Anschlüsse.",
-      "zusammenfassung": "Laut dem X-Leaker jaykihn0, über den PC Games Hardware berichtet, hat Intel alle übertaktbaren Nova-Lake-S-Modelle mit nur einem Compute-Tile auf 250 W für Power Limit 1 und 2 festgelegt. Das wäre derselbe Wert, den Intel seit 2022 bei seinen K-Prozessoren nutzt; Gerüchte über deutlich höhere Werte bestätigen sich damit vorerst nicht. Gemeint sind die im Frühjahr 2027 erwarteten Modelle mit 8 P-, 16 E- und 4 LP-E-Kernen. Über die später erwarteten Varianten mit zwei Compute-Tiles und bis zu 52 Kernen sagt der Leak nichts. Parallel sind erste Bilder von Z990-Mainboards aufgetaucht: ASUS ROG Maximus Z990 Hero und ROG Strix Z990-E Gaming sowie Gigabytes AORUS Z990 Master Duo X. Der neue Sockel LGA1954 nutzt laut TechPowerUp einen Haltemechanismus mit zwei Hebeln. Das Hero-Board hat drei 8-Pin-EPS-Anschlüsse und ein Display im I/O-Bereich. Die dritte EPS-Buchse passt eher zu den späteren Topmodellen mit mehr Kernen als zu 250-W-Chips. Intel hat Nova Lake-S und die Spezifikationen noch nicht offiziell vorgestellt, die 250 W sind deshalb unbestätigt.",
-      "quelle": {
-        "name": "PC Games Hardware",
-        "url": "https://www.pcgameshardware.de/Nova-Lake-S-Codename-285922/News/nova-lake-tdp-mit-250-w-spezifiziert-1561787/"
-      },
-      "weitere_links": [
-        {
-          "name": "TechPowerUp: ASUS ROG Maximus Z990 Hero und Strix Z990-E",
-          "url": "https://www.techpowerup.com/355441/asus-rog-maximus-z990-hero-and-rog-strix-z990-e-gaming-motherboards-teased"
-        },
-        {
-          "name": "TechPowerUp: Gigabyte AORUS Z990 Master Duo X",
-          "url": "https://www.techpowerup.com/355444/gigabyte-teases-aorus-z990-master-duo-x-motherboard"
-        }
-      ],
-      "tags": [
-        "Intel",
-        "Nova Lake",
-        "Core Ultra 4",
-        "Z990",
-        "LGA1954"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-03T22:35:41.266Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning workshop light: a large unbranded high-end desktop motherboard lying on an anti-static mat on a wooden workbench, the empty CPU socket with a two-lever retention bracket in focus, three 8-pin power connectors along the top edge, heavy dark VRM heatsinks around the socket, a hand-held screwdriver and a small tray of screws beside it, small terracotta accent from a mug, documentary photo, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-03-nova-lake-250w-z990-boards-leak.webp",
+        "datei": "assets/img/news/2026-12-03-windows11-bootschleife-pxhlpa64.webp",
         "ki_generiert": true
       }
     },
