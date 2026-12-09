@@ -1,0 +1,33 @@
+/* MTec Sensorio – Download-Seite (eigene Datei, damit style.css/versionen.css unangetastet bleiben) */
+
+.sens-title{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 10px}
+.sens-title h1{margin:0}
+.sens-beta{display:inline-flex;align-items:center;border:1px solid rgba(217,164,65,.5);border-radius:999px;padding:3px 11px;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--leak);line-height:1.4}
+.sens-beta-note{color:var(--muted);font-size:.9rem;margin:10px 0 0;max-width:720px}
+.sens-hero .btn-row{margin-top:20px}
+
+.sens-hints{margin:40px 0 0;max-width:860px}
+.sens-hints ul{color:var(--muted);font-size:.95rem;padding-left:18px;margin:0;line-height:1.6}
+.sens-hints li{margin:0 0 8px}
+.sens-hints li b{color:var(--text);font-weight:600}
+
+.sens-dl{list-style:none;padding:0;margin:0 0 22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sens-dl li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.sens-dl-name{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:0 0 4px;font-weight:600}
+.sens-dl-size{color:var(--muted);font-weight:500;font-size:.88rem;font-variant-numeric:tabular-nums}
+.sens-dl-req{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+.sens-dl .btn{padding:8px 14px;font-size:.88rem}
+.sens-sha{margin:12px 0 0;font-size:.78rem;color:var(--faint);line-height:1.5}
+.sens-sha code{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.78rem;color:var(--muted);word-break:break-all;margin-top:2px}
+.sens-release{color:var(--faint);font-size:.85rem;margin:0 0 14px}
+.sens-release a{color:var(--muted)}
+
+.sens-license{margin:8px 0 0;padding:32px 0 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem;max-width:860px;line-height:1.65}
+.sens-license h2{color:var(--text)}
+.sens-license ul{padding-left:18px;margin:8px 0 0}
+.sens-license li{margin:0 0 6px}
+
+.download-card .sens-card-title{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 6px}
+.download-card .sens-card-title h3{margin:0}
+
+@media (max-width:760px){.sens-dl{grid-template-columns:1fr}}

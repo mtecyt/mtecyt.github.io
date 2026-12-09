@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="tfbafd316dd">MTec Sensorio – Downloads – M-TEC</title>
+<meta name="description" content="MTec Sensorio (Beta): schlanker Hardware-Monitor für Windows 10/11 x64 von M-TEC – alle Versionen zum Download mit Patchnotizen und Prüfsummen." data-i18n-attr="content:t8015509e2d">
+<link rel="icon" href="assets/img/gpu-tycoon-icon.png">
+<link rel="stylesheet" href="assets/style.css?v=2195cefd04e8">
+<link rel="stylesheet" href="assets/versionen.css?v=2195cefd04e8">
+<link rel="stylesheet" href="assets/sensorio.css?v=2195cefd04e8">
+<script src="assets/i18n.js?v=2195cefd04e8"></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><b translate="no">M<i>-</i>TEC</b><small data-i18n="tc78dfeb592">Hardware, Software, Games und Finanzen</small></a>
+<div class="lang-switch" id="lang-switch"></div>
+<button class="nav-toggle" aria-label="Menü" aria-expanded="false" data-i18n-attr="aria-label:t0ebbd1b8c8">≡</button>
+<nav class="nav"><a href="index.html" data-i18n="t952f375412">Start</a><a href="archiv.html" data-i18n="td9431e38c8">Archiv</a><a href="hardware-tests.html" data-i18n="ted1715b227">Hardware-Tests</a><a href="gebraucht.html" data-i18n="tca1c900748">Gebraucht-Hardware</a><a href="downloads.html" class="active" aria-current="page" data-i18n="ta862c2b21b">Downloads</a><a href="ueber-uns.html" data-i18n="t3c8c7b740f">Über uns</a><a href="impressum.html" data-i18n="t5c3175413b">Impressum</a><a href="https://www.youtube.com/@m4-tec" target="_blank" rel="noopener" class="nav-ext" data-i18n="tac9f0132bf">YouTube-Kanal ↗</a></nav>
+</div></header>
+<main>
+
+<section class="page ver-page"><div class="wrap">
+<nav class="breadcrumb" aria-label="Pfad" data-i18n-attr="aria-label:t40f869cdf4"><a href="downloads.html" data-i18n="ta862c2b21b">Downloads</a><span aria-hidden="true">›</span><a href="downloads.html#programme" data-i18n="t8682d73e62">Programme</a><span aria-hidden="true">›</span><span translate="no">MTec Sensorio</span></nav>
+
+<div class="tycoon-hero sens-hero">
+<img src="assets/img/sensorio-icon.png" alt="MTec Sensorio Icon" width="168" height="168" data-i18n-attr="alt:t563ac3f3a4">
+<div>
+<div class="sens-title"><h1 translate="no">MTec Sensorio</h1><span class="sens-beta" data-i18n="tf03b60f7e5">Beta</span></div>
+<p class="lead" data-i18n="tfcb7a19136">Schlankes, ressourcensparendes Windows-Tool (10/11 x64) für CPU und GPU (GeForce, Radeon, Intel). Zeigt Name, Takt in MHz, Verbrauch in Watt, Temperatur und Last, außerdem RAM und einen FPS-Benchmark. Leichte Alternative zu großen Monitoring-Tools.</p>
+<p class="sens-beta-note" data-i18n="t10b757e6dd">Beta: Tests auf echter Hardware stehen noch aus.</p>
+<p class="btn-row"><a class="btn" href="#v-1-2-0" data-i18n="t5ec7d69240">Zur aktuellen Version 1.2.0</a>
+<a class="btn ghost" href="downloads.html#programme" data-i18n="t6df4e87422">Zurück zu Downloads</a></p>
+</div></div>
+
+<div class="sens-hints">
+<h2 class="section-title" data-i18n="t029451e4be">Hinweise vor dem Start</h2>
+<ul>
+<li data-i18n="t2e2f1006a9"><b>Adminrechte:</b> Zip entpacken und <code translate="no">MTecSensorio.exe</code> starten, die UAC-Abfrage (Administrator) mit „Ja“ bestätigen. Admin ist nötig für CPU-Watt, RAM-Temperatur und die FPS-Messung.</li>
+<li data-i18n="tc730108237"><b>PawnIO-Treiber:</b> Für CPU-Watt, CPU-Temperatur und RAM-Temperatur wird der signierte Treiber PawnIO gebraucht. Einmalig installieren: <code translate="no">winget install -e --id namazso.PawnIO</code> oder Rechtsklick → „PawnIO-Treiber installieren“. Ohne PawnIO funktionieren GPU-Werte, RAM-Belegung, RAM-Module und FPS trotzdem.</li>
+<li data-i18n="t0c9b1957a9"><b>SmartScreen:</b> Die exe ist nicht signiert, deshalb kann Windows SmartScreen warnen: „Weitere Informationen“ → „Trotzdem ausführen“. Hardware-Tools werden von Virenscannern manchmal als Fehlalarm gemeldet.</li>
+<li data-i18n="td18b26868a"><b>Zwei Varianten:</b> „Klein“ braucht die installierte .NET 8 Desktop Runtime (x64): <code translate="no">winget install Microsoft.DotNet.DesktopRuntime.8</code>. „Eigenständig“ bringt alles mit. Beide sind funktional identisch.</li>
+</ul>
+</div>
+
+<div class="ver-toolbar">
+<h2 data-i18n="taf49941c6e">Alle Versionen</h2>
+</div>
+<nav class="ver-jump" aria-label="Alle Versionen" data-i18n-attr="aria-label:taf49941c6e">
+<a class="is-latest" href="#v-1-2-0" translate="no">1.2.0</a>
+<a href="#v-1-1-0" translate="no">1.1.0</a>
+<a href="#v-1-0-0" translate="no">1.0.0</a>
+</nav>
+
+<div class="ver-list">
+<article class="ver" id="v-1-2-0">
+<header class="ver-head">
+<div class="ver-kicker">
+<h3 class="ver-id" translate="no">Version 1.2.0</h3>
+<span class="ver-badge apk" data-i18n="tff637165ee">Aktuell</span><span class="sens-beta" data-i18n="tf03b60f7e5">Beta</span>
+</div>
+</header>
+<h4 class="ver-sub" data-i18n="t821f976bed">Downloads für Windows 10/11 x64</h4>
+<ul class="sens-dl">
+<li>
+<p class="sens-dl-name"><span data-i18n="t0e696640a2">Klein</span> <span class="sens-dl-size" data-i18n="tc04fd30638">2,2 MB (2.175.332 Bytes)</span></p>
+<p class="sens-dl-req" data-i18n="tf879547363">Braucht die .NET 8 Desktop Runtime (x64).</p>
+<a class="btn" href="https://github.com/mtecyt/mtecyt.github.io/releases/download/sensorio-v1.2.0/MTecSensorio-v1.2.0-win-x64-klein.zip" download data-i18n="t42fe844128">Herunterladen: MTecSensorio-v1.2.0-win-x64-klein.zip</a>
+<p class="sens-sha" data-i18n="t75ef76497a">SHA-256<code translate="no">817dbc402f3ef3e0ada8add506a2ad55a9f288b7b2b90ea55ba6ba3d3ba01b6d</code></p>
+</li>
+<li>
+<p class="sens-dl-name"><span data-i18n="t8212f72892">Eigenständig</span> <span class="sens-dl-size" data-i18n="t8866df75c2">62,6 MB (62.634.285 Bytes)</span></p>
+<p class="sens-dl-req" data-i18n="t96663cbae0">Eigenständig, keine zusätzliche Installation nötig.</p>
+<a class="btn ghost" href="https://github.com/mtecyt/mtecyt.github.io/releases/download/sensorio-v1.2.0/MTecSensorio-v1.2.0-win-x64.zip" download data-i18n="t80b30878c2">Herunterladen: MTecSensorio-v1.2.0-win-x64.zip</a>
+<p class="sens-sha" data-i18n="t7cd6c94521">SHA-256<code translate="no">acef79f5f4613852fc677f4d8ff95fa4cad2e77bab717b84386813c7ba09b566</code></p>
+</li>
+</ul>
+<p class="sens-release" data-i18n="t9e1778f482">Release auf GitHub: <a href="https://github.com/mtecyt/mtecyt.github.io/releases/tag/sensorio-v1.2.0" target="_blank" rel="noopener" translate="no">sensorio-v1.2.0 ↗</a> · <a href="assets/sensorio/SHA256SUMS-v1.2.0.txt">SHA256SUMS.txt</a></p>
+<h4 class="ver-sub" data-i18n="tb2b1ab9ea7">Patchnotizen</h4>
+<ul class="ver-notes">
+<li data-i18n="t7d4d45e5e8">Große Durchschnitts-FPS-Anzeige, Frametime-Graph mit farbigen Rucklern</li>
+<li data-i18n="te72bdf2310">Benchmark per Hotkey starten und stoppen (Bild hoch / Bild runter, anpassbar)</li>
+<li data-i18n="teb46be2443">Ergebnis direkt in der App: Dauer, Ø FPS, 1 % / 0.1 % Low, Ø-Takt und Ø-Watt von CPU und GPU</li>
+<li data-i18n="t0fa85b8c6a">Jede GPU einzeln einklappbar</li>
+</ul>
+</article>
+
+<article class="ver" id="v-1-1-0">
+<header class="ver-head">
+<div class="ver-kicker">
+<h3 class="ver-id" translate="no">Version 1.1.0</h3>
+<span class="sens-beta" data-i18n="tf03b60f7e5">Beta</span>
+</div>
+</header>
+<h4 class="ver-sub" data-i18n="t821f976bed">Downloads für Windows 10/11 x64</h4>
+<ul class="sens-dl">
+<li>
+<p class="sens-dl-name"><span data-i18n="t0e696640a2">Klein</span> <span class="sens-dl-size" data-i18n="td531a50d92">2,2 MB (2.166.871 Bytes)</span></p>
+<p class="sens-dl-req" data-i18n="tf879547363">Braucht die .NET 8 Desktop Runtime (x64).</p>
+<a class="btn ghost" href="https://github.com/mtecyt/mtecyt.github.io/releases/download/sensorio-v1.1.0/MTecSensorio-v1.1.0-win-x64-klein.zip" download data-i18n="t868ef5ae75">Herunterladen: MTecSensorio-v1.1.0-win-x64-klein.zip</a>
+<p class="sens-sha" data-i18n="tb0e40771b9">SHA-256<code translate="no">d60303b61047930d99d2edec166715a01699d37ad64efd1c674a6dbe4ed4628b</code></p>
+</li>
+<li>
+<p class="sens-dl-name"><span data-i18n="t8212f72892">Eigenständig</span> <span class="sens-dl-size" data-i18n="tcab7227c06">62,6 MB (62.624.529 Bytes)</span></p>
+<p class="sens-dl-req" data-i18n="t96663cbae0">Eigenständig, keine zusätzliche Installation nötig.</p>
+<a class="btn ghost" href="https://github.com/mtecyt/mtecyt.github.io/releases/download/sensorio-v1.1.0/MTecSensorio-v1.1.0-win-x64.zip" download data-i18n="t3e3e866458">Herunterladen: MTecSensorio-v1.1.0-win-x64.zip</a>
+<p class="sens-sha" data-i18n="t4c57a99265">SHA-256<code translate="no">762bc74b0fe8ce15abb97622b29bb10ff4dd03d241cd73b058df4ff9c7a16649</code></p>
+</li>
+</ul>
+<p class="sens-release" data-i18n="td98842b8f1">Release auf GitHub: <a href="https://github.com/mtecyt/mtecyt.github.io/releases/tag/sensorio-v1.1.0" target="_blank" rel="noopener" translate="no">sensorio-v1.1.0 ↗</a> · <a href="assets/sensorio/SHA256SUMS-v1.1.0.txt">SHA256SUMS.txt</a></p>
+<h4 class="ver-sub" data-i18n="tb2b1ab9ea7">Patchnotizen</h4>
+<ul class="ver-notes">
+<li data-i18n="t948919c5a4">Einklappbare Bereiche (CPU, GPU, RAM, Benchmark)</li>
+<li data-i18n="t5b451fbc24">RAM-Bereich mit belegt/frei/gesamt, Modulen (DDR-Typ, MT/s, Hersteller) und DIMM-Temperaturen</li>
+<li data-i18n="t37b8fa0d08">Neuer Benchmark-Bereich über Intel PresentMon mit echten FPS, Framegen-FPS (XeSS-FG, AMD AFMF), Frametime und 1 % Low</li>
+<li data-i18n="tbb5e738d22">Aufnahme mit CSV-Export</li>
+</ul>
+</article>
+
+<article class="ver" id="v-1-0-0">
+<header class="ver-head">
+<div class="ver-kicker">
+<h3 class="ver-id" translate="no">Version 1.0.0</h3>
+<span class="sens-beta" data-i18n="tf03b60f7e5">Beta</span>
+</div>
+</header>
+<h4 class="ver-sub" data-i18n="t821f976bed">Downloads für Windows 10/11 x64</h4>
+<ul class="sens-dl">
+<li>
+<p class="sens-dl-name"><span data-i18n="t0e696640a2">Klein</span> <span class="sens-dl-size" data-i18n="t48c0a1d934">1,7 MB (1.700.340 Bytes)</span></p>
+<p class="sens-dl-req" data-i18n="tf879547363">Braucht die .NET 8 Desktop Runtime (x64).</p>
+<a class="btn ghost" href="https://github.com/mtecyt/mtecyt.github.io/releases/download/sensorio-v1.0.0/MTecSensorio-v1.0.0-win-x64-klein.zip" download data-i18n="t2d1af42b42">Herunterladen: MTecSensorio-v1.0.0-win-x64-klein.zip</a>
+<p class="sens-sha" data-i18n="t12e676c1fa">SHA-256<code translate="no">7f6ee8bcd3adeaa998309253a2c0992009a374a168129a61cb5be02f729da185</code></p>
+</li>
+<li>
+<p class="sens-dl-name"><span data-i18n="t8212f72892">Eigenständig</span> <span class="sens-dl-size" data-i18n="t252d32d59c">62,2 MB (62.162.480 Bytes)</span></p>
+<p class="sens-dl-req" data-i18n="t96663cbae0">Eigenständig, keine zusätzliche Installation nötig.</p>
+<a class="btn ghost" href="https://github.com/mtecyt/mtecyt.github.io/releases/download/sensorio-v1.0.0/MTecSensorio-v1.0.0-win-x64.zip" download data-i18n="tdc8226ac26">Herunterladen: MTecSensorio-v1.0.0-win-x64.zip</a>
+<p class="sens-sha" data-i18n="t50904bb4fc">SHA-256<code translate="no">d17f7e9d06f59dcc9548b0c534fd0e87dfba0c201f9e9b65eeabb4b7e591d425</code></p>
+</li>
+</ul>
+<p class="sens-release" data-i18n="t64f9394477">Release auf GitHub: <a href="https://github.com/mtecyt/mtecyt.github.io/releases/tag/sensorio-v1.0.0" target="_blank" rel="noopener" translate="no">sensorio-v1.0.0 ↗</a> · <a href="assets/sensorio/SHA256SUMS-v1.0.0.txt">SHA256SUMS.txt</a></p>
+<h4 class="ver-sub" data-i18n="tb2b1ab9ea7">Patchnotizen</h4>
+<ul class="ver-notes">
+<li data-i18n="t1de95ada32">Erste Version</li>
+<li data-i18n="t09947f7d6d">CPU und GPU werden erkannt, mit Name, Takt (MHz), Verbrauch (W), Temperatur und Last</li>
+<li data-i18n="t749000f361">Kompaktes, dunkles Fenster, immer im Vordergrund, kompakte Ansicht, Werte kopieren</li>
+<li data-i18n="tb8a3838e77">PawnIO statt WinRing0</li>
+</ul>
+</article>
+</div>
+
+<div class="sens-license">
+<h2 class="section-title" data-i18n="t1cf3b632b6">Lizenzen</h2>
+<p data-i18n="td6ac0f5369">MTec Sensorio © M-TEC. Ab Version 1.1 ist Intel PresentMon 2.6.0 eingebettet (MIT-Lizenz). LibreHardwareMonitorLib steht unter MPL-2.0. PawnIO wird nicht mitgeliefert.</p>
+<ul>
+<li data-i18n="t8c731d507d"><a href="assets/sensorio/PresentMon-LICENSE.txt">PresentMon-LICENSE.txt</a> – MIT-Lizenz von Intel PresentMon</li>
+<li data-i18n="tb057442d1d"><a href="assets/sensorio/PresentMon-THIRD_PARTY.txt">PresentMon-THIRD_PARTY.txt</a> – Hinweise zu Drittanbieter-Komponenten von PresentMon</li>
+</ul>
+</div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div data-i18n="t42ddd58251">© 2026 M-TEC · <a href="https://www.youtube.com/@m4-tec" target="_blank" rel="noopener">YouTube-Kanal @m4-tec</a> · Kontakt: <a href="mailto:mtec.yt@yahoo.com">mtec.yt@yahoo.com</a></div>
+<div><a href="archiv.html" data-i18n="t83c33d3e51">News-Archiv</a> · <a href="quellen.html" data-i18n="t606e08cdd5">Quellenliste</a> · <a href="impressum.html" data-i18n="t5c3175413b">Impressum</a> · <a href="datenschutz.html" data-i18n="t606838b247">Datenschutz</a> · <a href="https://mtecyt.github.io/gpu-tycoon/privacy/" data-i18n="tdf00029c14">Datenschutz GPU Tycoon (App)</a></div>
+<div style="flex-basis:100%" data-i18n="tce05a1577e">Inhalte teilweise KI-gestützt erstellt. Alle Markennamen gehören ihren Inhabern.</div>
+</div></footer>
+<script src="assets/app.js?v=2195cefd04e8" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,4 @@
+8980cf6656ccc6df0dcad7a12def907946f6f4ee5e9a7e58422b25fe24997c1d  MTecSensorio-klein.exe
+e84820ca51d1c7e9340a24970dea72e277ebdb43a1756fd0755b32f57257928c  MTecSensorio.exe
+817dbc402f3ef3e0ada8add506a2ad55a9f288b7b2b90ea55ba6ba3d3ba01b6d  MTecSensorio-v1.2.0-win-x64-klein.zip
+acef79f5f4613852fc677f4d8ff95fa4cad2e77bab717b84386813c7ba09b566  MTecSensorio-v1.2.0-win-x64.zip

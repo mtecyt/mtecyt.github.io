@@ -1,0 +1,2 @@
+7f6ee8bcd3adeaa998309253a2c0992009a374a168129a61cb5be02f729da185  MTecSensorio-v1.0.0-win-x64-klein.zip
+d17f7e9d06f59dcc9548b0c534fd0e87dfba0c201f9e9b65eeabb4b7e591d425  MTecSensorio-v1.0.0-win-x64.zip
