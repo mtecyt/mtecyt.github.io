@@ -7,6 +7,324 @@
   },
   "eintraege": [
     {
+      "id": "2026-12-11-asien-boersen-chipwerte-kospi-minus-4-5",
+      "datum": "2026-12-11T06:58:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "KI",
+        "Börse"
+      ],
+      "kategorie": "Börse",
+      "titel": "Zinssorgen und schwache KI-Chipwerte: Nikkei fällt bis Mittag um 3,2 Prozent, Kospi um 4,5 Prozent, Taiwans Taiex zeitweise um mehr als 5 Prozent",
+      "schlagzeile": "Chip-Ausverkauf erreicht Asien: Kospi minus 4,5 %, Taiex über 5 % im Minus",
+      "kurz": "Nach dem Kursrutsch an der Wall Street sind am Freitag die Börsen in Japan, Südkorea und Taiwan deutlich gefallen, vor allem Chipwerte. Anleger fürchten weitere Zinserhöhungen der US-Notenbank und eine nachlassende Nachfrage nach KI-Chips. Es handelt sich um Zwischenstände vom Vormittag.",
+      "zusammenfassung": "Am Donnerstag hatte der Dow Jones 3,1 Prozent verloren, die Nvidia-Aktie fiel um mehr als 5 Prozent auf rund 125 Dollar, wir berichteten. Am Freitag setzte sich der Abverkauf in Asien fort, besonders dort, wo Chipkonzerne die Indizes prägen. Laut Handelsblatt sank der japanische Nikkei 225 bis zur Mittagspause um 3,2 Prozent auf 57.888 Punkte, der breitere Topix um 2,5 Prozent auf 3797 Punkte. Das Wall Street Journal nennt in seiner Schlagzeile ein Minus von 3,3 Prozent für den Nikkei, die Werte stammen von unterschiedlichen Zeitpunkten. Südkoreas Kospi, in dem Samsung Electronics und SK Hynix ein großes Gewicht haben, fiel bis zum späten Vormittag um 4,5 Prozent auf 5111 Punkte. Taiwans Taiex verlor zeitweise mehr als 5 Prozent, belastet vor allem durch TSMC. Börsen mit weniger Abhängigkeit von der US-KI-Branche gaben weniger nach, etwa Hongkong mit 1,7 Prozent. Auslöser sind laut Handelsblatt Spekulationen auf weitere Zinserhöhungen: Die Fed hatte am Mittwoch den Leitzins um 0,25 Prozentpunkte auf 4,0 bis 4,25 Prozent angehoben und zwei weitere Schritte für 2027 in Aussicht gestellt. Neue US-Inflationsdaten bestärkten diese Erwartung. Alle Werte sind Zwischenstände vom Freitagvormittag asiatischer Zeit, die Schlusskurse können deutlich abweichen. Das ist keine Anlageberatung.",
+      "datum_hinweis": "Indexwerte laut Handelsblatt, veröffentlicht 11.12.2026, 06:58 Uhr Wiener Zeit; Zwischenstände (Nikkei bis zur Tokioter Mittagspause, Kospi später Vormittag), keine Schlusskurse.",
+      "quelle": {
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/maerkte-zinssorgen-und-nvidia-schwaeche-belasten-boersen-in-asien/100276933.html"
+      },
+      "weitere_links": [
+        {
+          "name": "Wall Street Journal",
+          "url": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen"
+        }
+      ],
+      "tags": [
+        "Nikkei",
+        "Kospi",
+        "Taiex",
+        "TSMC",
+        "KI-Chips",
+        "Zinsen"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-11T07:20:57.287Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-11-asien-boersen-chipwerte-kospi-minus-4-5.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-11-game-awards-bioshock-legolas-weitere-premieren",
+      "datum": "2026-12-11T05:34:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "The Game Awards"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Game Awards 2026: BioShock Memento Mori und BioShock-Remake, Lord of the Rings: Legolas, Resident Evil Veronica im Herbst 2027 und It Takes Another Two für 2028",
+      "schlagzeile": "Game Awards: neues BioShock, Legolas-Spiel und weitere Premieren",
+      "kurz": "Bei den Game Awards gab es laut VGC fast 60 Ankündigungen. Zu den größten gehören ein neues BioShock namens Memento Mori, ein Remake des ersten BioShock und ein Herr-der-Ringe-Spiel um Legolas. Resident Evil Veronica kommt im Herbst 2027, It Takes Another Two 2028.",
+      "zusammenfassung": "BioShock Memento Mori ist der vierte Hauptteil der Reihe und entsteht bei Lightkeeper unter Studiochef Rod Fergusson, gezeigt wurde nur ein Teaser ohne Termin. Zusätzlich bekommt das erste BioShock ein Remake von Certain Affinity, das laut VGC 2028 erscheinen soll. Crystal Dynamics, bekannt für Tomb Raider, arbeitet an The Lord of the Rings: Legolas, zu sehen war nur ein kurzer CGI-Trailer. Laut Eurogamer ist das Spiel unabhängig vom Herr-der-Ringe-Projekt von Warhorse. Capcom zeigte neues Gameplay aus Resident Evil Veronica, dem Remake von Code: Veronica, und nannte statt eines Datums den Herbst 2027 für PC, PS5, Xbox Series X/S und Switch 2. Hazelight kündigte It Takes Another Two an, eine Fortsetzung von It Takes Two, die 2028 erscheinen soll. Spyro: A Realm Beyond erscheint am 2. April 2027, Metro 2039 laut VGC am 4. Februar 2027. Capcom bestätigte außerdem ein neues Ace-Attorney-Spiel und Dead Rising Wreckoning für 2028. Viele Ankündigungen sind noch sehr früh, mehrere Spiele haben nur ein Jahr oder gar keinen Termin.",
+      "quelle": {
+        "name": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
+      },
+      "weitere_links": [
+        {
+          "name": "XboxDynasty: BioShock Memento Mori",
+          "url": "https://www.xboxdynasty.de/news/bioshock-memento-mori/neues-bioshock-stellt-den-preis-des-lebens-infrage/"
+        },
+        {
+          "name": "Eurogamer: Legolas",
+          "url": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics"
+        },
+        {
+          "name": "Eurogamer: Resident Evil Veronica",
+          "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026"
+        },
+        {
+          "name": "Insider Gaming: It Takes Another Two",
+          "url": "https://insider-gaming.com/it-takes-two-sequel-it-takes-another-two-2028/"
+        },
+        {
+          "name": "PC Games: Überblick",
+          "url": "https://www.pcgames.de/The-Game-Awards-Event-259744/Specials/Neuankuendigungen-Update-Trailer-alle-Spiele-Ueberblick-1562321/"
+        }
+      ],
+      "tags": [
+        "BioShock",
+        "Herr der Ringe",
+        "Resident Evil",
+        "It Takes Two",
+        "Game Awards"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-11T07:20:57.046Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-11-game-awards-bioshock-legolas-weitere-premieren.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-11-game-awards-injustice3-back4blood2-kotor-offiziell",
+      "datum": "2026-12-11T04:58:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "The Game Awards"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Nach den Leaks offiziell: Injustice 3 erscheint am 27. April 2027, Back 4 Blood 2 am 27. Mai 2027, das KOTOR-Remake zeigt sich mit Trailer, aber ohne Termin",
+      "schlagzeile": "Leaks bestätigt: Injustice 3, Back 4 Blood 2 und KOTOR-Remake offiziell",
+      "kurz": "Die drei Spiele, die kurz vor den Game Awards durchgesickert waren, sind jetzt offiziell: Injustice 3 erscheint am 27. April 2027, Back 4 Blood 2 am 27. Mai 2027. Das Remake von Star Wars: Knights of the Old Republic bekam einen Trailer, aber noch keinen Termin.",
+      "zusammenfassung": "Am Mittwoch hatten wir über Leaks zu Back 4 Blood 2, Injustice 3 und dem KOTOR-Remake berichtet, alle drei wurden bei den Game Awards bestätigt. Injustice 3 von NetherRealm setzt die Geschichte von Injustice 2 aus dem Jahr 2017 direkt fort und erscheint am 27. April 2027 für PC, PS5, Xbox Series X/S und Switch 2. Wer vorbestellt, bekommt Zugang zur Beta und Harley Quinn als Kämpferin. Back 4 Blood 2 von Turtle Rock erscheint am 27. Mai 2027 für PC, PS5 und Xbox Series X/S, für eine geschlossene Beta kann man sich bereits anmelden. Der Trailer zeigt anpassbare Figuren, neue Orte und mehr Waffen. Das Remake von Star Wars: Knights of the Old Republic entsteht bei Saber Interactive mit Lucasfilm Games, nachdem das Projekt 2022 von Aspyr abgezogen worden war. Laut Polygon ist der gezeigte Trailer derselbe, der am Vortag über einen vorzeitig sichtbaren Xbox-Store-Eintrag geleakt war. Das Remake erscheint für PS5, Xbox Series X/S, PC und Switch 2, der Held ist erstmals voll vertont. Laut Insider Gaming kommt das Spiel zum Start in den Game Pass. Einen Erscheinungstermin gibt es für das KOTOR-Remake noch nicht.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026"
+      },
+      "weitere_links": [
+        {
+          "name": "Eurogamer: Back 4 Blood 2",
+          "url": "https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026"
+        },
+        {
+          "name": "Polygon: KOTOR-Remake",
+          "url": "https://www.polygon.com/star-wars-knights-of-the-old-republic-remake-the-game-awards-2026/"
+        },
+        {
+          "name": "Insider Gaming: KOTOR-Remake",
+          "url": "https://insider-gaming.com/kotor-remake-trailer-the-game-awards/"
+        },
+        {
+          "name": "Warner Bros. Games auf X",
+          "url": "https://x.com/wbgames/status/2131260727495393344"
+        },
+        {
+          "name": "Xbox auf X",
+          "url": "https://x.com/XBOX/status/2131241785360101510"
+        }
+      ],
+      "tags": [
+        "Injustice 3",
+        "Back 4 Blood 2",
+        "KOTOR",
+        "Star Wars",
+        "Game Awards"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-11T07:20:56.792Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-11-game-awards-injustice3-back4blood2-kotor-offiziell.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-11-fromsoftware-armored-core-duskbloods-termin",
+      "datum": "2026-12-11T04:42:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "FromSoftware",
+        "The Game Awards"
+      ],
+      "kategorie": "Spiele",
+      "titel": "FromSoftware kündigt Armored Core: Prisoner's Vigil für 2027 an, The Duskbloods erscheint am 18. März 2027 exklusiv für Switch 2",
+      "schlagzeile": "FromSoftware: neues Armored Core 2027, Duskbloods kommt am 18. März",
+      "kurz": "FromSoftware hat bei den Game Awards Armored Core: Prisoner's Vigil enthüllt, es soll 2027 für PS5, Xbox Series X/S und PC erscheinen. Außerdem hat das Switch-2-exklusive The Duskbloods endlich einen Termin: den 18. März 2027.",
+      "zusammenfassung": "Armored Core: Prisoner's Vigil ist der Nachfolger von Armored Core 6: Fires of Rubicon aus dem Jahr 2023. Diesmal liegen also nur rund vier Jahre zwischen zwei Teilen, vor Armored Core 6 hatten Fans elf Jahre gewartet. Das Spiel erscheint 2027 für PlayStation 5, Xbox Series X/S und PC, ein genaues Datum gibt es noch nicht. Eurogamer beschreibt es als nächstes Einzelspieler-Spiel von FromSoftware. Die Game Awards hoben auf X zusätzlich hervor, dass FromSoftware erstmals Crossplay im Mehrspielermodus einführt; Details dazu fehlen noch. Parallel bekam The Duskbloods einen neuen, längeren Trailer und den Erscheinungstermin 18. März 2027. Das PvPvE-Actionspiel erscheint exklusiv für Nintendo Switch 2 und war Ende Oktober verschoben worden. Außerhalb Japans ist Nintendo der Publisher, in Japan FromSoftware selbst. Laut Eurogamer hatten sich für den geschlossenen Netzwerktest mehr Spieler angemeldet als für Elden Ring Nightreign. Studiochef Hidetaka Miyazaki betonte zuletzt, dass FromSoftware weiterhin stark auf Einzelspieler-Inhalte setzt.",
+      "quelle": {
+        "name": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/"
+      },
+      "weitere_links": [
+        {
+          "name": "Eurogamer: The Duskbloods",
+          "url": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026"
+        },
+        {
+          "name": "Eurogamer: Armored Core",
+          "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026"
+        },
+        {
+          "name": "FromSoftware auf X",
+          "url": "https://x.com/fromsoftware_pr/status/2131254590662488190"
+        }
+      ],
+      "tags": [
+        "FromSoftware",
+        "Armored Core",
+        "The Duskbloods",
+        "Switch 2",
+        "Game Awards"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-11T07:20:56.485Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-11-fromsoftware-armored-core-duskbloods-termin.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-11-witcher-4-trailer-2028",
+      "datum": "2026-12-11T02:46:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "The Witcher 4",
+        "The Game Awards"
+      ],
+      "kategorie": "Spiele",
+      "titel": "The Witcher 4: Neuer Cinematic-Trailer bei den Game Awards zeigt Cintra, Geralt und Iorveth, neue Figuren mit Travis Fimmel, Lady Gaga und Matthew Lewis, Release 2028",
+      "schlagzeile": "The Witcher 4 kommt 2028: neuer Trailer mit Geralt und Lady Gaga",
+      "kurz": "CD Projekt Red hat bei den Game Awards einen neuen Trailer zu The Witcher 4 gezeigt. Ciri ist darin als Hexerin unterwegs, Geralt und Iorveth aus The Witcher 2 tauchen auf, neue Figuren spielen unter anderem Lady Gaga und Travis Fimmel. Erscheinen soll das Spiel 2028.",
+      "zusammenfassung": "Der neue Trailer heißt laut XboxDynasty World on the Brink und ist mit der Unreal Engine 5 vorgerendert, es handelt sich also nicht um Echtzeit-Gameplay. Im Mittelpunkt steht eine Rückkehr der Sphärenkonjunktion: Welten nähern sich an, Magie gerät außer Kontrolle und fremde Kreaturen tauchen auf. Ciri tritt als professionelle Monsterjägerin auf, neu im Spiel ist unter anderem ihre Heimat Cintra als Region. Laut PC Gamer ist Geralt im Trailer zu sehen, ob in der Gegenwart oder in einer Rückblende, bleibt offen. Außerdem kehrt der Elf Iorveth aus The Witcher 2 zurück, der in The Witcher 3 gefehlt hatte. Neue Figuren werden von bekannten Schauspielern gespielt: Travis Fimmel spielt den Greifen-Hexer Zayin, Lady Gaga die Statthalterin Aurelia Vanderhoff und Matthew Lewis König Tankred von Kovir. Als Erscheinungsjahr nennen VGC und XboxDynasty 2028, ein genaues Datum gibt es nicht. Bestätigte Plattformen laut XboxDynasty sind Xbox Series X|S und PC, weitere sollen folgen. Bei den Game Awards gewann The Witcher 4 außerdem den Preis als meisterwartetes Spiel. Für Fans ist der Termin ein Dämpfer: Bis zum Release vergehen noch mindestens gut ein Jahr, und Verschiebungen sind bei großen Rollenspielen nicht ungewöhnlich.",
+      "quelle": {
+        "name": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/"
+      },
+      "weitere_links": [
+        {
+          "name": "XboxDynasty",
+          "url": "https://www.xboxdynasty.de/news/the-witcher-4/welten-kollidieren-ciri-jagt-2028-auf-xbox/"
+        },
+        {
+          "name": "VGC: alle Ankündigungen",
+          "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
+        },
+        {
+          "name": "The Witcher auf X",
+          "url": "https://x.com/thewitcher/status/2131238200592973887"
+        }
+      ],
+      "tags": [
+        "The Witcher 4",
+        "CD Projekt Red",
+        "Trailer",
+        "Game Awards",
+        "2028"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-11T07:20:56.217Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-11-witcher-4-trailer-2028.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-11-game-awards-gta6-game-of-the-year",
+      "datum": "2026-12-11T05:15:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "GTA 6",
+        "The Game Awards"
+      ],
+      "kategorie": "Spiele",
+      "titel": "The Game Awards 2026: Grand Theft Auto 6 ist Spiel des Jahres und gewinnt insgesamt acht Preise, darunter Regie, Erzählung, Musik und den Publikumspreis",
+      "schlagzeile": "Game Awards: GTA 6 ist Spiel des Jahres und räumt acht Preise ab",
+      "kurz": "Grand Theft Auto 6 hat bei den Game Awards 2026 in der Nacht auf Freitag den Hauptpreis als Spiel des Jahres gewonnen. Insgesamt holte das Rockstar-Spiel acht Auszeichnungen, nur bei der Art Direction ging es leer aus. Most Anticipated Game wurde The Witcher 4.",
+      "zusammenfassung": "Die Game Awards 2026 fanden in der Nacht auf Freitag statt, nach Wiener Zeit etwa zwischen 01:30 und 05:30 Uhr. Grand Theft Auto 6 war erst knapp vor dem Stichtag am 20. November erschienen und trotzdem der große Sieger. Neben dem Spiel des Jahres gewann es die Preise für Spielregie, Erzählung, Musik, Audiodesign, die beste Darstellung durch Manni L. Perez, das beste Action-Adventure und den Publikumspreis Players' Voice. Laut Polygon gewann GTA 6 damit in jeder Kategorie, in der es nominiert war, außer bei der Art Direction, die an The Legend of Zelda: Ocarina of Time ging. Im Rennen um das Spiel des Jahres standen außerdem 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem und Zelda: Ocarina of Time. Den Preis nahm Rockstar-Co-Studiochef Rob Nelson entgegen, er dankte dem Team für eine lange und schwierige Entwicklung. Laut Polygon hatte bisher kein Rockstar-Spiel den Hauptpreis der Game Awards gewonnen. Weitere Gewinner: The Blood of Dawnwalker wurde bestes Rollenspiel, Phantom Blade Zero bestes Actionspiel und Mina the Hollower bestes Indie-Spiel. Big Walk holte zwei Preise, Pokémon Pokopia gewann als bestes Familien- sowie Simulations- und Strategiespiel. Most Anticipated Game wurde The Witcher 4. Über die Sieger entscheidet laut den Veranstaltern vor allem eine Jury aus über 100 Medien, die Fan-Abstimmung zählt nur zu einem kleinen Teil.",
+      "quelle": {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/"
+      },
+      "weitere_links": [
+        {
+          "name": "PC Gamer: alle Gewinner",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/game-of-the-year-game-awards-revealed/"
+        },
+        {
+          "name": "The Game Awards auf X",
+          "url": "https://x.com/thegameawards/status/2131243243039756779"
+        }
+      ],
+      "tags": [
+        "The Game Awards",
+        "GTA 6",
+        "Rockstar Games",
+        "Game of the Year",
+        "Gewinner"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-11T07:20:55.889Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-11-game-awards-gta6-game-of-the-year.webp",
+        "ki_generiert": true
+      }
+    },
+    {
       "id": "2026-12-10-tsmc-november-umsatz-plus-63",
       "datum": "2026-12-10T06:56:00+01:00",
       "label": "News",
