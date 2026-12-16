@@ -2,10 +2,752 @@
   "_info": {
     "beschreibung": "News & Leaks-Archiv: Einträge, die älter als 7 Tage sind. Bilder werden beim Archivieren aus assets/img/news entfernt, vorher aber in der Bildbibliothek data/img-library/ gesichert (Text bleibt).",
     "regel": "älter als 7x24 h ab 'datum'; der Ticker behält mindestens die 4 neuesten Einträge",
-    "stand": "2026-12-10T21:27:50.071Z",
+    "stand": "2026-12-16T11:37:12.414Z",
     "zeitzone": "Europe/Vienna"
   },
   "eintraege": [
+    {
+      "id": "2026-12-09-gta6-samsung-tv-xbox-cloud",
+      "datum": "2026-12-09T12:33:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "GTA 6",
+        "Xbox"
+      ],
+      "kategorie": "Spiele",
+      "titel": "GTA 6 lässt sich per Xbox Cloud Gaming jetzt auch auf Samsung-Smart-TVs ab Modelljahr 2021 streamen, ohne Konsole",
+      "schlagzeile": "GTA 6 ohne Konsole: Rockstars Hit läuft jetzt auf Samsung-Fernsehern",
+      "kurz": "Microsoft bietet GTA 6 über Xbox Cloud Gaming jetzt auch auf ausgewählten Samsung-Smart-TVs an. Wer das Spiel im Xbox Store gekauft hat, muss es nicht neu kaufen. Nötig sind die Xbox-App und Cloud-Spielzeit.",
+      "zusammenfassung": "Das offizielle Xbox-Konto hat den Start am 8. Dezember angekündigt, Eurogamer und andere Medien haben die Details zusammengefasst. Bisher ließ sich GTA 6 nur auf Konsolen spielen oder per Cloud auf Xbox-Konsolen streamen, auch auf der Xbox One. Jetzt funktioniert das Streaming auch auf ausgewählten Samsung-Fernsehern ab Baujahr 2021 mit der Xbox-App. Microsoft empfiehlt mindestens 20 Mbit/s über LAN-Kabel oder 5-GHz-WLAN. Wer das Spiel bereits im Xbox Store besitzt, muss es nicht erneut kaufen, ansonsten lässt es sich im Xbox Store oder in der App kaufen. Zusätzlich braucht man Cloud-Spielzeit: Game Pass enthält je nach Stufe ein Stundenkontingent, sonst gibt es Pakete ab 4 US-Dollar für 10 Stunden. Es gibt auch eine kostenlose Stufe mit Werbung, die aber Einschränkungen haben kann. Eine PC-Version von GTA 6 hat Rockstar weiterhin nicht angekündigt.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming"
+      },
+      "weitere_links": [
+        {
+          "name": "XBOX auf X",
+          "url": "https://x.com/XBOX/status/2130361835379650722"
+        },
+        {
+          "name": "Neowin",
+          "url": "https://www.neowin.net/news/you-can-now-play-gta-6-on-samsung-smart-tvs-without-a-console-heres-how/"
+        }
+      ],
+      "tags": [
+        "GTA 6",
+        "Xbox Cloud Gaming",
+        "Samsung",
+        "Smart TV",
+        "Game Pass"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T07:58:25.133Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-16T11:37:04.324Z"
+    },
+    {
+      "id": "2026-12-09-switch2-ndsr-upscaler",
+      "datum": "2026-12-09T11:54:00+01:00",
+      "label": "News",
+      "bereich": "hardware",
+      "themen": [
+        "Nintendo",
+        "Konsole"
+      ],
+      "kategorie": "Konsolen",
+      "titel": "Dataminer: Nintendo Switch 2 nutzt neben DLSS einen eigenen KI-Upscaler namens NDSR, unter anderem im Ocarina-of-Time-Remake und in Mario Kart World",
+      "schlagzeile": "Nicht nur DLSS: Switch 2 nutzt laut Dataminer eigenen KI-Upscaler NDSR",
+      "kurz": "Laut dem Switch-Dataminer OatmealDome hat Nintendo einen eigenen KI-Upscaler namens NDSR entwickelt. Er rechnet einzelne Bilder hoch, ohne Bewegungsvektoren, und läuft auf den Tensor-Kernen der Switch-2-GPU. Nintendo selbst hat NDSR nicht vorgestellt.",
+      "zusammenfassung": "NDSR ist laut der Analyse ein räumlicher Upscaler auf Basis eines neuronalen Netzes. Zuerst glättet SMAA das Bild, dann vergrößert das Netz es um einen festen Faktor wie 1,5 oder 2. Da keine Bewegungsvektoren genutzt werden, ist NDSR eher mit AMD FSR 1 oder Microsofts Auto SR vergleichbar als mit aktuellem DLSS. In Xenoblade Chronicles 2 und 3 sollen beide Verfahren zusammenarbeiten: DLSS rekonstruiert das Bild, NDSR skaliert danach auf 4K. Das soll den Leistungsbedarf von DLSS senken. Genutzt wird NDSR laut ComputerBase auch im Remake von Zelda: Ocarina of Time und im Fotomodus von Mario Kart World. Es gibt drei Varianten mit den Namen Normal, VR und VR Light, die nichts mit Virtual Reality zu tun haben. Alle Angaben stammen aus Datamining, eine offizielle Bestätigung von Nintendo fehlt.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list"
+      },
+      "weitere_links": [
+        {
+          "name": "ComputerBase",
+          "url": "https://www.computerbase.de/news/gaming/fuer-mario-und-zelda-nintendo-switch-2-nutzt-neben-dlss-eigenes-ndsr-upscaling.100748/"
+        }
+      ],
+      "tags": [
+        "Nintendo Switch 2",
+        "NDSR",
+        "Upscaling",
+        "DLSS",
+        "Nvidia"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T07:58:24.496Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-16T11:37:04.880Z"
+    },
+    {
+      "id": "2026-12-09-anno-117-deutscher-entwicklerpreis",
+      "datum": "2026-12-09T11:51:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Anno 117"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Deutscher Entwicklerpreis 2026: Anno 117: Pax Romana von Ubisoft Mainz ist das beste deutsche Spiel, Slots & Daggers gewinnt drei Preise",
+      "schlagzeile": "Anno 117 ist bestes deutsches Spiel 2026 – ein Solo-Entwickler holt drei Preise",
+      "kurz": "Beim Deutschen Entwicklerpreis in Köln hat Anno 117: Pax Romana von Ubisoft Mainz den Hauptpreis gewonnen. Das Aufbauspiel siegte auch beim Audiodesign. Drei Preise gingen an den Solo-Entwickler von Slots & Daggers.",
+      "zusammenfassung": "Der Deutsche Entwicklerpreis wurde am 8. Dezember zum 23. Mal im Kölner Gürzenich verliehen, laut Veranstalter vor rund 500 Gästen. Aus 262 Einreichungen wählten 175 Jurorinnen und Juroren die Sieger in 14 Kategorien. Anno 117: Pax Romana gewann die Hauptkategorie „Bestes Deutsches Spiel“ und den Preis für das beste Audiodesign. Laut heise galt das Spiel als Favorit, zum Start im November 2025 waren die Steam-Wertungen wegen Bugs und Koop-Problemen aber nur ausgeglichen. Der Berliner Solo-Entwickler von Slots & Daggers gewann die Kategorien Indie Game, Casual Game und Gamedesign. Limbic Entertainment holte mit Corsair Cove die Preise für Grafik und technische Leistung. Studio des Jahres wurde das Stray Fawn Studio aus Zürich. Teilnehmen können Spiele, die maßgeblich in Deutschland, Österreich oder der Schweiz entwickelt wurden.",
+      "quelle": {
+        "name": "Golem.de",
+        "url": "https://www.golem.de/news/deutscher-entwicklerpreis-anno-117-ist-das-beste-deutsche-spiel-2026-2612-216163.html"
+      },
+      "weitere_links": [
+        {
+          "name": "Deutscher Entwicklerpreis (Pressemitteilung)",
+          "url": "https://deutscherentwicklerpreis.de/games-branche-feiert-ire-besten-deutscher-entwicklerpreis-2026-verliehen/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Deutscher-Entwicklerpreis-Anno-117-ist-das-beste-deutsche-Spiel-2026-11552542.html"
+        }
+      ],
+      "tags": [
+        "Anno 117",
+        "Deutscher Entwicklerpreis",
+        "Ubisoft Mainz",
+        "Slots & Daggers"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T07:58:26.221Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-16T11:37:05.390Z"
+    },
+    {
+      "id": "2026-12-09-minecraft-java-26-4-vulkan-standard",
+      "datum": "2026-12-09T11:35:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Minecraft",
+        "Vulkan"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Minecraft: Java Edition 26.4 „Deep Freeze“ erschienen: Vulkan-Renderer wird Standard, OpenGL bleibt vorerst Rückfallebene, dazu Eishöhlen-Biom und neue Kreatur",
+      "schlagzeile": "Minecraft Java stellt auf Vulkan um – OpenGL ist nur noch Notlösung",
+      "kurz": "Mit dem Update 26.4 „Deep Freeze“ nutzt Minecraft: Java Edition standardmäßig Vulkan statt OpenGL. OpenGL bleibt vorerst als Rückfallebene, soll aber nicht dauerhaft bleiben. Dazu kommen ein Eishöhlen-Biom und neue Inhalte.",
+      "zusammenfassung": "Mojang hat Minecraft: Java Edition 26.4 veröffentlicht, wie unter anderem GamingOnLinux und das offizielle Xbox-Konto melden. Wichtigste technische Neuerung ist der überarbeitete Renderer, der jetzt standardmäßig Vulkan nutzt. OpenGL ist weiter als Rückfallebene vorhanden, laut GamingOnLinux aber nicht auf Dauer. Für PC-Spieler ist das relevant, weil Vulkan moderne Grafikkarten besser auslastet als das alte OpenGL. Auf sehr alten Grafikkarten oder mit veralteten Treibern kann es dagegen Probleme geben. Spielerisch bringt das Update das neue Biom Eishöhlen, Eiszapfen und Eiskristalle sowie die Kreatur Frostbite, die Schneebälle wirft. Neu sind auch Jukebox-Playlists und eine bessere Tastatur-Navigation mit Sprachausgabe in Menüs. Wer nach dem Update Grafikfehler hat, sollte zuerst den Grafiktreiber aktualisieren.",
+      "quelle": {
+        "name": "GamingOnLinux",
+        "url": "https://www.gamingonlinux.com/2026/12/minecraft-java-edition-26-4-deep-freeze-is-out-with-vulkan-as-the-default-lots-of-new-content/"
+      },
+      "weitere_links": [
+        {
+          "name": "XBOX auf X",
+          "url": "https://x.com/XBOX/status/2130407174123684011"
+        }
+      ],
+      "tags": [
+        "Minecraft",
+        "Java Edition",
+        "Vulkan",
+        "OpenGL",
+        "Deep Freeze"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T07:58:25.695Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-16T11:37:05.987Z"
+    },
+    {
+      "id": "2026-12-09-gamestop-verkauft-alle-bitcoin",
+      "datum": "2026-12-09T10:49:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "GameStop",
+        "Bitcoin"
+      ],
+      "kategorie": "Krypto",
+      "titel": "GameStop hat keine Bitcoin mehr: 3.858 BTC für 328,7 Mio. US-Dollar verkauft, Rest für Optionsgeschäfte geliefert",
+      "schlagzeile": "GameStop steigt aus Bitcoin aus – mit Verlust gegenüber dem Kaufpreis",
+      "kurz": "Der Spielehändler GameStop besitzt keine Bitcoin mehr. Laut Quartalsbericht hat das Unternehmen rund 3.858 BTC für 328,7 Millionen US-Dollar verkauft und den Rest für Optionsgeschäfte abgegeben. Gekauft hatte GameStop 2025 für 500 Millionen Dollar.",
+      "zusammenfassung": "Das geht aus dem Quartalsbericht 10-Q für die drei Monate bis 31. Oktober hervor, den GameStop am Dienstag veröffentlicht hat. Laut Decrypt verkaufte GameStop im Quartal rund 3.858 BTC zu durchschnittlich etwa 85.200 Dollar je Coin. Rund 864 weitere BTC gingen zur Abwicklung von Call-Optionen weg, die GameStop auf seine Bestände verkauft hatte. Im Mai 2025 hatte das Unternehmen 4.710 BTC für 500 Millionen Dollar gekauft, im Schnitt rund 106.000 Dollar je Coin. Im Quartal verbuchte GameStop einen Gewinn von 106,7 Millionen Dollar auf die Kryptobestände, dem ein Verlust von 67,4 Millionen aus den Optionen gegenüberstand. Zum Quartalsende hatte GameStop 5,14 Milliarden Dollar an Barmitteln. Chef Ryan Cohen hatte Übernahmen schon früher als attraktiver bezeichnet als Bitcoin. Dies ist keine Anlageberatung.",
+      "quelle": {
+        "name": "Decrypt",
+        "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
+      },
+      "weitere_links": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin"
+        }
+      ],
+      "tags": [
+        "GameStop",
+        "Bitcoin",
+        "Krypto",
+        "10-Q"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T07:58:27.720Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-16T11:37:06.601Z"
+    },
+    {
+      "id": "2026-12-09-sony-disc-stichtag-dezember-2027-leak",
+      "datum": "2026-12-09T10:31:00+01:00",
+      "label": "Leak",
+      "bereich": "games",
+      "themen": [
+        "PlayStation"
+      ],
+      "kategorie": "Konsolen",
+      "zuverlaessigkeit": {
+        "stufe": "mittel-hoch",
+        "begruendung": "Game File berichtet über ein internes Sony-Schreiben an Partner, Eurogamer und TechPowerUp greifen es auf. Das Disc-Ende ab Januar 2028 hat Sony bereits öffentlich angekündigt; die genauen Stichtage hat Sony nicht öffentlich bestätigt."
+      },
+      "titel": "Bericht: Sony nennt Partnern den 1. Dezember 2027 als letzten Bestelltermin für Discs neuer PlayStation-Spiele",
+      "schlagzeile": "Leak: Letzte Disc-Bestellung für neue PS5-Spiele am 1. Dezember 2027?",
+      "kurz": "Sony soll Publishern bis 1. Dezember 2027 Zeit geben, Discs für neue PlayStation-Spiele zu bestellen. Danach sollen neue Spiele nur noch digital erscheinen. Das berichtet Game File unter Berufung auf ein internes Schreiben.",
+      "zusammenfassung": "Sony hat im Sommer angekündigt, die Produktion von PlayStation-Discs ab Januar 2028 einzustellen. Laut Game File hat Sony Partnern diese Woche nun konkrete Fristen genannt, Eurogamer hat den Bericht zusammengefasst. Spielcode und Verpackungsgestaltung sollen bis 22. November 2027 freigegeben sein, Disc-Bestellungen sind bis 1. Dezember 2027 möglich. Spiele, deren Discs bis dahin bestellt sind, dürfen laut dem Bericht auch nach Januar 2028 erscheinen. Für Spiele, die vor 2028 herausgekommen sind, sollen Nachbestellungen auch nach dem Stichtag möglich bleiben. Gegen das Disc-Aus gab es heftigen Widerstand von Fans, darunter Petitionen und Boykottaufrufe. Sony begründet den Schritt mit dem Trend zu digitalen Käufen. Die Stichtage selbst hat Sony nicht öffentlich bestätigt, für Sammler und den Gebrauchtmarkt sind sie trotzdem wichtig.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away"
+      },
+      "weitere_links": [
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355596/sony-to-close-physical-playstation-game-submissions-in-december-2027"
+        }
+      ],
+      "tags": [
+        "PlayStation",
+        "PS5",
+        "Disc",
+        "Digital",
+        "Sony"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T07:58:25.495Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-16T11:37:07.210Z"
+    },
+    {
+      "id": "2026-12-09-patchday-dezember-nemesiis",
+      "datum": "2026-12-09T10:00:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Windows",
+        "Sicherheit"
+      ],
+      "kategorie": "Sicherheitslücken",
+      "titel": "Patchday Dezember 2026: Microsoft schließt je nach Zählung 1.300 bis 1.541 Lücken, kritische IIS/ASP.NET-Lücke NemesIIS wird bereits angegriffen, KB5135566 behebt Bootschleife",
+      "schlagzeile": "Rekord-Patchday: NemesIIS-Lücke wird schon angegriffen – jetzt updaten",
+      "kurz": "Microsoft hat zum Patchday im Dezember je nach Zählweise zwischen gut 1.300 und 1.541 Sicherheitslücken geschlossen. Besonders kritisch ist NemesIIS in IIS und ASP.NET, die seit der Veröffentlichung von Details aktiv angegriffen wird. Das Windows-11-Update KB5135566 behebt zudem die Bootschleife durch den alten Treiber PxHlpa64.sys.",
+      "zusammenfassung": "SANS und The Register zählen 1.329 Lücken, BleepingComputer kommt mit anderer Zählweise auf 1.541, den größten Patchday in Microsofts Geschichte. Damit hat Microsoft 2026 laut The Register so viele Lücken wie noch nie in einem Jahr gemeldet. Zwei Zero-Days wurden bereits ausgenutzt: eine Lücke in Azure API Management und eine Spoofing-Lücke in Exchange Server. Ob für Exchange schon ein vollständiger Patch bereitsteht, beschreiben die Quellen unterschiedlich. Die gefährlichste neue Lücke heißt NemesIIS (CVE-2026-142748, CVSS 9.8) und betrifft IIS mit ASP.NET Framework: Eine einzige präparierte Anfrage ohne Anmeldung kann Code ausführen, auf Exchange sogar mit SYSTEM-Rechten. Seit am 8. Dezember Details und ein einfacher Exploit erschienen sind, beobachten Sicherheitsfirmen laut BleepingComputer zunehmend Angriffe. Für normale Windows-PCs ohne IIS ist NemesIIS weniger relevant, für Server-Admins aber dringend. Für Heimanwender wichtig: Das Windows-11-Update KB5135566 behebt die Startschleife mit dem alten Brenner-Treiber PxHlpa64.sys, über die wir am 3. Dezember berichtet haben. Bereits betroffene PCs lassen sich über das Quick-Machine-Recovery-Update KB5143112 aus der Wiederherstellung retten. Einige Nutzer melden laut Neowin, dass sich KB5135566 nicht installieren lässt.",
+      "quelle": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      },
+      "weitere_links": [
+        {
+          "name": "BleepingComputer: Patch Tuesday Dezember",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+        },
+        {
+          "name": "SANS ISC",
+          "url": "https://isc.sans.edu/diary/33588"
+        },
+        {
+          "name": "BleepingComputer: Bootschleife behoben",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+        },
+        {
+          "name": "Neowin: Installationsprobleme",
+          "url": "https://www.neowin.net/news/windows-11-patch-tuesday-update-kb5135566-fails-to-install-for-some-users/"
+        }
+      ],
+      "tags": [
+        "Patchday",
+        "Windows 11",
+        "NemesIIS",
+        "IIS",
+        "ASP.NET",
+        "KB5135566",
+        "Exchange"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T07:58:26.385Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-16T11:37:07.839Z"
+    },
+    {
+      "id": "2026-12-09-dxvk-3-2-1-mesa-26-3-2",
+      "datum": "2026-12-08T15:07:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Linux",
+        "Treiber",
+        "Vulkan"
+      ],
+      "kategorie": "Treiber",
+      "titel": "DXVK 3.2.1 umgeht GPU-Hänger auf RTX-50-Karten und behebt Launcher-Fehler, Mesa 26.3.2 bringt Dutzende Treiberkorrekturen",
+      "schlagzeile": "DXVK 3.2.1 stoppt Abstürze auf RTX 50 – Mesa 26.3.2 folgt mit Treiber-Fixes",
+      "kurz": "Die Übersetzungsschicht DXVK, die Valves Proton für DirectX-Spiele auf Linux und SteamOS nutzt, ist in Version 3.2.1 erschienen. Sie umgeht GPU-Hänger auf Nvidias RTX-50-Karten und behebt Fehler in DayZ und Warhammer 40k: Darktide. Parallel ist der Grafiktreiber Mesa 26.3.2 mit vielen Korrekturen erschienen.",
+      "zusammenfassung": "DXVK übersetzt Direct3D 8 bis 11 in Vulkan und ist ein Kernstück von Proton. Version 3.2.1 schaltet laut GamingOnLinux auf Blackwell-GPUs der RTX-50-Serie vorübergehend Descriptor Heaps ab, weil ein Treiberfehler dort GPU-Hänger auslöst. Außerdem behebt das Update einen D3D9-Fehler, der die Launcher von DayZ und Warhammer 40k: Darktide lahmlegte. Ein hängender Shader-Compiler in Black Desert Online und Abstürze vieler Unity-Spiele mit dem Turnip-Treiber für Adreno-GPUs sind ebenfalls behoben. Dawn of War 4 soll mit seinem hohen VRAM-Bedarf besser zurechtkommen. Ab Mittwoch steht zudem Mesa 26.3.2 bereit, laut Phoronix mit Dutzenden Korrekturen an den Intel-, AMD- und Nvidia-Treibern. Einzeln sticht keine Änderung heraus, wer von einem bestimmten Fehler betroffen war, profitiert aber. Neue Proton- und Distributionsversionen übernehmen die Updates in der Regel nach und nach.",
+      "quelle": {
+        "name": "GamingOnLinux",
+        "url": "https://www.gamingonlinux.com/2026/12/dxvk-3-2-1-brings-improvements-for-dawn-of-war-4-dayz-warhammer-40k-darktide-and-more/"
+      },
+      "weitere_links": [
+        {
+          "name": "DXVK auf GitHub",
+          "url": "https://github.com/doitsujin/dxvk/releases"
+        },
+        {
+          "name": "Phoronix: Mesa 26.3.2",
+          "url": "https://www.phoronix.com/news/Mesa-26.3.2-Released"
+        },
+        {
+          "name": "9to5Linux",
+          "url": "https://9to5linux.com/dxvk-3-2-1-fixes-nvidia-blackwell-gpu-hangs-improves-turnip-driver-support"
+        }
+      ],
+      "tags": [
+        "DXVK",
+        "Mesa",
+        "Proton",
+        "SteamOS",
+        "Linux",
+        "RTX 50",
+        "Vulkan"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T07:58:26.890Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-16T11:37:08.366Z"
+    },
+    {
+      "id": "2026-12-04-trump-tsmc-arizona-spatenstich",
+      "datum": "2026-12-04T17:30:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "TSMC",
+        "Chipfertigung"
+      ],
+      "kategorie": null,
+      "titel": "Trump setzt Spatenstich für die fünfte Ausbaustufe von TSMC Arizona – Teil einer Investition von 265 Milliarden Dollar",
+      "schlagzeile": "TSMC Arizona: Trump setzt Spatenstich für fünfte Ausbaustufe",
+      "kurz": "Präsident Trump hat am Freitag den Spatenstich für die fünfte Phase des TSMC-Campus in Phoenix gesetzt, Teil einer Investition von 265 Milliarden US-Dollar. Jensen Huang war nicht dabei, Nvidia schickte andere Führungskräfte. Trump sagte, TSMC werde wahrscheinlich auch in Texas bauen.",
+      "zusammenfassung": "Der Spatenstich für die fünfte Phase des TSMC-Campus in Phoenix gehört laut Reuters zu einer Investition von 265 Milliarden US-Dollar und gilt als Test für den Plan, modernste Chipfertigung in die USA zurückzuholen. Für die jüngste Ausbaustufe werden laut ABC News und Fox News mehr als 10.000 direkte Arbeitsplätze erwartet. Im Juli hatte TSMC eine Erweiterung seiner US-Investitionen um 100 Milliarden Dollar angekündigt. Die erste Fabrik in Arizona läuft in Serie, die zweite soll im dritten Quartal 2027 starten. Insgesamt soll der Standort aus 12 Fertigungs- und Packaging-Anlagen sowie einem Forschungszentrum bestehen. Nvidia ist TSMCs größter Kunde, Apple folgt dicht dahinter. Jensen Huang reiste nicht mit, Nvidia teilte mit, er sei nach einer Woche in Washington in Santa Clara bei der Arbeit, und andere Führungskräfte vertreten das Unternehmen. Trump sagte am Freitag, TSMC werde wahrscheinlich auch eine Anlage in Texas bauen. TSMC prüft dort laut Reuters eine geplante Fabrik für 22,6 Milliarden Dollar, bei der eine Grundsteuererleichterung entscheidend sei. Mit einer Aktienbewegung von TSMC hat die Meldung in unseren Quellen keinen belegten Zusammenhang.",
+      "quelle": {
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push-5066896"
+      },
+      "weitere_links": [
+        {
+          "name": "azfamily: Trump beim TSMC-Spatenstich (Live)",
+          "url": "https://www.azfamily.com/2026/12/03/trump-expected-tsmc-groundbreaking-latest-arizona-expansion/"
+        },
+        {
+          "name": "CBS News: Trump besucht TSMC-Standort in Phoenix",
+          "url": "https://www.cbsnews.com/news/trump-visit-tsmc-semiconductor-facility-phoenix-nvidia/"
+        }
+      ],
+      "tags": [
+        "TSMC",
+        "Arizona",
+        "Trump",
+        "Chipfertigung",
+        "Nvidia"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:51.759Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo of a desert construction site in Arizona at the start of a new building phase: yellow excavator beside freshly turned sandy soil, a row of plain unmarked silver ceremonial shovels upright in a sand mound, orange survey stakes, distant mountains, clear blue sky, teal water tank; no people, no signs, no text.",
+      "archiviert_am": "2026-12-16T11:37:08.867Z"
+    },
+    {
+      "id": "2026-12-04-nvidia-10q-verspaetung-aktie-minus-8-prozent",
+      "datum": "2026-12-04T15:20:00+01:00",
+      "label": "Leak",
+      "bereich": "finanzen",
+      "themen": [
+        "Nvidia",
+        "SEC"
+      ],
+      "kategorie": null,
+      "zuverlaessigkeit": {
+        "stufe": "mittel-hoch",
+        "hinweis": "Quelle ist ein Reporter von Semafor (ungenannte Quellen), Reuters, CNBC und Bloomberg berichten darüber. Nvidia hat sich nicht geäußert, die SEC lehnte einen Kommentar ab.",
+        "begruendung": "Meldung stammt von Semafor-Reporter Rohan Goswami auf X, von Reuters, Investing.com, Benzinga und CNBC aufgegriffen. Nvidia hat laut Reuters nicht reagiert; ein EconoTimes-Artikel, wonach Nvidia die Einreichung für die kommenden Wochen angekündigt habe, ist nicht durch Nvidia oder die SEC belegt. EDGAR (data.sec.gov) zeigte am 4.12. gegen 19:16 Uhr Wiener Zeit weder 10-Q noch NT 10-Q."
+      },
+      "titel": "Nvidia soll Frist für den Quartalsbericht (10-Q) verpassen – Aktie verliert im Handel rund 9 %",
+      "schlagzeile": "Leak: Nvidia soll 10-Q verspäten – Aktie fällt zeitweise um rund 9 %",
+      "kurz": "Ein Reporter von Semafor meldet, dass Nvidia die Frist für den Quartalsbericht 10-Q bei der US-Börsenaufsicht am Freitag verpasst. Die Aktie fiel daraufhin um bis zu rund 9 %. Nvidia hat sich nicht geäußert, der Grund für die Verspätung ist unbekannt.",
+      "zusammenfassung": "Nvidia soll den am Freitag (4.12.) fälligen Quartalsbericht 10-Q für das dritte Geschäftsquartal nicht rechtzeitig bei der US-Börsenaufsicht SEC einreichen, berichtete ein Semafor-Reporter auf X unter Berufung auf ungenannte Quellen. Der Grund sei nicht bekannt, Nvidia antwortete auf eine Reuters-Anfrage nicht und die SEC lehnte einen Kommentar ab. Die Aktie fiel laut Yahoo Finance bis auf 136,51 Dollar, 9,3 % unter dem Vortagesschluss von 150,57 Dollar (Stand 19:48 Uhr Wiener Zeit, UTC+1); zuletzt notierte sie bei 139,21 Dollar, minus 7,5 %. Der Kurs liegt gemessen am Tagestief rund 43 % unter dem Rekordschluss von 239,24 Dollar (6.10.). Ungewöhnlich ist die Verspätung, weil Nvidia den 10-Q sonst am Tag der Zahlen einreicht. Finanzchefin Colette Kress hatte am Dienstag (1.12.) gesagt, man habe mehr Sorgfalt bei den Risikoangaben gebraucht und der Bericht komme bald. Unternehmen können mit dem Formular 12b-25 fünf zusätzliche Tage beantragen, in diesem Fall bis 9.12. Im SEC-Register EDGAR war am Freitag gegen 19:16 Uhr Wiener Zeit weder ein 10-Q noch eine Verspätungsmeldung gelistet. Ein Artikel von EconoTimes, Nvidia habe die Einreichung für die kommenden Wochen angekündigt, ist durch Nvidia oder die SEC nicht belegt. Hintergrund sind laufende Untersuchungen: Der US-Kongress prüft Nvidias Exportkontrollen und den Verbleib von KI-Chips in China, laut Reuters untersucht die SEC mögliche Bilanzfragen, und S&P Global Ratings stellte Nvidia wegen Zweifeln an der Unabhängigkeit des Verwaltungsrats auf Beobachtung für eine mögliche Herabstufung. Analyst Gil Luria von Davidson hält es für wahrscheinlich, dass Nvidia Angaben zur Aussage von Jensen Huang im Kongress ergänzt und die Verspätung dann nicht wesentlich wäre. Größere Sorge wären Korrekturen früherer Zahlen.",
+      "datum_hinweis": "Alle Kurse sind Zwischenstände vom Handelstag (Freitag, 4.12., 19:48 Uhr Wiener Zeit, UTC+1) laut Yahoo Finance; der Schlusskurs stand bei Redaktionsschluss noch nicht fest.",
+      "quelle": {
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539"
+      },
+      "weitere_links": [
+        {
+          "name": "Benzinga: Nvidia fällt um 7,7 %",
+          "url": "https://www.benzinga.com/markets/equities/26/12/63884869/stock-market-today-nvidia-10q-filing-delay-health-care-jobs-report"
+        },
+        {
+          "name": "CFO Dive: Kress zur Verzögerung des 10-Q",
+          "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
+        },
+        {
+          "name": "SEC EDGAR: Nvidia-Einreichungen",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q&dateb=&owner=include&count=10"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "10-Q",
+        "SEC",
+        "Aktie",
+        "Quartalsbericht"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:50.822Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm window-light desk: a thick stack of plain unmarked white paper held by a black binder clip with blank yellow sticky tabs beside an unbranded graphics card with two visible axial fans; terracotta plant pot blurred behind; no text, no logos.",
+      "archiviert_am": "2026-12-16T11:37:09.380Z"
+    },
+    {
+      "id": "2026-12-04-oecd-warnt-ki-korrektur-weltwirtschaft",
+      "datum": "2026-12-04T14:57:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "OECD",
+        "KI-Aktien"
+      ],
+      "kategorie": null,
+      "titel": "OECD warnt: Eine Korrektur bei KI-Aktien könnte das Weltwirtschaftswachstum bremsen",
+      "schlagzeile": "OECD warnt: KI-Kurskorrektur könnte die Weltwirtschaft bremsen",
+      "kurz": "Die OECD hebt ihre Wachstumsprognose leicht an, nennt eine Neubewertung von KI-Aktien aber als großes Risiko. Hohe Schulden und gegenseitige Finanzierungen könnten sie verstärken. Zusammen mit hohen Energiepreisen würde das Wachstum 2027 um rund 0,7 Prozentpunkte drücken.",
+      "zusammenfassung": "Die OECD erwartet in ihrem am Freitag (4.12.) veröffentlichten Wirtschaftsausblick ein globales Wachstum von 3,2 % für 2026 und 3,3 % für 2027 und 2028, etwas mehr als in ihrer Juni-Prognose. Die Weltwirtschaft habe den Energieschock durch den Nahost-Konflikt besser verkraftet als erwartet, auch dank KI-Investitionen. Als großes Risiko nennt die OECD aber eine Neubewertung an den Finanzmärkten, falls die erwarteten Erträge der KI-Investitionen ausbleiben. Wachsende KI-bezogene Schulden und komplexe Finanzierungsmodelle könnten eine Korrektur verstärken und aufs Finanzsystem übergreifen. Simulationen zeigen laut OECD: Dauerhaft hohe Energiepreise zusammen mit einer zusätzlichen Korrektur der Aktienkurse und höheren Risikoaufschlägen könnten das globale Wachstum 2027 um etwa 0,7 und 2028 um etwa 0,6 Prozentpunkte senken. OECD-Generalsekretär Mathias Cormann sagte, die Puffer für den nächsten Schock seien dünn geworden. CNBC verweist darauf, dass am selben Tag ein breiter Tech-Ausverkauf nach Huangs Aussage im Senat und dem Bericht über OpenAIs Umsatz wieder einsetzte.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+      },
+      "weitere_links": [
+        {
+          "name": "OECD: Pressemitteilung zum Wirtschaftsausblick",
+          "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
+        }
+      ],
+      "tags": [
+        "OECD",
+        "KI-Blase",
+        "Wirtschaftsausblick",
+        "Aktienmarkt"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:51.468Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm window-light table: a tall, plausibly balanced stack of bare green circuit boards separated by cardboard spacers, olive and terracotta tones, window and plants blurred behind; no text, no logos.",
+      "archiviert_am": "2026-12-16T11:37:09.879Z"
+    },
+    {
+      "id": "2026-12-04-bitcoin-50000-verschluesselung-angst",
+      "datum": "2026-12-04T13:04:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Bitcoin",
+        "Krypto"
+      ],
+      "kategorie": null,
+      "titel": "Bitcoin fällt nach NSA-Warnung zur Verschlüsselung unter 50.000 US-Dollar – größter Kapitulationstag laut Glassnode",
+      "schlagzeile": "Bitcoin fällt auf 50.000 Dollar – Angst vor KI-Angriffen auf Verschlüsselung",
+      "kurz": "Bitcoin ist nach Warnungen von US-Behörden und Tech-Konzernen zur Verschlüsselung am Donnerstag zweistellig eingebrochen und am Freitag bis an und zeitweise unter die Marke von 50.000 US-Dollar gefallen. Laut Reuters ist das der tiefste Stand seit August 2024. Ein Quantencomputer, der Bitcoin knacken kann, ist nicht bekannt; belegt ist bisher kein Angriff auf Bitcoin.",
+      "zusammenfassung": "Bitcoin ist am Donnerstag (3.12.) zeitweise um fast 14 % eingebrochen und fiel am Freitag (4.12.) unter 50.000 US-Dollar. Um 19:48 Uhr Wiener Zeit (UTC+1) notierte er bei Coinbase bei 49.562,97 Dollar, Yahoo Finance nannte 49.579,11 Dollar und ein Tagestief von 49.509,87 Dollar. Laut Reuters ist das der tiefste Stand seit August 2024, der Kryptomarkt verlor am Freitagvormittag weitere 100 Milliarden Dollar und Bitcoin binnen 48 Stunden rund 15 %. Auslöser war eine gemeinsame Erklärung von NSA, Cybersicherheitsbehörde CISA und dem Nationalen Cyberdirektor vom Mittwoch (2.12.): Die neuesten KI-Modelle hätten schwierige mathematische Probleme gelöst, was Folgen für heute genutzte Verschlüsselung habe. Die Behörden schreiben, das sei derzeit keine unmittelbare, weit verbreitete Bedrohung, nennen aber weder die betroffenen Verfahren noch Bitcoin. Dazu riefen unter anderem OpenAI, Anthropic, Apple, Google, Oracle und Cloudflare in fast gleichlautenden Mitteilungen zum schnellen Umstieg auf Post-Quanten-Verschlüsselung auf. Ein Quantencomputer, der Bitcoin knacken könnte, ist nicht bekannt: Die bisher gebauten Maschinen sind laut Reuters zu klein und fehleranfällig, und laut Decrypt gibt es keinen öffentlich belegten Angriff auf Bitcoins Verschlüsselung. Die Financial Times berichtete außerdem, die Entdeckungen beträfen den Algorithmus RSA nicht; Bitcoin nutzt ohnehin andere Verfahren. Laut Glassnode war Donnerstag der größte Kapitulationstag aller Zeiten, Anleger realisierten 4 Milliarden Dollar Verlust nach dem bisherigen Rekord von 3,2 Milliarden im Juni 2022. Dazu kamen laut CNBC über 2,7 Milliarden Dollar an Liquidationen im gesamten Kryptomarkt. Bitcoin lag zudem schon vorher mehr als 60 % unter dem Rekord von über 126.000 Dollar vom Oktober 2025 und litt laut CNBC unter höheren Zinsen und dem Anleger-Fokus auf KI-Aktien. Ob die Entdeckungen Bitcoin überhaupt betreffen, ist offen.",
+      "datum_hinweis": "Kurse und Prozentwerte laut den genannten Quellen, Stand Freitag (4.12.), 19:48 Uhr Wiener Zeit (UTC+1); sie ändern sich laufend. Die Quellen nennen leicht unterschiedliche Kurse und Tiefstwerte.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+      },
+      "weitere_links": [
+        {
+          "name": "Reuters (via Investing.com): Bitcoin fällt Richtung 50.000 Dollar",
+          "url": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+        },
+        {
+          "name": "Reuters: NSA und Tech-Konzerne warnen",
+          "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+        },
+        {
+          "name": "CISA/NSA/ONCD: Joint Statement (2.12.2026)",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+        },
+        {
+          "name": "CoinDesk: Die Mathematik hinter der NSA-Warnung",
+          "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning"
+        }
+      ],
+      "tags": [
+        "Bitcoin",
+        "Quantencomputer",
+        "Post-Quanten",
+        "NSA",
+        "Krypto"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:50.362Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning window light: an old heavy brass padlock with its shackle sprung open on a wooden desk next to a small unbranded black USB device and a few blank round gold-colored metal discs, dusty teal ceramic mug blurred behind. Metaphor for cracked encryption; no symbols, no text, no logos.",
+      "archiviert_am": "2026-12-16T11:37:10.392Z"
+    },
+    {
+      "id": "2026-12-04-standard-chartered-halbiert-bitcoin-prognosen",
+      "datum": "2026-12-04T11:30:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Bitcoin",
+        "Analysten"
+      ],
+      "kategorie": null,
+      "titel": "Standard Chartered halbiert langfristige Bitcoin-Prognosen und nennt KI- und Quantenrisiken für ältere Wallets",
+      "schlagzeile": "Standard Chartered halbiert Bitcoin-Prognosen: 2026 nur noch 60.000 Dollar",
+      "kurz": "Die Bank Standard Chartered erwartet Bitcoin Ende 2026 nur noch bei 60.000 statt 100.000 US-Dollar. Als Grund nennt sie KI- und Quantenrisiken für ältere Wallets mit offen liegenden Schlüsseln, nicht für das Netzwerk selbst. Eine Prognose ist eine Einschätzung, keine Tatsache.",
+      "zusammenfassung": "Die Bank Standard Chartered hat am Freitag (4.12.) ihre langfristigen Bitcoin-Prognosen gesenkt, berichtet Reuters (über Investing.com), The Block bestätigt die Zahlen. Für Ende 2026 erwartet Analyst Geoffrey Kendrick nun 60.000 statt 100.000 US-Dollar, für Ende 2027 100.000 statt 200.000 Dollar. Die Ziele für 2028, 2029 und 2030 liegen laut The Block bei 150.000, 200.000 und 250.000 Dollar, jeweils der Hälfte der bisherigen Prognose. Als Grund nennt er die stark gestiegenen wahrgenommenen Risiken durch KI und Quantencomputer für ältere Wallets. Betroffen seien laut Bank rund 2 Millionen Bitcoin in selbst verwahrten Wallets mit offen liegenden öffentlichen Schlüsseln, darunter Coins, die Satoshi Nakamoto zugerechnet werden. The Block gibt zusätzlich an, insgesamt könnten rund 6,5 Millionen Bitcoin gefährdet sein, davon etwa 4,5 Millionen bei großen Verwahrern. Dass das Bitcoin-Netzwerk selbst gefährdet sei, nennt Kendrick weitgehend ein Missverständnis. Schwerer lösbar als bei anderen Netzwerken sei das Problem, weil sich ein Umzug auf neue Wallets bei Bitcoin nicht zentral koordinieren lasse. Ethereum habe dagegen seinen Fahrplan für 2027 und 2028 bekräftigt, laut Kendrick sei es ein Bitcoin-Problem und kein Problem aller digitalen Assets. Mittelfristig bleibt die Bank für digitale Assets optimistisch. Die Financial Times berichtete zudem, die KI-Entdeckungen hätten RSA-2048 nicht gebrochen, und Bitcoin nutzt dieses Verfahren nicht.",
+      "datum_hinweis": "Prognosen einer Bank sind Einschätzungen und können sich ändern. Die Zahlen stammen aus einer Notiz von Geoffrey Kendrick am Freitag (4.12.), wiedergegeben von Reuters (via Investing.com) und The Block.",
+      "quelle": {
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/cryptocurrency-news/standard-chartered-warns-of-bitcoin-vulnerabilities-cuts-forecasts-through-2030-5067748"
+      },
+      "weitere_links": [
+        {
+          "name": "The Block: Standard Chartered halbiert Ziele bis 2030",
+          "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"
+        },
+        {
+          "name": "Decrypt: Standard Chartered halbiert langfristige Prognosen",
+          "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
+        }
+      ],
+      "tags": [
+        "Bitcoin",
+        "Standard Chartered",
+        "Prognose",
+        "Quantenrisiko"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:50.673Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm window-light desk: a plain sheet of blank graph paper with a single pencil line sloping downward, a pencil, a calculator with blank keys and blank display, a small black unbranded USB key, terracotta coffee cup blurred behind; no text, no numbers, no logos.",
+      "archiviert_am": "2026-12-16T11:37:10.897Z"
+    },
+    {
+      "id": "2026-12-04-openai-umsatzziel-wsj-ki-aktien-fallen",
+      "datum": "2026-12-04T10:13:00+01:00",
+      "label": "Leak",
+      "bereich": "finanzen",
+      "themen": [
+        "OpenAI",
+        "KI-Aktien"
+      ],
+      "kategorie": null,
+      "zuverlaessigkeit": {
+        "stufe": "mittel-hoch",
+        "hinweis": "Basiert auf anonymen Quellen des Wall Street Journal. OpenAI widerspricht nicht direkt, relativiert aber: Interne Ziele könnten schwanken, der Trend sei stark.",
+        "begruendung": "WSJ-Bericht (anonyme Quellen), von CNBC, Yahoo Finance, IBD und Handelsblatt/heise aufgegriffen. OpenAI-Sprecherin nannte Nutzer- und Enterprise-Zahlen, bestritt die 50-Milliarden-Angabe aber nicht."
+      },
+      "titel": "Wall Street Journal: OpenAI liegt mit rund 50 Milliarden Dollar Jahresumsatz fast 20 % unter dem Quartalsziel – KI-Aktien geben nach",
+      "schlagzeile": "Leak: OpenAI soll 20 % hinter dem Umsatzziel liegen – KI-Aktien fallen",
+      "kurz": "Laut Wall Street Journal lag OpenAI Ende November bei rund 50 Milliarden Dollar annualisiertem Umsatz, fast 20 % unter dem internen Ziel fürs vierte Quartal. Daraufhin fielen am Freitag Chip- und Cloud-Aktien deutlich, der Nasdaq verlor zeitweise rund 2,7 %. OpenAI relativiert den Bericht.",
+      "zusammenfassung": "Das Wall Street Journal berichtete am Donnerstagabend (3.12.), OpenAI habe den November mit rund 50 Milliarden Dollar annualisiertem Umsatz beendet. Das seien fast 20 % weniger als das interne Ziel für das vierte Quartal und kaum mehr als Ende September. Laut CNBC ließ das Wachstum nach dem verhaltenen Start des Modells GPT-6.2 nach. OpenAI hatte Investoren laut CNBC gesagt, Ende September rund 50 Milliarden erreicht zu haben, weniger als die zuvor oft genannten 68 Milliarden. Eine OpenAI-Sprecherin verwies auf 1,2 Milliarden wöchentliche ChatGPT-Nutzer, einen verdoppelten Umsatz im Unternehmensgeschäft im dritten Quartal und eine wachsende Werbesparte. Eine Quelle sagte CNBC, interne Ziele könnten schwanken. Am Freitag (4.12.) lag der Nasdaq um 19:49 Uhr Wiener Zeit (UTC+1) laut Yahoo Finance 2,3 % im Minus, das Tagestief lag bei minus 2,7 %. CoreWeave verlor 11,6 %, Nebius 11,1 %, Iren 9,9 %, Arm 9,0 %, AMD 8,3 %, Broadcom 7,7 % und Intel 5,1 %. Oracle fiel um 9,8 % (97,12 Dollar), weil OpenAI mit rund 300 Milliarden Dollar über etwa fünf Jahre sein Ankerkunde für die KI-Cloud ist und Oracle den Ausbau großteils mit Schulden bezahlt. OpenAI hat laut Investor's Business Daily insgesamt rund 750 Milliarden Dollar an mehrjährigen Rechenzusagen gemacht. Nvidia fiel gleichzeitig wegen der Meldung zum Quartalsbericht, die Verluste lassen sich also nicht allein OpenAI zuordnen. Ein flacher Monat kann ein Ausreißer sein, und die Angaben beruhen auf anonymen Quellen.",
+      "datum_hinweis": "Prozentwerte sind Zwischenstände vom Handelstag (Freitag, 4.12., 19:49 Uhr Wiener Zeit, UTC+1) laut Yahoo Finance; sie ändern sich bis Handelsschluss.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+      },
+      "weitere_links": [
+        {
+          "name": "Investor's Business Daily: Oracle und CoreWeave unter Druck",
+          "url": "https://www.investors.com/news/technology/oracle-stock-openai-coreweave-stock-ai-fears/"
+        },
+        {
+          "name": "Yahoo Finance: OpenAI-Sorgen belasten den KI-Handel",
+          "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
+        },
+        {
+          "name": "Motley Fool: Warum die Oracle-Aktie fällt",
+          "url": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Oracle",
+        "CoreWeave",
+        "KI-Aktien",
+        "Nasdaq"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:51.112Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm golden-hour documentary photo inside a large data center hall under construction: sunlight through an open loading door across a concrete floor, rows of black steel server racks partly filled and partly empty, cable trays overhead, pallet with plain cardboard boxes, coil of teal cable; no people, no text, no logos.",
+      "archiviert_am": "2026-12-16T11:37:11.388Z"
+    },
+    {
+      "id": "2026-12-04-cyber-quanten-aktien-krypto-faellt",
+      "datum": "2026-12-04T10:00:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Cybersecurity",
+        "Quanten"
+      ],
+      "kategorie": null,
+      "titel": "Cybersecurity- und Quantenaktien legen zu, während Kryptowährungen fallen – „quantensichere“ Coins gefragt",
+      "schlagzeile": "Cyber- und Quantenaktien springen, während Krypto abstürzt",
+      "kurz": "Die Verschlüsselungs-Warnung vom Mittwoch hat Börse und Kryptomarkt in entgegengesetzte Richtungen geschickt. Aktien von Sicherheitsfirmen und Quantencomputing-Anbietern stiegen am Donnerstag um mehr als 13 %, während die meisten Kryptowährungen fielen. Nur Coins mit Quantenschutz-Versprechen legten zu.",
+      "zusammenfassung": "Die Warnung vor KI-Fortschritten bei der Verschlüsselung hat am Donnerstag (3.12.) nicht nur Bitcoin getroffen, sie hat auch Aktien gewinnen lassen. Laut Reuters stiegen die Papiere der US-Sicherheitsfirmen CrowdStrike und Palo Alto Networks um mehr als 13 %. Quantencomputing-Aktien zogen ebenfalls an: D-Wave Quantum legte um 13 % zu, IonQ um mehr als 20 %. Am Kryptomarkt flüchteten Anleger in Coins, die sich als quantensicher bezeichnen. Laut Reuters stieg Zcash binnen 24 Stunden um rund 30 %, das kleinere Token Quantus um fast 40 % und NEAR um knapp 10 %, was etwa 500 Millionen Dollar Marktwert entspricht (Daten von CoinMarketCap). Ether fiel dagegen auf ein 20-Monats-Tief und erholte sich nur leicht. Martin Moloney vom Financial Stability Board sagte, Aufseher kämen mit der Geschwindigkeit der Cyber- und Quantenbedrohungen kaum hinterher. Cloudflare-Chef Matthew Prince hatte zuerst eindringlich gewarnt, löschte einen Post und erklärte später, man sei nicht verloren und habe Zeit, bevor mögliche Verfahren veröffentlicht werden. Was genau entdeckt wurde, ist weiter nicht öffentlich.",
+      "datum_hinweis": "Prozentwerte sind Tages- bzw. 24-Stunden-Bewegungen laut Reuters und können je nach Zeitfenster und Datenquelle abweichen.",
+      "quelle": {
+        "name": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+      },
+      "weitere_links": [
+        {
+          "name": "Reuters: NSA und Tech-Konzerne warnen",
+          "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+        },
+        {
+          "name": "Investing.com: Quanten- und Sicherheitsaktien steigen",
+          "url": "https://www.investing.com/news/stock-market-news/quantum-security-stocks-rally-as-crypto-shares-sink-on-encryption-warning-5063963"
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "Quantencomputing",
+        "CrowdStrike",
+        "IonQ",
+        "Krypto"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:50.511Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photograph of a gold-and-copper quantum computer dilution refrigerator with tiered gold plates and bundled cables inside a real research lab, bright window behind, small teal lab cart in the blurred background; no people, no text, no logos.",
+      "archiviert_am": "2026-12-16T11:37:11.901Z"
+    },
+    {
+      "id": "2026-12-03-anthropic-nasdaq-100-aufnahme",
+      "datum": "2026-12-04T02:18:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Anthropic",
+        "Nasdaq-100"
+      ],
+      "kategorie": null,
+      "titel": "Anthropic zieht per Fast-Entry-Regel in den Nasdaq-100 ein – Aktie schließt 8 % im Plus",
+      "schlagzeile": "Anthropic zieht am 21.12. in den Nasdaq-100 ein",
+      "kurz": "Die Nasdaq hat angekündigt, Anthropic vor Handelsbeginn am 21. Dezember in den Nasdaq-100 aufzunehmen. Die Aktie schloss am Donnerstag 8 % höher bei 121,04 US-Dollar. Der Einzug läuft über die Schnellregel für neu notierte Unternehmen.",
+      "zusammenfassung": "Anthropic wird in den Nasdaq-100 aufgenommen, teilte die Nasdaq am Donnerstagabend (3.12.) mit. Die Aufnahme gilt vor Handelsbeginn am Montag (21.12.) und läuft über die Fast-Entry-Regel, die neu notierten Unternehmen den Einzug schon nach 15 Handelstagen erlaubt. Die Anthropic-Aktie schloss am Donnerstag 8 % höher bei 121,04 US-Dollar und damit über dem Eröffnungskurs von 111,50 Dollar am ersten Handelstag, nachbörslich legte sie um etwa 2 % zu. Laut CNBC sind an den Index mehr als 800 Milliarden Dollar Vermögen gekoppelt, die Aufnahme kann daher Nachfrage von Indexfonds und ETFs auslösen. SpaceX hat nach seinem Börsengang im Juni dieselbe Regel genutzt. Weitere Zugänge und Abgänge der jährlichen Neuordnung gibt die Nasdaq nach Handelsschluss am 11.12. bekannt. Beim Börsengang lag die Bewertung laut CNBC bei rund 1,5 Billionen Dollar (voll verwässert). Rivale OpenAI steht dagegen unter Druck, weil sein Umsatz laut Wall Street Journal hinter den Zielen zurückliegt.",
+      "datum_hinweis": "Kurse laut CNBC, Handelsschluss Donnerstag (3.12.) New Yorker Zeit; die Aktie hat am Freitag weiter gehandelt.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+      },
+      "weitere_links": [
+        {
+          "name": "Reuters (via StreetInsider): Anthropic sichert sich Nasdaq-100-Platz",
+          "url": "https://www.streetinsider.com/Reuters/Anthropic+secures+Nasdaq+100+spot+after+volatile+post-IPO+ride/27436264.html"
+        },
+        {
+          "name": "Nasdaq: Methodik des Nasdaq-100",
+          "url": "https://indexes.nasdaqomx.com/docs/Methodology_NDX_Effective_May_1_2026.pdf"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Nasdaq-100",
+        "Börsengang",
+        "Indexfonds"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-04T18:53:51.267Z"
+      },
+      "ki_unterstuetzt": true,
+      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo: a polished brass hand bell with a dark wooden handle on a plain wooden podium in a bright empty hall with stone floor, window light, teal curtain far in background; no screens, no people, no text.",
+      "archiviert_am": "2026-12-16T11:37:12.412Z"
+    },
     {
       "id": "2026-12-03-bitcoin-entwickler-quanten-coinbase-code-red",
       "datum": "2026-12-03T22:15:00+01:00",

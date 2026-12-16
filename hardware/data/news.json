@@ -2,10 +2,372 @@
   "_info": {
     "beschreibung": "Freigegebene bzw. zur Freigabe vorbereitete Einträge für den M-TEC News- & Leak-Ticker. Zusammenfassungen sind KI-gestützt (Grok Bot) in eigenen Worten verfasst.",
     "modus": "live",
-    "stand": "2026-12-10T21:27:50.073Z",
+    "stand": "2026-12-16T11:37:12.418Z",
     "zeitzone": "Europe/Vienna"
   },
   "eintraege": [
+    {
+      "id": "2026-12-16-radeon-rx-9000-preiserhoehung-gddr6-leak",
+      "datum": "2026-12-16T11:45:00+01:00",
+      "label": "Leak",
+      "bereich": "hardware",
+      "themen": [
+        "AMD",
+        "Radeon",
+        "Preise"
+      ],
+      "kategorie": "Grafikkarten",
+      "zuverlaessigkeit": {
+        "stufe": "niedrig bis mittel",
+        "begruendung": "Bericht aus dem chinesischen Board-Channels-Forum, wiedergegeben von PCGH und Wccftech. AMD hat sich nicht geäußert."
+      },
+      "titel": "Laut Bericht aus China will AMD Anfang 2027 die Preise der Radeon RX 9000 anheben, weil GDDR6-Speicher um rund 20 Prozent teurer wird",
+      "schlagzeile": "Leak: Werden Radeon RX 9000 Anfang 2027 noch teurer?",
+      "kurz": "Laut einem Bericht aus dem chinesischen Board-Channels-Forum plant AMD für Anfang 2027 höhere Preise bei seinen Radeon-Grafikkarten. Grund sollen um etwa 20 Prozent steigende Kosten für GDDR6-Speicher sein. In Deutschland liegen alle RDNA-4-Karten schon jetzt mindestens 30 Prozent über der UVP.",
+      "zusammenfassung": "Trotz Berichten über sinkende Spotmarktpreise bei DRAM und NAND scheint es beim Grafikspeicher kaum Entspannung zu geben. Laut dem Forumsbericht rechnet AMD noch in diesem Quartal mit höheren Preisen für GDDR6-Chips. Die offiziellen GDDR6-Preise sollen demnach um 20 Prozent von etwa 50 auf 60 US-Dollar steigen. Das würde die Speicher-Kits verteuern, die AMD an seine Boardpartner liefert, und damit meist auch die Karten im Handel. Umsetzen will AMD die Erhöhung laut Bericht im ersten Quartal 2027. Wie stark einzelne Modelle teurer würden, ist nicht bekannt. Asrock hat in China bereits in diesem Monat die Preise einiger Radeon-Karten erhöht, etwa die RX 9070 XT um umgerechnet 37 US-Dollar. Ob das mit den Plänen von AMD zusammenhängt, ist offen. Laut PCGH lagen am 16. Dezember um 11 Uhr alle RDNA-4-Karten in Deutschland über AMDs Listenpreis, die 9070 XT um knapp 38 Prozent, die 9060 XT mit 16 GiByte sogar um knapp 84 Prozent. Bestätigt ist die Preiserhöhung nicht, AMD hat sich dazu nicht geäußert.",
+      "quelle": {
+        "name": "PC Games Hardware",
+        "url": "https://www.pcgameshardware.de/AMD-Radeon-Grafikkarte-255597/News/RX-9000-RDNA-4-AMD-hebt-Preise-bei-GDDR6-Speicher-an-1562677/"
+      },
+      "weitere_links": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/amd-radeon-rx-9000-gpus-price-increase-january-2027-gddr6-memory-costs-rise/"
+        }
+      ],
+      "tags": [
+        "AMD",
+        "Radeon RX 9000",
+        "RDNA 4",
+        "GDDR6",
+        "Preise"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:02.218Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-16-radeon-rx-9000-preiserhoehung-gddr6-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-16-steam-jahresrueckblick-neuerscheinungen-10-prozent",
+      "datum": "2026-12-16T11:00:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Steam"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Steam-Jahresrückblick 2026: Nur 10 Prozent der Spielzeit entfielen auf Neuerscheinungen, 46 Prozent auf mindestens acht Jahre alte Spiele",
+      "schlagzeile": "Steam-Bilanz 2026: Nur 10 Prozent der Spielzeit ging an neue Spiele",
+      "kurz": "Valve hat den Steam-Jahresrückblick 2026 veröffentlicht. Nur zehn Prozent der erfassten Spielzeit entfielen auf Neuerscheinungen dieses Jahres. Mindestens acht Jahre alte Spiele kamen dagegen auf 46 Prozent.",
+      "zusammenfassung": "Der Steam-Jahresrückblick zeigt, womit PC-Spieler ihre Zeit verbringen. 2026 entfielen nur zehn Prozent der erfassten Spielzeit auf Spiele, die in diesem Jahr erschienen sind. Spiele, die vor ein bis sieben Jahren herauskamen, kamen auf 42 Prozent. Den größten Anteil hatten mit 46 Prozent Spiele, die mindestens acht Jahre alt sind. Ganz neu ist der Trend nicht, schon 2025 ging ein Großteil der Zeit an ältere Spiele. In diesem Jahr hat er sich aber noch verstärkt. Für Entwickler heißt das, dass sie nicht nur mit anderen Neuerscheinungen konkurrieren, sondern auch mit lange etablierten Titeln. Den persönlichen Jahresrückblick können Steam-Nutzer über den Steam-Replay-Banner abrufen. Er zeigt unter anderem die meistgespielten Spiele, die Zahl der gespielten Spiele und die freigeschalteten Erfolge. Am 17. Dezember startet außerdem der Steam Winter Sale 2026.",
+      "quelle": {
+        "name": "PC Games",
+        "url": "https://www.pcgames.de/Steam-Software-69900/News/steam-jahresrueckblick-spieler-statistik-1562646/"
+      },
+      "weitere_links": [],
+      "tags": [
+        "Steam",
+        "Valve",
+        "Steam Replay",
+        "Jahresrückblick"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:02.629Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-16-steam-jahresrueckblick-neuerscheinungen-10-prozent.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-16-nvidia-aktie-halbiert-seit-oktober",
+      "datum": "2026-12-16T07:53:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Nvidia",
+        "Aktie"
+      ],
+      "kategorie": "Börse",
+      "titel": "Nvidia-Aktie fällt am Dienstag, 15.12., auf 119,22 US-Dollar und ist damit weniger als halb so viel wert wie beim Höchststand Anfang Oktober; rund 2,9 Billionen US-Dollar Marktwert verloren",
+      "schlagzeile": "Nvidia-Aktie halbiert: Seit dem Hoch im Oktober rund 2,9 Billionen Dollar weg",
+      "kurz": "Die Nvidia-Aktie ist am Dienstag auf 119,22 US-Dollar gefallen und damit weniger als halb so viel wert wie beim Höchststand Anfang Oktober. Seitdem sind laut heise rund 2,9 Billionen US-Dollar an Marktwert verloren gegangen. Belastet wird die Aktie auch durch neue Berichte über Nvidia-Chef Jensen Huang.",
+      "zusammenfassung": "Laut heise fiel der Kurs der Nvidia-Aktie am Dienstag, 15. Dezember, auf 119,22 US-Dollar. Damit sind die Anteile weniger als halb so viel wert wie während des Höchststands Anfang Oktober. Allein durch den Absturz in diesem Herbst sind demnach gut 2,9 Billionen US-Dollar an Marktwert verloren gegangen. Bei der Marktkapitalisierung liegt Nvidia jetzt auf Platz 4, nur noch knapp vor Amazon. CNBC meldete für Dienstag einen Schlusskurs von 123,62 US-Dollar nach einem Minus von 3,1 Prozent, den niedrigsten Schluss seit Mai 2025. Der Wert von heise dürfte daher ein Tagestief oder ein anderer Zeitpunkt sein, die Quellen weichen voneinander ab. Belastend wirken laut heise auch Berichte über Jensen Huang. Die New York Times berichtet, Huang habe bei einer nicht öffentlichen Befragung im US-Kongress mindestens zwei weitere Beziehungen zu Frauen ohne US-Staatsbürgerschaft eingestanden. Geprüft werde, ob das Aussagen aus einer öffentlichen Anhörung widerspricht. Hinzu kommen Sorgen um die Finanzierung von KI-Rechenzentren und strengere US-Exportregeln. Das ist keine Anlageberatung.",
+      "datum_hinweis": "Kurs 119,22 US-Dollar laut heise online (veröffentlicht 16.12.2026, 07:53 Uhr Wiener Zeit) für Dienstag, 15.12.2026, Uhrzeit nicht genannt; CNBC nennt als Schlusskurs 123,62 US-Dollar.",
+      "quelle": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Nvidia-Skandal-Aktienkurs-halbiert-Jensen-Huang-gesteht-weitere-Affaeren-ein-11562365.html"
+      },
+      "weitere_links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Aktie",
+        "Jensen Huang",
+        "KI"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:03.344Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-16-nvidia-aktie-halbiert-seit-oktober.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-16-windows-27h2-legacy-bios-entfernt",
+      "datum": "2026-12-16T00:00:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Windows"
+      ],
+      "kategorie": "Windows",
+      "titel": "Microsoft entfernt laut Support-Dokument vom 12. Dezember die Legacy-BIOS-Startkomponenten aus den nächsten Versionen von Windows 11 und Windows Server; Windows Latest nennt Windows 11 27H2",
+      "schlagzeile": "Windows 11 27H2: Alte PCs ohne UEFI sollen nicht mehr starten können",
+      "kurz": "Microsoft will aus den nächsten Versionen von Windows 11 und Windows Server die Komponenten für den Start per Legacy-BIOS entfernen. Damit sollen auch die bisherigen Umgehungen nicht mehr funktionieren, mit denen Windows 11 auf alten PCs ohne UEFI läuft. Windows Latest nennt als nächste Version Windows 11 27H2.",
+      "zusammenfassung": "Windows 11 verlangt offiziell UEFI, weil Secure Boot darauf aufbaut. Trotzdem ließ sich das System bisher mit Tools wie Rufus oder einem Registry-Eintrag auch auf Rechnern mit klassischem BIOS installieren und starten. Das ging, weil Microsoft die nötigen Startkomponenten weiter mitlieferte. In einem Support-Dokument vom 12. Dezember bestätigt Microsoft laut Windows Latest, dass diese Legacy-BIOS-Komponenten aus den neuen Versionen von Windows 11 und Windows Server entfernt werden. Dort heißt es, es gebe dann keinen unterstützten Weg mehr, diese Versionen auf Legacy-BIOS zu installieren oder zu starten. Microsoft hat Legacy-BIOS außerdem in die Liste der abgekündigten Windows-Funktionen aufgenommen. Für Windows Server 2028 war die Entfernung schon angekündigt, jetzt betrifft sie auch die Windows-11-Versionen für Endkunden. Laut Windows Latest hatte Microsoft kürzlich Windows 27H2 als nächste Version gelistet und den Hinweis dann wieder entfernt. Wer heute einen alten PC ohne UEFI mit Windows 11 betreibt, könnte damit auf der bisherigen Version festhängen. Ein genaues Datum für die neue Version hat Microsoft nicht genannt.",
+      "quelle": {
+        "name": "Windows Latest",
+        "url": "https://www.windowslatest.com/2026/12/16/ive-run-windows-11-on-an-unsupported-pc-since-2021-but-microsoft-is-removing-the-code-that-lets-it-boot-the-next-version/"
+      },
+      "weitere_links": [],
+      "tags": [
+        "Windows 11",
+        "27H2",
+        "UEFI",
+        "Legacy BIOS",
+        "alte PCs"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:03.015Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-16-windows-27h2-legacy-bios-entfernt.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-15-speicherpreise-jahresende-hoechststaende",
+      "datum": "2026-12-15T16:23:00+01:00",
+      "label": "News",
+      "bereich": "hardware",
+      "themen": [
+        "RAM",
+        "SSD",
+        "Preise"
+      ],
+      "kategorie": "Speicher",
+      "titel": "ComputerBase-Preischeck Mitte Dezember: RAM kostet 474 Prozent mehr als Mitte September 2025, SSDs steigen auf plus 184 Prozent, HDDs bleiben fast stabil",
+      "schlagzeile": "Speicherpreise zum Jahresende: RAM und SSDs erreichen neue Höchststände",
+      "kurz": "Der monatliche Preischeck von ComputerBase zeigt zum Jahresende keinen Trend zu sinkenden Preisen. RAM kostet inzwischen 474 Prozent mehr als Mitte September 2025, SSDs 184 Prozent mehr. Nur Festplatten blieben mit plus 154 Prozent fast stabil.",
+      "zusammenfassung": "ComputerBase vergleicht seit über einem Jahr jeweils zur Monatsmitte die Preise von RAM, HDDs und SSDs mit dem Stand von Mitte September 2025. Im Dezember ist RAM im Schnitt um 474 Prozent teurer als damals. Ein Drittel der RAM-Kits kostet sogar mehr als das Sechsfache des Ausgangswerts. SSDs sind erneut deutlich gestiegen, von plus 162 Prozent Mitte November auf jetzt plus 184 Prozent. Die meisten SSDs kosten damit etwa dreimal so viel wie vor der Krise. Festplatten haben sich dagegen kaum weiter verteuert und liegen bei plus 154 Prozent. Einen kleinen Lichtblick gab es beim Spotmarktpreis bestimmter TLC-Speicherchips der Mittelklasse, der erstmals um 20 Prozent fiel. Der Markt bleibt aber weiter unterversorgt, vor allem Chips mit großer Kapazität sind knapp und teuer. Eine IDC-Studie rechnet für 2027 mit weiter sinkenden Verkäufen von PCs und Smartphones und nochmals steigenden Preisen. Wer gerade einen gebrauchten PC kauft oder aufrüstet, sollte die Speicherkosten also fest einplanen.",
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831/"
+      },
+      "weitere_links": [],
+      "tags": [
+        "RAM",
+        "SSD",
+        "HDD",
+        "Speicherpreise"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:02.434Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-15-speicherpreise-jahresende-hoechststaende.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-15-bitcoin-unter-45000-dollar",
+      "datum": "2026-12-15T08:49:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Bitcoin",
+        "Krypto"
+      ],
+      "kategorie": "Krypto",
+      "titel": "Bitcoin fällt am Dienstag, 15.12., unter 45.000 US-Dollar, zeitweise bis auf etwa 43.650 US-Dollar, nach dem Tech-Abverkauf an den Börsen",
+      "schlagzeile": "Bitcoin rutscht unter 45.000 Dollar – Tech-Abverkauf belastet Krypto",
+      "kurz": "Bitcoin ist am Dienstag unter 45.000 US-Dollar gefallen und notierte zeitweise bei etwa 43.650 US-Dollar. Auslöser ist laut Cointelegraph der Abverkauf bei US-Tech-Aktien, der auch auf Asien übergriff. Gegenüber dem Hoch vom Mittwoch zuvor bei 50.833 US-Dollar lag der Kurs mehr als 13 Prozent tiefer.",
+      "zusammenfassung": "Laut Cointelegraph fiel Bitcoin am Dienstag, 15. Dezember, unter die Marke von 45.000 US-Dollar. Zum Zeitpunkt der Veröffentlichung gegen 08:49 Uhr Wiener Zeit lag der Kurs bei etwa 44.111 US-Dollar. Das waren 7,5 Prozent weniger als 24 Stunden zuvor. Zeitweise fiel Bitcoin bis auf etwa 43.650 US-Dollar, bevor er sich etwas erholte. Gegenüber dem Hoch vom Mittwoch der Vorwoche bei 50.833 US-Dollar entspricht das einem Minus von mehr als 13 Prozent, laut CoinGecko-Daten. Zuvor war der Kurs schon unter 48.000 US-Dollar gerutscht, worüber wir berichtet hatten. Als Gründe nennt Cointelegraph Sorgen um die Finanzierung von KI-Infrastruktur und US-Chip-Exportbeschränkungen. Am Montag fiel die Nvidia-Aktie um 3,1 Prozent, der Nasdaq Composite verlor 1,2 Prozent. Der US-Dollar erreichte zudem ein 21-Monats-Hoch, weil Anleger mit weiteren Zinserhöhungen der Fed rechnen. Analysten sehen laut dem Bericht mögliche Unterstützungen bei 43.400, 40.953 und 40.000 US-Dollar. Solche Einschätzungen sind Prognosen, keine Tatsachen. Das ist keine Anlageberatung.",
+      "datum_hinweis": "Kurs etwa 44.111 US-Dollar laut Cointelegraph, veröffentlicht 15.12.2026, 08:49 Uhr Wiener Zeit; Tagestief etwa 43.650 US-Dollar.",
+      "quelle": {
+        "name": "Cointelegraph",
+        "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia"
+      },
+      "weitere_links": [
+        {
+          "name": "Bitcoin Magazine",
+          "url": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight"
+        }
+      ],
+      "tags": [
+        "Bitcoin",
+        "Krypto",
+        "Kurse"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:03.513Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-15-bitcoin-unter-45000-dollar.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-15-windows-11-ohne-tpm-einfrieren-svchost",
+      "datum": "2026-12-15T00:00:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Windows"
+      ],
+      "kategorie": "Windows",
+      "titel": "Microsoft warnt: Windows-11-Geräte ohne TPM 2.0 können nach den November-Sicherheitsupdates hohe CPU-Last, Verzögerungen und Einfrieren zeigen",
+      "schlagzeile": "Windows 11 ohne TPM: Microsoft bestätigt Abstürze und hohe CPU-Last",
+      "kurz": "Microsoft warnt, dass Windows-11-Geräte ohne TPM 2.0 nach den November-Sicherheitsupdates Leistungsprobleme und Einfrieren zeigen können. Betroffen sind vor allem virtuelle Desktops, dort sorgt der Prozess svchost.exe für hohe CPU-Last. Als Abhilfe nennt Microsoft das Aktivieren von TPM 2.0 oder einen Known Issue Rollback.",
+      "zusammenfassung": "In einer Service-Meldung vom Montag, 14. Dezember, beschreibt Microsoft Probleme auf Windows-11-Geräten ohne TPM in virtuellen Desktop-Umgebungen. Dazu gehören hohe CPU-Last, Verzögerungen beim Start oder Anmelden und Apps oder Eingaben, die nicht mehr reagieren. Im Task-Manager fällt dann oft eine hohe CPU-Last durch svchost.exe auf, in der Ereignisanzeige tauchen wiederholt Fehler von KeyPreGenTask auf. Gemeldet wurde das Problem auf Geräten ohne TPM oder mit bestimmten virtuellen TPM-Konfigurationen von Drittanbietern. TPM 2.0 ist seit 2021 offizielle Voraussetzung für Windows 11, viele ältere PCs laufen aber mit Umgehungen ohne TPM. Microsoft untersucht die Meldungen noch. Als dauerhafte Lösung empfiehlt das Unternehmen, TPM 2.0 auf den betroffenen Geräten zu aktivieren. Wer das nicht sofort kann, kann vorübergehend einen Known Issue Rollback per Gruppenrichtlinie einsetzen. Danach ist ein Neustart nötig, Hotpatch-Updates müssen dafür vorher deinstalliert werden. Für Nutzer älterer, gebrauchter PCs ohne TPM ist das ein weiterer Hinweis, dass Microsoft diese Installationen immer weniger berücksichtigt.",
+      "quelle": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+      },
+      "weitere_links": [],
+      "tags": [
+        "Windows 11",
+        "TPM",
+        "svchost",
+        "Update"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:03.179Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-15-windows-11-ohne-tpm-einfrieren-svchost.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-14-radeon-vbios-sicherheitsluecken-bsi",
+      "datum": "2026-12-14T19:50:00+01:00",
+      "label": "News",
+      "bereich": "hardware",
+      "themen": [
+        "AMD",
+        "Radeon",
+        "Sicherheit"
+      ],
+      "kategorie": "Sicherheitslücken",
+      "titel": "AMD macht VBIOS-Sicherheitslücken bei Radeon RX 5000, 6000 und 7000 öffentlich, das BSI warnt; Updates gibt es nur für die RX-7000-Serie",
+      "schlagzeile": "BSI warnt vor Radeon-Lücken: RX 5000 und RX 6000 bekommen kein Update",
+      "kurz": "AMD hat mit zwei Sicherheitsbulletins teils jahrealte Schwachstellen im Video-BIOS vieler Radeon-Grafikkarten offengelegt, inzwischen warnt auch das BSI davor. Für die RX-7000-Serie gibt es Firmware-Updates. RX 5000 und RX 6000 gehen laut AMD leer aus, ebenso die RX Vega.",
+      "zusammenfassung": "Erste Boardpartner hatten schon vor Monaten VBIOS-Updates für bestimmte Radeon-Karten veröffentlicht, welche Probleme dahinterstecken, ist aber erst jetzt bekannt. AMD hat die Bulletins AMD-SB-6023 und AMD-SB-6017 veröffentlicht, laut PCGH zusammen mit 38 Sicherheitslücken rund um das VBIOS. Betroffen sind vor allem die Serien RX 5000, RX 6000 und RX 7000, eine Lücke betrifft die ältere RX Vega. Für RDNA-4-Karten, also die RX 9000, führen die Bulletins keine Lücken auf. Die schwerste Lücke, CVE-2023-20502, bewertet AMD mit CVSS 8,5: Eine unzureichende Eingabeprüfung im Video Boot Loader könnte Schreibzugriffe außerhalb des erlaubten Bereichs ermöglichen. Weitere hoch eingestufte Lücken betreffen den AMD Secure Processor. Das BSI warnt inzwischen ebenfalls, schränkt aber ein, dass für einen Angriff lokaler oder physischer Zugriff nötig ist, teils mit erhöhten Rechten. Laut PCGH waren AMD zuletzt keine Fälle einer tatsächlichen Ausnutzung bekannt. Das BSI empfiehlt trotzdem, ein Firmware-Update einzuspielen, wo es eines gibt. Für die RX 7000 gibt es Updates von AMD selbst oder von Partnern wie Sapphire, Asus, ASRock, XFX und Gigabyte. Bei RX 5000 und RX 6000 seien Firmware-Updates nach der Fertigung laut AMD nicht möglich, ein Forenleser von ComputerBase widerspricht dem allerdings mit einem Screenshot. Wer eine gebrauchte Radeon RX 7000 kauft, sollte prüfen, ob das VBIOS-Update des jeweiligen Herstellers bereits installiert ist.",
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/grafikkarten/amd-radeon-bsi-warnt-vor-schwachstellen-im-video-bios-updates-stehen-bereit.100817/"
+      },
+      "weitere_links": [
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/Sicherheit-Thema-229955/News/AMD-Radeon-RX-7900-XTX-6600-7600-VBIOS-Sicherheitsluecken-1562630/"
+        }
+      ],
+      "tags": [
+        "AMD",
+        "Radeon",
+        "VBIOS",
+        "BSI",
+        "Sicherheit",
+        "gebrauchte Grafikkarten"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:02.022Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-14-radeon-vbios-sicherheitsluecken-bsi.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-14-divinity-gameplay-pax-east-april-2027",
+      "datum": "2026-12-14T15:47:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Divinity",
+        "Larian"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Larian zeigt das erste Gameplay von Divinity im April 2027 auf der PAX East in Boston, mit über einer Stunde Live-Gameplay",
+      "schlagzeile": "Larians Divinity: Erstes Gameplay gibt es erst im April 2027",
+      "kurz": "Larian will das erste Gameplay seines nächsten Spiels Divinity auf der PAX East zeigen. Die Messe läuft am 22. April 2027 in Boston, angekündigt ist über eine Stunde Live-Gameplay. Zuvor veröffentlichte das Studio ein erstes Community-Update-Video.",
+      "zusammenfassung": "In einer Pressemitteilung zum ersten geplanten Community-Update-Video kündigte Larian an, das Debüt-Gameplay von Divinity auf der PAX East in Boston zu zeigen. Die Messe findet am 22. April 2027 statt. Dort soll es über eine Stunde Live-Gameplay geben. Bis dahin müssen Fans sich gedulden. Das aktuelle Video ist noch kein Gameplay, sondern ein Community-Update mit Studiochef Swen Vincke und der Schauspielerin Natasia Demetriou. Divinity wurde bei den Game Awards 2025 vorgestellt. Anfang Dezember erklärte Vincke in einer Mini-Doku, das Studio setze stark auf erzählerische Freiheit. Das Spiel biete so viele Entscheidungen, dass Baldur's Gate 3 dagegen fast linear wirke. Einen Veröffentlichungstermin für Divinity gibt es bisher nicht.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027"
+      },
+      "weitere_links": [],
+      "tags": [
+        "Divinity",
+        "Larian",
+        "Baldur's Gate 3",
+        "PAX East"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:02.817Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-14-divinity-gameplay-pax-east-april-2027.webp",
+        "ki_generiert": true
+      }
+    },
     {
       "id": "2026-12-11-asien-boersen-chipwerte-kospi-minus-4-5",
       "datum": "2026-12-11T06:58:00+01:00",
@@ -110,6 +472,57 @@
       "ki_unterstuetzt": true,
       "bild": {
         "datei": "assets/img/news/2026-12-11-game-awards-bioshock-legolas-weitere-premieren.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-11-game-awards-gta6-game-of-the-year",
+      "datum": "2026-12-11T05:15:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "GTA 6",
+        "The Game Awards"
+      ],
+      "kategorie": "Spiele",
+      "titel": "The Game Awards 2026: Grand Theft Auto 6 ist Spiel des Jahres und gewinnt insgesamt acht Preise, darunter Regie, Erzählung, Musik und den Publikumspreis",
+      "schlagzeile": "Game Awards: GTA 6 ist Spiel des Jahres und räumt acht Preise ab",
+      "kurz": "Grand Theft Auto 6 hat bei den Game Awards 2026 in der Nacht auf Freitag den Hauptpreis als Spiel des Jahres gewonnen. Insgesamt holte das Rockstar-Spiel acht Auszeichnungen, nur bei der Art Direction ging es leer aus. Most Anticipated Game wurde The Witcher 4.",
+      "zusammenfassung": "Die Game Awards 2026 fanden in der Nacht auf Freitag statt, nach Wiener Zeit etwa zwischen 01:30 und 05:30 Uhr. Grand Theft Auto 6 war erst knapp vor dem Stichtag am 20. November erschienen und trotzdem der große Sieger. Neben dem Spiel des Jahres gewann es die Preise für Spielregie, Erzählung, Musik, Audiodesign, die beste Darstellung durch Manni L. Perez, das beste Action-Adventure und den Publikumspreis Players' Voice. Laut Polygon gewann GTA 6 damit in jeder Kategorie, in der es nominiert war, außer bei der Art Direction, die an The Legend of Zelda: Ocarina of Time ging. Im Rennen um das Spiel des Jahres standen außerdem 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem und Zelda: Ocarina of Time. Den Preis nahm Rockstar-Co-Studiochef Rob Nelson entgegen, er dankte dem Team für eine lange und schwierige Entwicklung. Laut Polygon hatte bisher kein Rockstar-Spiel den Hauptpreis der Game Awards gewonnen. Weitere Gewinner: The Blood of Dawnwalker wurde bestes Rollenspiel, Phantom Blade Zero bestes Actionspiel und Mina the Hollower bestes Indie-Spiel. Big Walk holte zwei Preise, Pokémon Pokopia gewann als bestes Familien- sowie Simulations- und Strategiespiel. Most Anticipated Game wurde The Witcher 4. Über die Sieger entscheidet laut den Veranstaltern vor allem eine Jury aus über 100 Medien, die Fan-Abstimmung zählt nur zu einem kleinen Teil.",
+      "quelle": {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/"
+      },
+      "weitere_links": [
+        {
+          "name": "PC Gamer: alle Gewinner",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/game-of-the-year-game-awards-revealed/"
+        },
+        {
+          "name": "The Game Awards auf X",
+          "url": "https://x.com/thegameawards/status/2131243243039756779"
+        }
+      ],
+      "tags": [
+        "The Game Awards",
+        "GTA 6",
+        "Rockstar Games",
+        "Game of the Year",
+        "Gewinner"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-11T07:20:55.889Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-11-game-awards-gta6-game-of-the-year.webp",
         "ki_generiert": true
       }
     },
@@ -274,134 +687,191 @@
       }
     },
     {
-      "id": "2026-12-11-game-awards-gta6-game-of-the-year",
-      "datum": "2026-12-11T05:15:00+01:00",
+      "id": "2026-12-10-nvidia-huang-anhoerung-aktie-minus-5",
+      "datum": "2026-12-10T22:07:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Nvidia"
+      ],
+      "kategorie": "Börse",
+      "titel": "Nvidia-Chef Huang entschuldigt sich vor dem Geheimdienstausschuss für „mangelndes Urteilsvermögen“ und verspricht strengere Chip-Kontrollen, Aktie fällt um fast 5 Prozent",
+      "schlagzeile": "Huang entschuldigt sich vor dem Kongress – Nvidia-Aktie fällt fast 5 Prozent",
+      "kurz": "Jensen Huang hat bei einer nicht öffentlichen Anhörung im US-Repräsentantenhaus Fehler eingeräumt und strengere Kontrollen gegen Chip-Schmuggel nach China zugesagt. Nvidia will Cloud-Anbietern künftig komplette Systeme liefern und Eigentümer bleiben. Laut CNBC schloss die Aktie am Donnerstag, 10. Dezember, bei 125,57 Dollar, ein Minus von 5,46 Prozent.",
+      "zusammenfassung": "Nvidia-Chef Jensen Huang musste am Donnerstag erneut vor dem US-Kongress erscheinen, diesmal vor dem Geheimdienstausschuss des Repräsentantenhauses. Hintergrund ist seine Affäre mit Alice Huang, einer früheren Führungskraft des Nvidia-Kunden Megaspeed, der US-Vertreter Verbindungen zum chinesischen Geheimdienst nachsagen. Peking weist die Spionagevorwürfe zurück. In einer schriftlichen Stellungnahme nannte Huang die Affäre einen schweren persönlichen Fehler, der auch mangelndes Urteilsvermögen in Sicherheitsfragen zeige. Nvidia will laut Handelsblatt künftig Inspektionen durchführen und von Cloud-Anbietern verlangen, ihre Kunden offenzulegen. Regionalen Cloud-Anbietern sollen komplette Computersysteme geliefert werden, die im Eigentum von Nvidia bleiben, damit der Verbleib der Chips besser kontrolliert werden kann. Am Vortag hatte Nvidia den verspäteten Quartalsbericht eingereicht und darin mögliche, eventuell wesentliche Strafen wegen Lieferungen an einen Kunden in Taiwan genannt. Laut CNBC schloss die Aktie am 10. Dezember bei 125,57 Dollar, ein Minus von 5,46 Prozent und fast 48 Prozent unter dem Hoch vom Oktober. Zeitgleich scheiterte im Repräsentantenhaus laut CNBC zunächst das Verteidigungsgesetz NDAA, das neue Exportregeln für KI-Chips enthält. Ob die Regeln noch vor dem Ende der laufenden Legislaturperiode kommen, ist offen. Die Ermittlungen von US-Behörden und Singapur gegen Megaspeed laufen weiter.",
+      "datum_hinweis": "Schlusskurs laut CNBC am 10.12.2026 (US-Börsenschluss 22:00 Uhr Wiener Zeit).",
+      "quelle": {
+        "name": "Decrypt",
+        "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china"
+      },
+      "weitere_links": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/nvidia-huang-sagt-us-kongress-schaerfere-ausfuhr-kontrollen-von-ki-chips-zu/100276906.html"
+        },
+        {
+          "name": "CNBC: NDAA scheitert vorerst",
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Megaspeed",
+        "Exportkontrollen",
+        "Aktie",
+        "NDAA"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T22:48:30.440Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-10-nvidia-huang-anhoerung-aktie-minus-5.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-10-iis-zero-day-notfall-update",
+      "datum": "2026-12-10T21:18:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Windows",
+        "Sicherheit"
+      ],
+      "kategorie": "Sicherheitslücken",
+      "titel": "Microsoft verteilt Notfall-Updates gegen neue, bereits ausgenutzte IIS-Lücke CVE-2026-105519, nur zwei Tage nach dem Patchday mit NemesIIS",
+      "schlagzeile": "Zweite IIS-Lücke in einer Woche: Microsoft schiebt Notfall-Update nach",
+      "kurz": "Microsoft hat außerplanmäßige Sicherheitsupdates für eine neue kritische Lücke im Webserver IIS veröffentlicht, die bereits angegriffen wird. Sie trägt die Kennung CVE-2026-105519. Betroffen sind vor allem Server mit ASP.NET-Forms-Anmeldung, Admins sollen schnell patchen.",
+      "zusammenfassung": "Erst am Patchday hatte Microsoft die kritische IIS-Lücke NemesIIS geschlossen, die inzwischen breit ausgenutzt wird, wir berichteten. Jetzt folgt eine zweite, ebenfalls bereits angegriffene Schwachstelle im Webserver Internet Information Services. CVE-2026-105519 hat einen CVSS-Wert von 8,1, Microsoft stuft sie als kritisch ein. Angreifer können die Lücke ohne Anmeldung und ohne Zutun eines Nutzers über präparierte Netzwerkanfragen ausnutzen. Voraussetzung ist, dass die Anwendung ASP.NET-Forms-Authentifizierung und konfigurationsbasierte Zugriffsbeschränkungen nutzt. Je nach Konfiguration lassen sich dann Zugriffsschutz umgehen, Daten auslesen, Dienste lahmlegen oder Code ausführen. Microsoft hat dafür Notfall-Updates veröffentlicht, laut Neowin unter anderem KB5143579 und KB5143578 für Windows 11 und KB5143583 für Windows 10. Zuerst sollen Admins IIS-Server patchen, die aus dem Internet erreichbar sind. Microsoft rät außerdem, möglicherweise kompromittierte Server auf gestohlene ASP.NET-Machine-Keys zu prüfen, weil Angreifer damit auch nach dem Update Zugriff behalten könnten. Wer hinter den Angriffen steckt, hat Microsoft nicht gesagt. Normale Heim-PCs ohne IIS sind kaum betroffen, das Update sollte trotzdem installiert werden.",
+      "quelle": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+      },
+      "weitere_links": [
+        {
+          "name": "Neowin: KB5143579",
+          "url": "https://www.neowin.net/news/microsoft-outs-guidance-on-windows-11-kb5143579-for-exploited-iis-cve-2026-105519/"
+        },
+        {
+          "name": "Neowin: KB5143583 (Windows 10)",
+          "url": "https://www.neowin.net/news/microsoft-releases-windows-10-emergency-security-update-kb5143583/"
+        }
+      ],
+      "tags": [
+        "Microsoft",
+        "IIS",
+        "Zero-Day",
+        "CVE-2026-105519",
+        "Windows Server",
+        "Notfall-Update"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T22:48:29.785Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-10-iis-zero-day-notfall-update.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-10-nscale-inflation-dow-minus-3-prozent",
+      "datum": "2026-12-10T20:48:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "KI",
+        "Börse"
+      ],
+      "kategorie": "Börse",
+      "titel": "Nscale stoppt Bau des Anthropic-Rechenzentrums in West Virginia, zusammen mit US-Inflationsdaten löst das einen Ausverkauf aus: Dow minus 3,1 Prozent, Nasdaq 100 minus 3,2 Prozent",
+      "schlagzeile": "KI-Baustopp und Inflation: Dow Jones bricht um 3,1 Prozent ein",
+      "kurz": "Der britische Rechenzentrumsbetreiber Nscale hat wegen Geldproblemen den Bau eines riesigen KI-Rechenzentrums für Anthropic gestoppt. Zusammen mit hohen US-Inflationsdaten löste das an der Wall Street eine Verkaufswelle aus. Laut Handelsblatt verlor der Dow Jones 3,1 Prozent, der Nasdaq 100 3,2 Prozent.",
+      "zusammenfassung": "Nscale hat die Bauarbeiten am Monarch Compute Campus in West Virginia vorerst gestoppt, berichten Bloomberg, das Wall Street Journal und das Handelsblatt. Das Rechenzentrum soll Anthropic mit Rechenleistung versorgen, Anthropic hat dafür über sechs Jahre 45 Milliarden Dollar zugesagt. Nscale kämpft laut den Berichten mit Finanzierungsproblemen: Der Börsengang ist verschoben, viele Stellen werden nicht nachbesetzt, Rechnungen werden später bezahlt, und die geplante Übernahme von Anyscale für 1,65 Milliarden Dollar ist abgesagt. Erhoffte Garantien von Nvidia lassen laut Handelsblatt auf sich warten. Am selben Tag meldeten die USA für November eine Inflation von 3,7 Prozent zum Vorjahr, einen Tag nach der Zinserhöhung der Fed auf 4,00 bis 4,25 Prozent. Viele Anleger sehen darin ein Zeichen für weitere Zinserhöhungen. Laut Handelsblatt-Marktbericht (Stand 10. Dezember, 20:48 Uhr Wiener Zeit) schloss der Dow Jones 1.500 Punkte oder 3,1 Prozent tiefer, der S&P 500 fiel 2,9 Prozent auf 7.047 Punkte, der Nasdaq Composite 3 Prozent und der Nasdaq 100 3,2 Prozent. Das Angstbarometer VIX stieg im Handelsverlauf um mehr als 26 Prozent. Die Werte in anderen Quellen weichen je nach Zeitpunkt ab, Decrypt nannte am Nachmittag noch ein Minus von mehr als 1.100 Punkten im Dow. Der Fall Nscale zeigt, wie stark der KI-Ausbau von Krediten abhängt.",
+      "datum_hinweis": "Indexwerte laut Handelsblatt-Marktbericht, Stand 10.12.2026, 20:48 Uhr Wiener Zeit; die Quelle spricht von Schlussständen, andere Quellen nennen Zwischenstände.",
+      "quelle": {
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-nach-leitzins-erhoehung-stark-im-minus/100276733.html"
+      },
+      "weitere_links": [
+        {
+          "name": "Handelsblatt: Nscale",
+          "url": "https://www.handelsblatt.com/technik/it-internet/finanzierung-nscale-stoppt-bauarbeiten-von-ki-rechenzentrum-fuer-anthropic/100276886.html"
+        },
+        {
+          "name": "Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c"
+        }
+      ],
+      "tags": [
+        "Nscale",
+        "Anthropic",
+        "Rechenzentrum",
+        "Dow Jones",
+        "Nasdaq",
+        "Inflation",
+        "Fed"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T22:48:30.628Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-10-nscale-inflation-dow-minus-3-prozent.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-10-bioshock-legacy-edition-game-pass",
+      "datum": "2026-12-10T20:17:00+01:00",
       "label": "News",
       "bereich": "games",
       "themen": [
-        "GTA 6",
-        "The Game Awards"
+        "Xbox",
+        "Game Pass"
       ],
       "kategorie": "Spiele",
-      "titel": "The Game Awards 2026: Grand Theft Auto 6 ist Spiel des Jahres und gewinnt insgesamt acht Preise, darunter Regie, Erzählung, Musik und den Publikumspreis",
-      "schlagzeile": "Game Awards: GTA 6 ist Spiel des Jahres und räumt acht Preise ab",
-      "kurz": "Grand Theft Auto 6 hat bei den Game Awards 2026 in der Nacht auf Freitag den Hauptpreis als Spiel des Jahres gewonnen. Insgesamt holte das Rockstar-Spiel acht Auszeichnungen, nur bei der Art Direction ging es leer aus. Most Anticipated Game wurde The Witcher 4.",
-      "zusammenfassung": "Die Game Awards 2026 fanden in der Nacht auf Freitag statt, nach Wiener Zeit etwa zwischen 01:30 und 05:30 Uhr. Grand Theft Auto 6 war erst knapp vor dem Stichtag am 20. November erschienen und trotzdem der große Sieger. Neben dem Spiel des Jahres gewann es die Preise für Spielregie, Erzählung, Musik, Audiodesign, die beste Darstellung durch Manni L. Perez, das beste Action-Adventure und den Publikumspreis Players' Voice. Laut Polygon gewann GTA 6 damit in jeder Kategorie, in der es nominiert war, außer bei der Art Direction, die an The Legend of Zelda: Ocarina of Time ging. Im Rennen um das Spiel des Jahres standen außerdem 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem und Zelda: Ocarina of Time. Den Preis nahm Rockstar-Co-Studiochef Rob Nelson entgegen, er dankte dem Team für eine lange und schwierige Entwicklung. Laut Polygon hatte bisher kein Rockstar-Spiel den Hauptpreis der Game Awards gewonnen. Weitere Gewinner: The Blood of Dawnwalker wurde bestes Rollenspiel, Phantom Blade Zero bestes Actionspiel und Mina the Hollower bestes Indie-Spiel. Big Walk holte zwei Preise, Pokémon Pokopia gewann als bestes Familien- sowie Simulations- und Strategiespiel. Most Anticipated Game wurde The Witcher 4. Über die Sieger entscheidet laut den Veranstaltern vor allem eine Jury aus über 100 Medien, die Fan-Abstimmung zählt nur zu einem kleinen Teil.",
+      "titel": "BioShock, BioShock 2 und BioShock Infinite erscheinen als Legacy Editions im Xbox Game Pass, Besitzer der Collection bekommen das Update kostenlos",
+      "schlagzeile": "BioShock-Trilogie als Legacy Edition im Game Pass – Update gratis",
+      "kurz": "Die drei BioShock-Klassiker sind als Legacy Editions im Xbox Game Pass gelandet, für Konsole und PC. Wer die Spiele oder BioShock: The Collection schon besitzt, bekommt die neuen Fassungen kostenlos. Sie bringen neue Erfolge, zusätzliche Hintergrund-Texte und Komfortverbesserungen.",
+      "zusammenfassung": "Am 3. Dezember hatte Microsoft BioShock: The Collection als Game-Pass-Neuzugang für den 10. Dezember angekündigt. Jetzt stehen im Katalog BioShock, BioShock 2 und BioShock Infinite jeweils als eigene Legacy Edition, für Game Pass Ultimate, Premium und PC Game Pass. Laut der Ankündigung auf der Steam-Seite bekommen Besitzer der einzelnen Spiele oder der Collection das Update kostenlos. Die Legacy Editions bringen unter anderem drei neue Erfolge in BioShock, zusätzliche Hintergrundgeschichte über Zeitungen und Tagebücher sowie kleinere Komfortverbesserungen. Wer ein 2K-Konto verknüpft und den Newsletter abonniert, erhält zwei Waffen-Skins. Größere technische Änderungen wie neue Grafik nennen die Berichte nicht. Die Serie spielt in der Unterwasserstadt Rapture und der fliegenden Stadt Columbia. Ob bei den Game Awards ein neues BioShock gezeigt wird, ist offen und reine Spekulation.",
       "quelle": {
-        "name": "Polygon",
-        "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/"
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/bioshock-legacy-collection-updates-free-for-collection-owners/"
       },
       "weitere_links": [
         {
-          "name": "PC Gamer: alle Gewinner",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/"
-        },
-        {
-          "name": "Insider Gaming",
-          "url": "https://insider-gaming.com/game-of-the-year-game-awards-revealed/"
-        },
-        {
-          "name": "The Game Awards auf X",
-          "url": "https://x.com/thegameawards/status/2131243243039756779"
+          "name": "XboxDynasty",
+          "url": "https://www.xboxdynasty.de/news/xbox-game-pass/shadow-drop-mit-drei-bioshock-klassikern/"
         }
       ],
       "tags": [
-        "The Game Awards",
-        "GTA 6",
-        "Rockstar Games",
-        "Game of the Year",
-        "Gewinner"
+        "BioShock",
+        "Game Pass",
+        "Xbox",
+        "2K",
+        "Legacy Edition"
       ],
       "approved": true,
       "freigabe": {
         "status": "freigegeben",
         "von": "M-TEC",
-        "am": "2026-12-11T07:20:55.889Z"
+        "am": "2026-12-10T22:48:29.271Z"
       },
       "ki_unterstuetzt": true,
       "bild": {
-        "datei": "assets/img/news/2026-12-11-game-awards-gta6-game-of-the-year.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-10-tsmc-november-umsatz-plus-63",
-      "datum": "2026-12-10T06:56:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "TSMC",
-        "KI"
-      ],
-      "kategorie": "Geschäftszahlen",
-      "titel": "TSMC steigert den Umsatz im November um 63,5 Prozent auf 561,91 Milliarden Taiwan-Dollar, nach elf Monaten liegt das Plus bei 45,3 Prozent",
-      "schlagzeile": "TSMC: November-Umsatz wächst um 63,5 Prozent dank KI-Chips",
-      "kurz": "Der Chipfertiger TSMC hat im November 561,91 Milliarden Taiwan-Dollar umgesetzt, rund 17 Milliarden US-Dollar. Das sind 63,5 Prozent mehr als vor einem Jahr, aber 4,3 Prozent weniger als im Oktober. Treiber bleibt die Nachfrage nach KI-Chips.",
-      "zusammenfassung": "TSMC fertigt Chips unter anderem für Nvidia, AMD und Apple und gilt als Gradmesser für den KI-Boom. Für November meldete der Konzern einen Umsatz von 561,91 Milliarden Taiwan-Dollar, umgerechnet rund 17 Milliarden US-Dollar. Das ist ein Plus von 63,5 Prozent zum Vorjahresmonat und ein Minus von 4,3 Prozent zum Oktober. In den ersten elf Monaten 2026 stieg der Umsatz um 45,3 Prozent auf 5.047,52 Milliarden Taiwan-Dollar. Auch Taiwans Exporte erreichten im November mit 92,73 Milliarden Dollar laut Finanzministerium den zweithöchsten Monatswert der Geschichte, getrieben von KI, Hochleistungsrechnern und Cloud-Diensten. Vergangene Woche hatte TSMC in Arizona den Bau seiner fünften modernen Chipfabrik begonnen, wir berichteten. Monatsumsätze schwanken stark und sind keine Quartalsprognose. Wie die Zahlen an der Börse aufgenommen wurden, nennt die Quelle nicht.",
-      "quelle": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
-      },
-      "weitere_links": [],
-      "tags": [
-        "TSMC",
-        "Umsatz",
-        "KI-Chips",
-        "Taiwan",
-        "Halbleiter"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T22:48:31.170Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-10-tsmc-november-umsatz-plus-63.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-10-ubisoft-tencent-aktie-plus-17",
-      "datum": "2026-12-10T13:12:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "Ubisoft"
-      ],
-      "kategorie": "Börse",
-      "titel": "Tencent investiert weitere 448 Millionen Euro in Ubisoft und Vantage Studios zur Refinanzierung, Ubisoft-Aktie steigt im frühen Handel um rund 17 Prozent",
-      "schlagzeile": "Tencent stützt Ubisoft mit 448 Millionen Euro – Aktie springt um 17 Prozent",
-      "kurz": "Tencent steckt weitere 448 Millionen Euro in Ubisoft, vor allem zur Refinanzierung von Schulden. Der Anteil an der Tochter Vantage Studios, zuständig für Assassin's Creed, Far Cry und Rainbow Six, steigt auf knapp 30 Prozent. Die Ubisoft-Aktie lag laut CNBC am Vormittag rund 16,5 Prozent im Plus.",
-      "zusammenfassung": "Ubisoft hat eine verbindliche Vereinbarung mit Tencent über eine Investition von 448 Millionen Euro unterzeichnet. Das Geld fließt laut heise in drei Teilen. 175 Millionen Euro gehen über eine Kapitalerhöhung an Vantage Studios, bewertet mit 3,8 Milliarden Euro vor der Investition, Tencent hält danach 29,56 Prozent statt bisher 26,32 Prozent. Weitere 175 Millionen Euro investiert Tencent in dreijährige Anleihen von Vantage Studios, 98 Millionen Euro fließen über Wandelanleihen an die Muttergesellschaft. Das Geld soll Ubisofts Liquidität stärken und anstehende Schuldenfälligkeiten abdecken. Ab dem Geschäftsjahr 2027/28 will Ubisoft wieder einen positiven freien Cashflow erzielen. Im Gegenzug bekommt Tencent zusätzliche Mitspracherechte bei Vantage Studios. Laut CNBC lag die Aktie am 10. Dezember um 11:48 Uhr Wiener Zeit 16,52 Prozent im Plus, ein Zwischenstand. Seit Jahresbeginn hatte das Papier rund 44 Prozent verloren. Ubisoft steckt mitten in einer Umstrukturierung, bei der mehrere Projekte gestrichen oder verschoben wurden. Ob die Finanzspritze reicht, hängt vom Erfolg der kommenden Spiele ab.",
-      "datum_hinweis": "Kurs laut CNBC, 10.12.2026, 11:48 Uhr Wiener Zeit (5:48 Uhr US-Ostküste), Zwischenstand im Pariser Handel.",
-      "quelle": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html"
-      },
-      "weitere_links": [
-        {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/Ubisoft-Tencent-investiert-weitere-448-Millionen-Euro-11555954.html"
-        }
-      ],
-      "tags": [
-        "Ubisoft",
-        "Tencent",
-        "Vantage Studios",
-        "Aktie",
-        "Assassin's Creed"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T22:48:31.004Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-10-ubisoft-tencent-aktie-plus-17.webp",
+        "datei": "assets/img/news/2026-12-10-bioshock-legacy-edition-game-pass.webp",
         "ki_generiert": true
       }
     },
@@ -460,100 +930,48 @@
       }
     },
     {
-      "id": "2026-12-10-nscale-inflation-dow-minus-3-prozent",
-      "datum": "2026-12-10T20:48:00+01:00",
+      "id": "2026-12-10-unreal-engine-5-9-browser",
+      "datum": "2026-12-10T18:31:00+01:00",
       "label": "News",
-      "bereich": "finanzen",
+      "bereich": "games",
       "themen": [
-        "KI",
-        "Börse"
+        "Unreal Engine"
       ],
-      "kategorie": "Börse",
-      "titel": "Nscale stoppt Bau des Anthropic-Rechenzentrums in West Virginia, zusammen mit US-Inflationsdaten löst das einen Ausverkauf aus: Dow minus 3,1 Prozent, Nasdaq 100 minus 3,2 Prozent",
-      "schlagzeile": "KI-Baustopp und Inflation: Dow Jones bricht um 3,1 Prozent ein",
-      "kurz": "Der britische Rechenzentrumsbetreiber Nscale hat wegen Geldproblemen den Bau eines riesigen KI-Rechenzentrums für Anthropic gestoppt. Zusammen mit hohen US-Inflationsdaten löste das an der Wall Street eine Verkaufswelle aus. Laut Handelsblatt verlor der Dow Jones 3,1 Prozent, der Nasdaq 100 3,2 Prozent.",
-      "zusammenfassung": "Nscale hat die Bauarbeiten am Monarch Compute Campus in West Virginia vorerst gestoppt, berichten Bloomberg, das Wall Street Journal und das Handelsblatt. Das Rechenzentrum soll Anthropic mit Rechenleistung versorgen, Anthropic hat dafür über sechs Jahre 45 Milliarden Dollar zugesagt. Nscale kämpft laut den Berichten mit Finanzierungsproblemen: Der Börsengang ist verschoben, viele Stellen werden nicht nachbesetzt, Rechnungen werden später bezahlt, und die geplante Übernahme von Anyscale für 1,65 Milliarden Dollar ist abgesagt. Erhoffte Garantien von Nvidia lassen laut Handelsblatt auf sich warten. Am selben Tag meldeten die USA für November eine Inflation von 3,7 Prozent zum Vorjahr, einen Tag nach der Zinserhöhung der Fed auf 4,00 bis 4,25 Prozent. Viele Anleger sehen darin ein Zeichen für weitere Zinserhöhungen. Laut Handelsblatt-Marktbericht (Stand 10. Dezember, 20:48 Uhr Wiener Zeit) schloss der Dow Jones 1.500 Punkte oder 3,1 Prozent tiefer, der S&P 500 fiel 2,9 Prozent auf 7.047 Punkte, der Nasdaq Composite 3 Prozent und der Nasdaq 100 3,2 Prozent. Das Angstbarometer VIX stieg im Handelsverlauf um mehr als 26 Prozent. Die Werte in anderen Quellen weichen je nach Zeitpunkt ab, Decrypt nannte am Nachmittag noch ein Minus von mehr als 1.100 Punkten im Dow. Der Fall Nscale zeigt, wie stark der KI-Ausbau von Krediten abhängt.",
-      "datum_hinweis": "Indexwerte laut Handelsblatt-Marktbericht, Stand 10.12.2026, 20:48 Uhr Wiener Zeit; die Quelle spricht von Schlussständen, andere Quellen nennen Zwischenstände.",
+      "kategorie": "Entwicklung & Grafik-APIs",
+      "titel": "Epic veröffentlicht Unreal Engine 5.9: Spiele laufen experimentell im Browser per WebAssembly und WebGPU, dazu KI-Assistent, Gaussian Splats und eine neue Lizenz für den Quellcode",
+      "schlagzeile": "Unreal Engine 5.9: Spiele laufen jetzt auch direkt im Browser",
+      "kurz": "Epic Games hat Unreal Engine 5.9 veröffentlicht. Projekte lassen sich damit experimentell für Webbrowser bauen, ganz ohne Installation, über WebAssembly und WebGPU. Neu sind außerdem KI-Werkzeuge im Editor und eine geänderte Lizenz für den Quellcode.",
+      "zusammenfassung": "Unreal Engine 5.9 ist über den Epic Games Launcher, GitHub und für Linux erhältlich. Die auffälligste Neuerung ist der Web-Export: Spiele laufen damit im Browser, ohne dass Spieler etwas installieren müssen. Die Technik nutzt WebAssembly und WebGPU sowie den Mobil-Renderer der Engine. Sie ist noch experimentell, setzt einen Quellcode-Build und ein C++-Projekt voraus, Epic empfiehlt Chrome. Auf iPhones mit iOS 26.0.1 fehlt in Web-Builds laut Epic derzeit die Benutzeroberfläche, das soll Version 5.9.1 beheben. Dazu kommen erweiterte Python-Skripte, ein KI-Assistent und eine MCP-Schnittstelle für KI-Agenten sowie ein Werkzeug zum Erzeugen von Assets. Experimentell lassen sich außerdem Gaussian Splats einbinden, also eingescannte 3D-Szenen. Laut Epic entstand die Vorabversion großteils mit KI-Agenten, die den alten HTML5-Export aus Unreal Engine 4 als Grundlage nutzten. Mit 5.9 gilt zudem eine neue Lizenz vom 10. Dezember 2026, die die Weitergabe des Engine-Quellcodes samt eigener Änderungen erlaubt. Für Spieler zählt vor allem, ob Studios die Browser-Option nutzen, etwa für Demos.",
       "quelle": {
-        "name": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-nach-leitzins-erhoehung-stark-im-minus/100276733.html"
+        "name": "Epic Developer Community (offiziell)",
+        "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274"
       },
       "weitere_links": [
         {
-          "name": "Handelsblatt: Nscale",
-          "url": "https://www.handelsblatt.com/technik/it-internet/finanzierung-nscale-stoppt-bauarbeiten-von-ki-rechenzentrum-fuer-anthropic/100276886.html"
+          "name": "VideoCardz",
+          "url": "https://videocardz.com/newz/unreal-engine-5-9-released-games-can-now-run-directly-in-web-browsers"
         },
         {
-          "name": "Wall Street Journal",
-          "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c"
+          "name": "GameFromScratch",
+          "url": "https://gamefromscratch.com/unreal-engine-5-9-released-eula-changes/"
         }
       ],
       "tags": [
-        "Nscale",
-        "Anthropic",
-        "Rechenzentrum",
-        "Dow Jones",
-        "Nasdaq",
-        "Inflation",
-        "Fed"
+        "Unreal Engine 5.9",
+        "Epic Games",
+        "WebGPU",
+        "WebAssembly",
+        "Engine"
       ],
       "approved": true,
       "freigabe": {
         "status": "freigegeben",
         "von": "M-TEC",
-        "am": "2026-12-10T22:48:30.628Z"
+        "am": "2026-12-10T22:48:29.100Z"
       },
       "ki_unterstuetzt": true,
       "bild": {
-        "datei": "assets/img/news/2026-12-10-nscale-inflation-dow-minus-3-prozent.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-10-nvidia-huang-anhoerung-aktie-minus-5",
-      "datum": "2026-12-10T22:07:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "Nvidia"
-      ],
-      "kategorie": "Börse",
-      "titel": "Nvidia-Chef Huang entschuldigt sich vor dem Geheimdienstausschuss für „mangelndes Urteilsvermögen“ und verspricht strengere Chip-Kontrollen, Aktie fällt um fast 5 Prozent",
-      "schlagzeile": "Huang entschuldigt sich vor dem Kongress – Nvidia-Aktie fällt fast 5 Prozent",
-      "kurz": "Jensen Huang hat bei einer nicht öffentlichen Anhörung im US-Repräsentantenhaus Fehler eingeräumt und strengere Kontrollen gegen Chip-Schmuggel nach China zugesagt. Nvidia will Cloud-Anbietern künftig komplette Systeme liefern und Eigentümer bleiben. Laut CNBC schloss die Aktie am Donnerstag, 10. Dezember, bei 125,57 Dollar, ein Minus von 5,46 Prozent.",
-      "zusammenfassung": "Nvidia-Chef Jensen Huang musste am Donnerstag erneut vor dem US-Kongress erscheinen, diesmal vor dem Geheimdienstausschuss des Repräsentantenhauses. Hintergrund ist seine Affäre mit Alice Huang, einer früheren Führungskraft des Nvidia-Kunden Megaspeed, der US-Vertreter Verbindungen zum chinesischen Geheimdienst nachsagen. Peking weist die Spionagevorwürfe zurück. In einer schriftlichen Stellungnahme nannte Huang die Affäre einen schweren persönlichen Fehler, der auch mangelndes Urteilsvermögen in Sicherheitsfragen zeige. Nvidia will laut Handelsblatt künftig Inspektionen durchführen und von Cloud-Anbietern verlangen, ihre Kunden offenzulegen. Regionalen Cloud-Anbietern sollen komplette Computersysteme geliefert werden, die im Eigentum von Nvidia bleiben, damit der Verbleib der Chips besser kontrolliert werden kann. Am Vortag hatte Nvidia den verspäteten Quartalsbericht eingereicht und darin mögliche, eventuell wesentliche Strafen wegen Lieferungen an einen Kunden in Taiwan genannt. Laut CNBC schloss die Aktie am 10. Dezember bei 125,57 Dollar, ein Minus von 5,46 Prozent und fast 48 Prozent unter dem Hoch vom Oktober. Zeitgleich scheiterte im Repräsentantenhaus laut CNBC zunächst das Verteidigungsgesetz NDAA, das neue Exportregeln für KI-Chips enthält. Ob die Regeln noch vor dem Ende der laufenden Legislaturperiode kommen, ist offen. Die Ermittlungen von US-Behörden und Singapur gegen Megaspeed laufen weiter.",
-      "datum_hinweis": "Schlusskurs laut CNBC am 10.12.2026 (US-Börsenschluss 22:00 Uhr Wiener Zeit).",
-      "quelle": {
-        "name": "Decrypt",
-        "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china"
-      },
-      "weitere_links": [
-        {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/ki/nvidia-huang-sagt-us-kongress-schaerfere-ausfuhr-kontrollen-von-ki-chips-zu/100276906.html"
-        },
-        {
-          "name": "CNBC: NDAA scheitert vorerst",
-          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
-        }
-      ],
-      "tags": [
-        "Nvidia",
-        "Jensen Huang",
-        "Megaspeed",
-        "Exportkontrollen",
-        "Aktie",
-        "NDAA"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T22:48:30.440Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-10-nvidia-huang-anhoerung-aktie-minus-5.webp",
+        "datei": "assets/img/news/2026-12-10-unreal-engine-5-9-browser.webp",
         "ki_generiert": true
       }
     },
@@ -601,131 +1019,40 @@
       }
     },
     {
-      "id": "2026-12-10-windows-dezember-update-bluetooth-drucken",
-      "datum": "2026-12-10T09:40:00+01:00",
+      "id": "2026-12-10-ssd-preise-sinken-25-prozent",
+      "datum": "2026-12-10T17:35:00+01:00",
       "label": "News",
-      "bereich": "software",
+      "bereich": "hardware",
       "themen": [
-        "Windows"
+        "SSD",
+        "Speicher"
       ],
-      "kategorie": "Windows",
-      "titel": "Windows 11: Dezember-Update KB5135566 stört Bluetooth-Freisprechen und Telefonate über Phone Link, Druckfehler aus dem November ist dafür behoben",
-      "schlagzeile": "Windows-Update im Dezember: Bluetooth-Telefonate kaputt, Druckproblem gelöst",
-      "kurz": "Microsoft bestätigt, dass das Dezember-Sicherheitsupdate KB5135566 für Windows 11 Telefonate über Bluetooth-Freisprechgeräte verhindern kann. Betroffen sind auch Anrufe über die App Phone Link. Ein Druckfehler aus dem November ist mit den Dezember-Updates dagegen behoben.",
-      "zusammenfassung": "Nach dem Dezember-Patchday hat Microsoft ein neues bekanntes Problem bestätigt. Das Sicherheitsupdate KB5135566 für Windows 11 kann das Bluetooth-Profil Hands-Free stören, das für Telefonate über Headsets und Freisprecheinrichtungen nötig ist. Geräte lassen sich weiterhin koppeln, Anrufe sind aber teils nicht möglich, und Lautsprecher oder Mikrofon fehlen manchmal ganz. In Phone Link fehlt dann etwa das Wählfeld, oder es erscheint eine Fehlermeldung beim Verbinden mit dem Handy. Benachrichtigungen und Nachrichten funktionieren laut Microsoft normal. Microsoft arbeitet an einer Lösung und aktualisiert dafür auch Phone Link, Firmenkunden können sich für eine vorläufige Abhilfe an den Support wenden. Eine gute Nachricht gibt es auch: Der Fehler aus dem November, bei dem Dokumente mit unsichtbaren Bildern, etwa Wasserzeichen in Word, nicht gedruckt wurden, ist mit den Dezember-Updates behoben. Das gilt für Windows 11 und die betroffenen Windows-Server-Versionen. Wer per Bluetooth telefoniert, sollte das im Hinterkopf behalten, das Sicherheitsupdate aber nicht einfach weglassen.",
+      "kategorie": "Speicher",
+      "titel": "Erste Trendwende bei SSD-Preisen: Einige Modelle bis 1 TByte sind im November und Dezember um 10 bis 25 Prozent günstiger geworden",
+      "schlagzeile": "Endlich Entspannung? Erste SSDs werden bis zu 25 Prozent billiger",
+      "kurz": "Nach Monaten steigender Speicherpreise sind laut heise einige SSDs bis 1 TByte zuletzt deutlich günstiger geworden, um 10 bis 25 Prozent. Betroffen sind vor allem Modelle kleinerer Hersteller. Ob daraus ein breiter Trend wird, ist noch offen.",
+      "zusammenfassung": "Speicher ist seit Monaten deutlich teurer geworden, jetzt gibt es bei SSDs einen ersten Hinweis auf eine Umkehr. Laut heise sind einige Modelle mit Kapazitäten bis 1 TByte im November und Dezember schlagartig um 10 bis 25 Prozent im Preis gefallen. Das betrifft vor allem SSDs kleinerer Hersteller, die ihre Speicherchips meist kurzfristig auf dem sogenannten Spot-Markt kaufen statt über lange Lieferverträge. Bei 512 GByte sind die Senkungen breiter: Die Einstiegspreise für M.2-SSDs mit mindestens 3 GByte/s sind von 90 auf 70 Euro gesunken. Bei 1 TByte bahnen sie sich erst an, als Beispiele nennt heise die Verbatim Vi3000 ab knapp 120 Euro und die Lexar NQ790, die von 160 auf 140 Euro gefallen ist. Offenbar wollen Händler bestimmte Modelle loswerden. Große Hersteller mit festen Verträgen sind bisher kaum betroffen. Ob die Preise weiter fallen oder nur ein kurzer Abverkauf läuft, lässt sich noch nicht sagen. Die genannten Preise sind Momentaufnahmen und können sich schnell ändern.",
       "quelle": {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
-      },
-      "weitere_links": [
-        {
-          "name": "BleepingComputer: Druckproblem behoben",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
-        }
-      ],
-      "tags": [
-        "Windows 11",
-        "KB5135566",
-        "Bluetooth",
-        "Phone Link",
-        "Drucken",
-        "Patchday"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T22:48:29.983Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-10-windows-dezember-update-bluetooth-drucken.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-10-iis-zero-day-notfall-update",
-      "datum": "2026-12-10T21:18:00+01:00",
-      "label": "News",
-      "bereich": "software",
-      "themen": [
-        "Windows",
-        "Sicherheit"
-      ],
-      "kategorie": "Sicherheitslücken",
-      "titel": "Microsoft verteilt Notfall-Updates gegen neue, bereits ausgenutzte IIS-Lücke CVE-2026-105519, nur zwei Tage nach dem Patchday mit NemesIIS",
-      "schlagzeile": "Zweite IIS-Lücke in einer Woche: Microsoft schiebt Notfall-Update nach",
-      "kurz": "Microsoft hat außerplanmäßige Sicherheitsupdates für eine neue kritische Lücke im Webserver IIS veröffentlicht, die bereits angegriffen wird. Sie trägt die Kennung CVE-2026-105519. Betroffen sind vor allem Server mit ASP.NET-Forms-Anmeldung, Admins sollen schnell patchen.",
-      "zusammenfassung": "Erst am Patchday hatte Microsoft die kritische IIS-Lücke NemesIIS geschlossen, die inzwischen breit ausgenutzt wird, wir berichteten. Jetzt folgt eine zweite, ebenfalls bereits angegriffene Schwachstelle im Webserver Internet Information Services. CVE-2026-105519 hat einen CVSS-Wert von 8,1, Microsoft stuft sie als kritisch ein. Angreifer können die Lücke ohne Anmeldung und ohne Zutun eines Nutzers über präparierte Netzwerkanfragen ausnutzen. Voraussetzung ist, dass die Anwendung ASP.NET-Forms-Authentifizierung und konfigurationsbasierte Zugriffsbeschränkungen nutzt. Je nach Konfiguration lassen sich dann Zugriffsschutz umgehen, Daten auslesen, Dienste lahmlegen oder Code ausführen. Microsoft hat dafür Notfall-Updates veröffentlicht, laut Neowin unter anderem KB5143579 und KB5143578 für Windows 11 und KB5143583 für Windows 10. Zuerst sollen Admins IIS-Server patchen, die aus dem Internet erreichbar sind. Microsoft rät außerdem, möglicherweise kompromittierte Server auf gestohlene ASP.NET-Machine-Keys zu prüfen, weil Angreifer damit auch nach dem Update Zugriff behalten könnten. Wer hinter den Angriffen steckt, hat Microsoft nicht gesagt. Normale Heim-PCs ohne IIS sind kaum betroffen, das Update sollte trotzdem installiert werden.",
-      "quelle": {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
-      },
-      "weitere_links": [
-        {
-          "name": "Neowin: KB5143579",
-          "url": "https://www.neowin.net/news/microsoft-outs-guidance-on-windows-11-kb5143579-for-exploited-iis-cve-2026-105519/"
-        },
-        {
-          "name": "Neowin: KB5143583 (Windows 10)",
-          "url": "https://www.neowin.net/news/microsoft-releases-windows-10-emergency-security-update-kb5143583/"
-        }
-      ],
-      "tags": [
-        "Microsoft",
-        "IIS",
-        "Zero-Day",
-        "CVE-2026-105519",
-        "Windows Server",
-        "Notfall-Update"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T22:48:29.785Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-10-iis-zero-day-notfall-update.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-10-cdpr-ki-werkzeuge-reuters",
-      "datum": "2026-12-10T14:53:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "The Witcher",
-        "CD Projekt"
-      ],
-      "kategorie": "Studios",
-      "titel": "CD Projekt Red entwickelt laut Reuters KI-Werkzeuge für mehr Effizienz, Finanzchef betont: Alles, was Spieler sehen, wird von Menschen gemacht",
-      "schlagzeile": "CD Projekt setzt auf KI-Werkzeuge – aber Spielinhalte bleiben Handarbeit",
-      "kurz": "CD Projekt Red entwickelt laut einem Reuters-Bericht KI-Werkzeuge, um effizienter zu arbeiten. Finanzchef Piotr Nielubowicz betont, Geschichte, Grafik, Animationen und Musik würden weiter von Menschen erstellt. Welche Werkzeuge genau gemeint sind, ist unklar.",
-      "zusammenfassung": "Die Nachrichtenagentur Reuters hat mit Piotr Nielubowicz gesprochen, dem Finanzchef von CD Projekt Red. Thema waren der geplante Personalausbau und der Wechsel von der hauseigenen Red Engine zur Unreal Engine. Laut Reuters entwickelt das Studio außerdem KI-basierte Werkzeuge, um die Arbeit effizienter zu machen. Kreative Inhalte sollen aber in menschlicher Hand bleiben. Nielubowicz sagte sinngemäß, im Grunde alles, was Spieler sehen und erleben, also Geschichte, Grafik, Animationen und Musik, werde von Menschen für Menschen gemacht. Was die KI-Werkzeuge genau tun und ob es sich um generative KI handelt, ist nicht bekannt. Eurogamer hat beim Studio nachgefragt. CD Projekt arbeitet derzeit unter anderem an The Witcher 4 und dem Nachfolger von Cyberpunk 2077. KI in der Spieleentwicklung ist ein umstrittenes Thema, viele Spieler reagieren empfindlich darauf.",
-      "quelle": {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people"
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Erste-SSDs-werden-guenstiger-11556670.html"
       },
       "weitere_links": [],
       "tags": [
-        "CD Projekt Red",
-        "KI",
-        "The Witcher 4",
-        "Cyberpunk 2",
-        "Unreal Engine"
+        "SSD",
+        "Preise",
+        "NAND",
+        "Speicher",
+        "M.2"
       ],
       "approved": true,
       "freigabe": {
         "status": "freigegeben",
         "von": "M-TEC",
-        "am": "2026-12-10T22:48:29.617Z"
+        "am": "2026-12-10T22:48:28.478Z"
       },
       "ki_unterstuetzt": true,
       "bild": {
-        "datei": "assets/img/news/2026-12-10-cdpr-ki-werkzeuge-reuters.webp",
+        "datei": "assets/img/news/2026-12-10-ssd-preise-sinken-25-prozent.webp",
         "ki_generiert": true
       }
     },
@@ -770,95 +1097,6 @@
       "ki_unterstuetzt": true,
       "bild": {
         "datei": "assets/img/news/2026-12-10-control-resonant-update-1-5-demo.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-10-bioshock-legacy-edition-game-pass",
-      "datum": "2026-12-10T20:17:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "Xbox",
-        "Game Pass"
-      ],
-      "kategorie": "Spiele",
-      "titel": "BioShock, BioShock 2 und BioShock Infinite erscheinen als Legacy Editions im Xbox Game Pass, Besitzer der Collection bekommen das Update kostenlos",
-      "schlagzeile": "BioShock-Trilogie als Legacy Edition im Game Pass – Update gratis",
-      "kurz": "Die drei BioShock-Klassiker sind als Legacy Editions im Xbox Game Pass gelandet, für Konsole und PC. Wer die Spiele oder BioShock: The Collection schon besitzt, bekommt die neuen Fassungen kostenlos. Sie bringen neue Erfolge, zusätzliche Hintergrund-Texte und Komfortverbesserungen.",
-      "zusammenfassung": "Am 3. Dezember hatte Microsoft BioShock: The Collection als Game-Pass-Neuzugang für den 10. Dezember angekündigt. Jetzt stehen im Katalog BioShock, BioShock 2 und BioShock Infinite jeweils als eigene Legacy Edition, für Game Pass Ultimate, Premium und PC Game Pass. Laut der Ankündigung auf der Steam-Seite bekommen Besitzer der einzelnen Spiele oder der Collection das Update kostenlos. Die Legacy Editions bringen unter anderem drei neue Erfolge in BioShock, zusätzliche Hintergrundgeschichte über Zeitungen und Tagebücher sowie kleinere Komfortverbesserungen. Wer ein 2K-Konto verknüpft und den Newsletter abonniert, erhält zwei Waffen-Skins. Größere technische Änderungen wie neue Grafik nennen die Berichte nicht. Die Serie spielt in der Unterwasserstadt Rapture und der fliegenden Stadt Columbia. Ob bei den Game Awards ein neues BioShock gezeigt wird, ist offen und reine Spekulation.",
-      "quelle": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/bioshock-legacy-collection-updates-free-for-collection-owners/"
-      },
-      "weitere_links": [
-        {
-          "name": "XboxDynasty",
-          "url": "https://www.xboxdynasty.de/news/xbox-game-pass/shadow-drop-mit-drei-bioshock-klassikern/"
-        }
-      ],
-      "tags": [
-        "BioShock",
-        "Game Pass",
-        "Xbox",
-        "2K",
-        "Legacy Edition"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T22:48:29.271Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-10-bioshock-legacy-edition-game-pass.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-10-unreal-engine-5-9-browser",
-      "datum": "2026-12-10T18:31:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "Unreal Engine"
-      ],
-      "kategorie": "Entwicklung & Grafik-APIs",
-      "titel": "Epic veröffentlicht Unreal Engine 5.9: Spiele laufen experimentell im Browser per WebAssembly und WebGPU, dazu KI-Assistent, Gaussian Splats und eine neue Lizenz für den Quellcode",
-      "schlagzeile": "Unreal Engine 5.9: Spiele laufen jetzt auch direkt im Browser",
-      "kurz": "Epic Games hat Unreal Engine 5.9 veröffentlicht. Projekte lassen sich damit experimentell für Webbrowser bauen, ganz ohne Installation, über WebAssembly und WebGPU. Neu sind außerdem KI-Werkzeuge im Editor und eine geänderte Lizenz für den Quellcode.",
-      "zusammenfassung": "Unreal Engine 5.9 ist über den Epic Games Launcher, GitHub und für Linux erhältlich. Die auffälligste Neuerung ist der Web-Export: Spiele laufen damit im Browser, ohne dass Spieler etwas installieren müssen. Die Technik nutzt WebAssembly und WebGPU sowie den Mobil-Renderer der Engine. Sie ist noch experimentell, setzt einen Quellcode-Build und ein C++-Projekt voraus, Epic empfiehlt Chrome. Auf iPhones mit iOS 26.0.1 fehlt in Web-Builds laut Epic derzeit die Benutzeroberfläche, das soll Version 5.9.1 beheben. Dazu kommen erweiterte Python-Skripte, ein KI-Assistent und eine MCP-Schnittstelle für KI-Agenten sowie ein Werkzeug zum Erzeugen von Assets. Experimentell lassen sich außerdem Gaussian Splats einbinden, also eingescannte 3D-Szenen. Laut Epic entstand die Vorabversion großteils mit KI-Agenten, die den alten HTML5-Export aus Unreal Engine 4 als Grundlage nutzten. Mit 5.9 gilt zudem eine neue Lizenz vom 10. Dezember 2026, die die Weitergabe des Engine-Quellcodes samt eigener Änderungen erlaubt. Für Spieler zählt vor allem, ob Studios die Browser-Option nutzen, etwa für Demos.",
-      "quelle": {
-        "name": "Epic Developer Community (offiziell)",
-        "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274"
-      },
-      "weitere_links": [
-        {
-          "name": "VideoCardz",
-          "url": "https://videocardz.com/newz/unreal-engine-5-9-released-games-can-now-run-directly-in-web-browsers"
-        },
-        {
-          "name": "GameFromScratch",
-          "url": "https://gamefromscratch.com/unreal-engine-5-9-released-eula-changes/"
-        }
-      ],
-      "tags": [
-        "Unreal Engine 5.9",
-        "Epic Games",
-        "WebGPU",
-        "WebAssembly",
-        "Engine"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T22:48:29.100Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-10-unreal-engine-5-9-browser.webp",
         "ki_generiert": true
       }
     },
@@ -909,6 +1147,180 @@
       "ki_unterstuetzt": true,
       "bild": {
         "datei": "assets/img/news/2026-12-10-gta6-60-millionen-schaetzung-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-10-ryzen-9800x3d-faelschung-amazon",
+      "datum": "2026-12-10T15:30:00+01:00",
+      "label": "News",
+      "bereich": "hardware",
+      "themen": [
+        "CPU",
+        "AMD"
+      ],
+      "kategorie": "Prozessoren",
+      "titel": "Gefälschter Ryzen 7 9800X3D direkt von Amazon: intaktes Siegel und passende Seriennummer, aber falsches PCB und verkehrt herum aufgeklebter Heatspreader",
+      "schlagzeile": "Gefälschter 9800X3D trotz Siegel und passender Seriennummer",
+      "kurz": "Auf Reddit ist ein neuer Fälschungsfall beim Ryzen 7 9800X3D aufgetaucht. Die CPU kam laut Bericht direkt von Amazon, mit intaktem Siegel und einer Seriennummer, die zur Verpackung passte. Unter dem Original-Heatspreader steckte aber ein anderer Chip.",
+      "zusammenfassung": "Fälschungen des beliebten Gaming-Prozessors Ryzen 7 9800X3D gibt es seit seinem Marktstart, der neue Fall ist aber besonders gut gemacht. Ein Reddit-Nutzer berichtet, dass ein Freund die CPU als Neuware bei Amazon gekauft hat, verkauft und versandt von Amazon selbst und nicht über einen Marketplace-Händler. Die Verkaufsverpackung hatte ein intaktes Siegel, und die Seriennummer auf dem Karton stimmte mit der auf dem Heatspreader überein. Beim gefilmten Auspacken fielen trotzdem mehrere Auffälligkeiten auf. Das Trägermaterial war dunkelblau statt grün wie bei AMDs AM5-Prozessoren, die Kontaktflächen passten nicht, und an den Rändern quoll weißer Kleber hervor. Ein echter 9800X3D-Heatspreader war laut den Berichten um 180 Grad verdreht auf einen anderen Chip geklebt. Welche CPU tatsächlich darunter steckt und ob sie überhaupt funktioniert, ist nicht bekannt. Der Fall zeigt, dass Siegel und Seriennummer allein keine Sicherheit bieten. Wer eine CPU neu oder gebraucht kauft, sollte vor dem Einbau die Unterseite, die Farbe des Trägers, die Kontakte und die Ausrichtung des Heatspreaders mit Originalfotos vergleichen. Eine Stellungnahme von Amazon oder AMD zu dem Fall nennen die Berichte nicht.",
+      "quelle": {
+        "name": "PC Games Hardware",
+        "url": "https://www.pcgameshardware.de/Ryzen-7-9800X3D-CPU-280948/News/Neuer-Faelschungsfall-mit-intaktem-Siegel-und-korrekter-Seriennummer-1562270/"
+      },
+      "weitere_links": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/buyer-receives-fake-delidded-amd-ryzen-7-9800x3d-from-amazon/"
+        }
+      ],
+      "tags": [
+        "AMD",
+        "Ryzen 7 9800X3D",
+        "Fälschung",
+        "Amazon",
+        "Gebraucht-Hardware"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T22:48:28.232Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-10-ryzen-9800x3d-faelschung-amazon.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-10-cdpr-ki-werkzeuge-reuters",
+      "datum": "2026-12-10T14:53:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "The Witcher",
+        "CD Projekt"
+      ],
+      "kategorie": "Studios",
+      "titel": "CD Projekt Red entwickelt laut Reuters KI-Werkzeuge für mehr Effizienz, Finanzchef betont: Alles, was Spieler sehen, wird von Menschen gemacht",
+      "schlagzeile": "CD Projekt setzt auf KI-Werkzeuge – aber Spielinhalte bleiben Handarbeit",
+      "kurz": "CD Projekt Red entwickelt laut einem Reuters-Bericht KI-Werkzeuge, um effizienter zu arbeiten. Finanzchef Piotr Nielubowicz betont, Geschichte, Grafik, Animationen und Musik würden weiter von Menschen erstellt. Welche Werkzeuge genau gemeint sind, ist unklar.",
+      "zusammenfassung": "Die Nachrichtenagentur Reuters hat mit Piotr Nielubowicz gesprochen, dem Finanzchef von CD Projekt Red. Thema waren der geplante Personalausbau und der Wechsel von der hauseigenen Red Engine zur Unreal Engine. Laut Reuters entwickelt das Studio außerdem KI-basierte Werkzeuge, um die Arbeit effizienter zu machen. Kreative Inhalte sollen aber in menschlicher Hand bleiben. Nielubowicz sagte sinngemäß, im Grunde alles, was Spieler sehen und erleben, also Geschichte, Grafik, Animationen und Musik, werde von Menschen für Menschen gemacht. Was die KI-Werkzeuge genau tun und ob es sich um generative KI handelt, ist nicht bekannt. Eurogamer hat beim Studio nachgefragt. CD Projekt arbeitet derzeit unter anderem an The Witcher 4 und dem Nachfolger von Cyberpunk 2077. KI in der Spieleentwicklung ist ein umstrittenes Thema, viele Spieler reagieren empfindlich darauf.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people"
+      },
+      "weitere_links": [],
+      "tags": [
+        "CD Projekt Red",
+        "KI",
+        "The Witcher 4",
+        "Cyberpunk 2",
+        "Unreal Engine"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T22:48:29.617Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-10-cdpr-ki-werkzeuge-reuters.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-10-ubisoft-tencent-aktie-plus-17",
+      "datum": "2026-12-10T13:12:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Ubisoft"
+      ],
+      "kategorie": "Börse",
+      "titel": "Tencent investiert weitere 448 Millionen Euro in Ubisoft und Vantage Studios zur Refinanzierung, Ubisoft-Aktie steigt im frühen Handel um rund 17 Prozent",
+      "schlagzeile": "Tencent stützt Ubisoft mit 448 Millionen Euro – Aktie springt um 17 Prozent",
+      "kurz": "Tencent steckt weitere 448 Millionen Euro in Ubisoft, vor allem zur Refinanzierung von Schulden. Der Anteil an der Tochter Vantage Studios, zuständig für Assassin's Creed, Far Cry und Rainbow Six, steigt auf knapp 30 Prozent. Die Ubisoft-Aktie lag laut CNBC am Vormittag rund 16,5 Prozent im Plus.",
+      "zusammenfassung": "Ubisoft hat eine verbindliche Vereinbarung mit Tencent über eine Investition von 448 Millionen Euro unterzeichnet. Das Geld fließt laut heise in drei Teilen. 175 Millionen Euro gehen über eine Kapitalerhöhung an Vantage Studios, bewertet mit 3,8 Milliarden Euro vor der Investition, Tencent hält danach 29,56 Prozent statt bisher 26,32 Prozent. Weitere 175 Millionen Euro investiert Tencent in dreijährige Anleihen von Vantage Studios, 98 Millionen Euro fließen über Wandelanleihen an die Muttergesellschaft. Das Geld soll Ubisofts Liquidität stärken und anstehende Schuldenfälligkeiten abdecken. Ab dem Geschäftsjahr 2027/28 will Ubisoft wieder einen positiven freien Cashflow erzielen. Im Gegenzug bekommt Tencent zusätzliche Mitspracherechte bei Vantage Studios. Laut CNBC lag die Aktie am 10. Dezember um 11:48 Uhr Wiener Zeit 16,52 Prozent im Plus, ein Zwischenstand. Seit Jahresbeginn hatte das Papier rund 44 Prozent verloren. Ubisoft steckt mitten in einer Umstrukturierung, bei der mehrere Projekte gestrichen oder verschoben wurden. Ob die Finanzspritze reicht, hängt vom Erfolg der kommenden Spiele ab.",
+      "datum_hinweis": "Kurs laut CNBC, 10.12.2026, 11:48 Uhr Wiener Zeit (5:48 Uhr US-Ostküste), Zwischenstand im Pariser Handel.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html"
+      },
+      "weitere_links": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Ubisoft-Tencent-investiert-weitere-448-Millionen-Euro-11555954.html"
+        }
+      ],
+      "tags": [
+        "Ubisoft",
+        "Tencent",
+        "Vantage Studios",
+        "Aktie",
+        "Assassin's Creed"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T22:48:31.004Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-10-ubisoft-tencent-aktie-plus-17.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-10-rdna5-mesa-kein-infinity-cache-nve",
+      "datum": "2026-12-10T12:45:00+01:00",
+      "label": "News",
+      "bereich": "hardware",
+      "themen": [
+        "GPU",
+        "AMD",
+        "Linux"
+      ],
+      "kategorie": "Grafikkarten",
+      "titel": "AMD RDNA 5 (GFX13): Neuer Mesa-27.0-Code zeigt doppelt so viele Compute-SGPRs, mehr LDS und keinen Infinity Cache mehr, Kernel-Patches bringen neue Video-Engine NVE",
+      "schlagzeile": "RDNA 5 im Treibercode: kein Infinity Cache mehr, dafür neue Video-Engine",
+      "kurz": "Neue Patches für den offenen Linux-Grafiktreiber Mesa 27.0 verraten erste Eckdaten von AMDs kommender GPU-Generation RDNA 5. Compute-Shader bekommen mehr Register und mehr schnellen Speicher, der Infinity Cache taucht im Code nicht mehr auf. Dazu kommt eine neue Video-Engine namens NVE.",
+      "zusammenfassung": "AMD bereitet die Linux-Unterstützung für die nächste Radeon-Generation vor, die im Code GFX13 heißt und als RDNA 5 gilt. Seit dem 9. Dezember steckt weiterer GFX13-Code im offiziellen Mesa-Repository, also im offenen Treiber für Vulkan und OpenGL. Laut PC Games Hardware verdoppelt AMD darin die Zahl der User-SGPRs für Compute-Shader von 16 auf 32. Diese skalaren Register füllt der Treiber vor dem Start eines Shaders, etwa mit Zeigern, was Speicherzugriffe sparen kann. Der Local Data Share für Compute-Shader wächst laut Wccftech auf bis zu 96 KB pro Compute Unit und 192 KB pro Workgroup Processor, bisher waren es 64 KB. Der Memory Attached Last Level Cache, besser bekannt als Infinity Cache, ist in der neuen Konfiguration nicht mehr vorhanden. Zusätzlich hat AMD Kernel-Patches für einen neuen Hardware-Block namens NVE veröffentlicht, laut Phoronix eine Multimedia-Engine, die offenbar den bisherigen VCN-Block ersetzt. Sie dekodiert nach aktuellem Stand AVC, HEVC, JPEG, VP9 und AV1 und kodiert AV1, HEVC und AVC. Wichtig: Über Recheneinheiten, Takt und Leistung der Karten sagt der Code nichts, Bildraten lassen sich daraus nicht ableiten. AMD hat RDNA 5 noch nicht offiziell vorgestellt, und Details im Treibercode können sich bis zum Marktstart ändern.",
+      "quelle": {
+        "name": "PC Games Hardware",
+        "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/AMD-Radeon-RDNA-5-GFX13-Mesa-Treiber-Infinity-Cache-1562255/"
+      },
+      "weitere_links": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/amd-rdna-5-gfx13-support-advances-with-more-mesa-27-0-updates/"
+        },
+        {
+          "name": "Phoronix: NVE",
+          "url": "https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE"
+        }
+      ],
+      "tags": [
+        "AMD",
+        "RDNA 5",
+        "GFX13",
+        "Mesa",
+        "Infinity Cache",
+        "NVE",
+        "Linux"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T22:48:27.977Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-10-rdna5-mesa-kein-infinity-cache-nve.webp",
         "ki_generiert": true
       }
     },
@@ -964,137 +1376,6 @@
       }
     },
     {
-      "id": "2026-12-10-ssd-preise-sinken-25-prozent",
-      "datum": "2026-12-10T17:35:00+01:00",
-      "label": "News",
-      "bereich": "hardware",
-      "themen": [
-        "SSD",
-        "Speicher"
-      ],
-      "kategorie": "Speicher",
-      "titel": "Erste Trendwende bei SSD-Preisen: Einige Modelle bis 1 TByte sind im November und Dezember um 10 bis 25 Prozent günstiger geworden",
-      "schlagzeile": "Endlich Entspannung? Erste SSDs werden bis zu 25 Prozent billiger",
-      "kurz": "Nach Monaten steigender Speicherpreise sind laut heise einige SSDs bis 1 TByte zuletzt deutlich günstiger geworden, um 10 bis 25 Prozent. Betroffen sind vor allem Modelle kleinerer Hersteller. Ob daraus ein breiter Trend wird, ist noch offen.",
-      "zusammenfassung": "Speicher ist seit Monaten deutlich teurer geworden, jetzt gibt es bei SSDs einen ersten Hinweis auf eine Umkehr. Laut heise sind einige Modelle mit Kapazitäten bis 1 TByte im November und Dezember schlagartig um 10 bis 25 Prozent im Preis gefallen. Das betrifft vor allem SSDs kleinerer Hersteller, die ihre Speicherchips meist kurzfristig auf dem sogenannten Spot-Markt kaufen statt über lange Lieferverträge. Bei 512 GByte sind die Senkungen breiter: Die Einstiegspreise für M.2-SSDs mit mindestens 3 GByte/s sind von 90 auf 70 Euro gesunken. Bei 1 TByte bahnen sie sich erst an, als Beispiele nennt heise die Verbatim Vi3000 ab knapp 120 Euro und die Lexar NQ790, die von 160 auf 140 Euro gefallen ist. Offenbar wollen Händler bestimmte Modelle loswerden. Große Hersteller mit festen Verträgen sind bisher kaum betroffen. Ob die Preise weiter fallen oder nur ein kurzer Abverkauf läuft, lässt sich noch nicht sagen. Die genannten Preise sind Momentaufnahmen und können sich schnell ändern.",
-      "quelle": {
-        "name": "heise online",
-        "url": "https://www.heise.de/news/Erste-SSDs-werden-guenstiger-11556670.html"
-      },
-      "weitere_links": [],
-      "tags": [
-        "SSD",
-        "Preise",
-        "NAND",
-        "Speicher",
-        "M.2"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T22:48:28.478Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-10-ssd-preise-sinken-25-prozent.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-10-ryzen-9800x3d-faelschung-amazon",
-      "datum": "2026-12-10T15:30:00+01:00",
-      "label": "News",
-      "bereich": "hardware",
-      "themen": [
-        "CPU",
-        "AMD"
-      ],
-      "kategorie": "Prozessoren",
-      "titel": "Gefälschter Ryzen 7 9800X3D direkt von Amazon: intaktes Siegel und passende Seriennummer, aber falsches PCB und verkehrt herum aufgeklebter Heatspreader",
-      "schlagzeile": "Gefälschter 9800X3D trotz Siegel und passender Seriennummer",
-      "kurz": "Auf Reddit ist ein neuer Fälschungsfall beim Ryzen 7 9800X3D aufgetaucht. Die CPU kam laut Bericht direkt von Amazon, mit intaktem Siegel und einer Seriennummer, die zur Verpackung passte. Unter dem Original-Heatspreader steckte aber ein anderer Chip.",
-      "zusammenfassung": "Fälschungen des beliebten Gaming-Prozessors Ryzen 7 9800X3D gibt es seit seinem Marktstart, der neue Fall ist aber besonders gut gemacht. Ein Reddit-Nutzer berichtet, dass ein Freund die CPU als Neuware bei Amazon gekauft hat, verkauft und versandt von Amazon selbst und nicht über einen Marketplace-Händler. Die Verkaufsverpackung hatte ein intaktes Siegel, und die Seriennummer auf dem Karton stimmte mit der auf dem Heatspreader überein. Beim gefilmten Auspacken fielen trotzdem mehrere Auffälligkeiten auf. Das Trägermaterial war dunkelblau statt grün wie bei AMDs AM5-Prozessoren, die Kontaktflächen passten nicht, und an den Rändern quoll weißer Kleber hervor. Ein echter 9800X3D-Heatspreader war laut den Berichten um 180 Grad verdreht auf einen anderen Chip geklebt. Welche CPU tatsächlich darunter steckt und ob sie überhaupt funktioniert, ist nicht bekannt. Der Fall zeigt, dass Siegel und Seriennummer allein keine Sicherheit bieten. Wer eine CPU neu oder gebraucht kauft, sollte vor dem Einbau die Unterseite, die Farbe des Trägers, die Kontakte und die Ausrichtung des Heatspreaders mit Originalfotos vergleichen. Eine Stellungnahme von Amazon oder AMD zu dem Fall nennen die Berichte nicht.",
-      "quelle": {
-        "name": "PC Games Hardware",
-        "url": "https://www.pcgameshardware.de/Ryzen-7-9800X3D-CPU-280948/News/Neuer-Faelschungsfall-mit-intaktem-Siegel-und-korrekter-Seriennummer-1562270/"
-      },
-      "weitere_links": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/buyer-receives-fake-delidded-amd-ryzen-7-9800x3d-from-amazon/"
-        }
-      ],
-      "tags": [
-        "AMD",
-        "Ryzen 7 9800X3D",
-        "Fälschung",
-        "Amazon",
-        "Gebraucht-Hardware"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T22:48:28.232Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-10-ryzen-9800x3d-faelschung-amazon.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-10-rdna5-mesa-kein-infinity-cache-nve",
-      "datum": "2026-12-10T12:45:00+01:00",
-      "label": "News",
-      "bereich": "hardware",
-      "themen": [
-        "GPU",
-        "AMD",
-        "Linux"
-      ],
-      "kategorie": "Grafikkarten",
-      "titel": "AMD RDNA 5 (GFX13): Neuer Mesa-27.0-Code zeigt doppelt so viele Compute-SGPRs, mehr LDS und keinen Infinity Cache mehr, Kernel-Patches bringen neue Video-Engine NVE",
-      "schlagzeile": "RDNA 5 im Treibercode: kein Infinity Cache mehr, dafür neue Video-Engine",
-      "kurz": "Neue Patches für den offenen Linux-Grafiktreiber Mesa 27.0 verraten erste Eckdaten von AMDs kommender GPU-Generation RDNA 5. Compute-Shader bekommen mehr Register und mehr schnellen Speicher, der Infinity Cache taucht im Code nicht mehr auf. Dazu kommt eine neue Video-Engine namens NVE.",
-      "zusammenfassung": "AMD bereitet die Linux-Unterstützung für die nächste Radeon-Generation vor, die im Code GFX13 heißt und als RDNA 5 gilt. Seit dem 9. Dezember steckt weiterer GFX13-Code im offiziellen Mesa-Repository, also im offenen Treiber für Vulkan und OpenGL. Laut PC Games Hardware verdoppelt AMD darin die Zahl der User-SGPRs für Compute-Shader von 16 auf 32. Diese skalaren Register füllt der Treiber vor dem Start eines Shaders, etwa mit Zeigern, was Speicherzugriffe sparen kann. Der Local Data Share für Compute-Shader wächst laut Wccftech auf bis zu 96 KB pro Compute Unit und 192 KB pro Workgroup Processor, bisher waren es 64 KB. Der Memory Attached Last Level Cache, besser bekannt als Infinity Cache, ist in der neuen Konfiguration nicht mehr vorhanden. Zusätzlich hat AMD Kernel-Patches für einen neuen Hardware-Block namens NVE veröffentlicht, laut Phoronix eine Multimedia-Engine, die offenbar den bisherigen VCN-Block ersetzt. Sie dekodiert nach aktuellem Stand AVC, HEVC, JPEG, VP9 und AV1 und kodiert AV1, HEVC und AVC. Wichtig: Über Recheneinheiten, Takt und Leistung der Karten sagt der Code nichts, Bildraten lassen sich daraus nicht ableiten. AMD hat RDNA 5 noch nicht offiziell vorgestellt, und Details im Treibercode können sich bis zum Marktstart ändern.",
-      "quelle": {
-        "name": "PC Games Hardware",
-        "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/AMD-Radeon-RDNA-5-GFX13-Mesa-Treiber-Infinity-Cache-1562255/"
-      },
-      "weitere_links": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/amd-rdna-5-gfx13-support-advances-with-more-mesa-27-0-updates/"
-        },
-        {
-          "name": "Phoronix: NVE",
-          "url": "https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE"
-        }
-      ],
-      "tags": [
-        "AMD",
-        "RDNA 5",
-        "GFX13",
-        "Mesa",
-        "Infinity Cache",
-        "NVE",
-        "Linux"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T22:48:27.977Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-10-rdna5-mesa-kein-infinity-cache-nve.webp",
-        "ki_generiert": true
-      }
-    },
-    {
       "id": "2026-12-10-nvidia-reflex-2-frame-warp-the-finals",
       "datum": "2026-12-10T11:00:00+01:00",
       "label": "News",
@@ -1143,6 +1424,87 @@
       "ki_unterstuetzt": true,
       "bild": {
         "datei": "assets/img/news/2026-12-10-nvidia-reflex-2-frame-warp-the-finals.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-10-windows-dezember-update-bluetooth-drucken",
+      "datum": "2026-12-10T09:40:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Windows"
+      ],
+      "kategorie": "Windows",
+      "titel": "Windows 11: Dezember-Update KB5135566 stört Bluetooth-Freisprechen und Telefonate über Phone Link, Druckfehler aus dem November ist dafür behoben",
+      "schlagzeile": "Windows-Update im Dezember: Bluetooth-Telefonate kaputt, Druckproblem gelöst",
+      "kurz": "Microsoft bestätigt, dass das Dezember-Sicherheitsupdate KB5135566 für Windows 11 Telefonate über Bluetooth-Freisprechgeräte verhindern kann. Betroffen sind auch Anrufe über die App Phone Link. Ein Druckfehler aus dem November ist mit den Dezember-Updates dagegen behoben.",
+      "zusammenfassung": "Nach dem Dezember-Patchday hat Microsoft ein neues bekanntes Problem bestätigt. Das Sicherheitsupdate KB5135566 für Windows 11 kann das Bluetooth-Profil Hands-Free stören, das für Telefonate über Headsets und Freisprecheinrichtungen nötig ist. Geräte lassen sich weiterhin koppeln, Anrufe sind aber teils nicht möglich, und Lautsprecher oder Mikrofon fehlen manchmal ganz. In Phone Link fehlt dann etwa das Wählfeld, oder es erscheint eine Fehlermeldung beim Verbinden mit dem Handy. Benachrichtigungen und Nachrichten funktionieren laut Microsoft normal. Microsoft arbeitet an einer Lösung und aktualisiert dafür auch Phone Link, Firmenkunden können sich für eine vorläufige Abhilfe an den Support wenden. Eine gute Nachricht gibt es auch: Der Fehler aus dem November, bei dem Dokumente mit unsichtbaren Bildern, etwa Wasserzeichen in Word, nicht gedruckt wurden, ist mit den Dezember-Updates behoben. Das gilt für Windows 11 und die betroffenen Windows-Server-Versionen. Wer per Bluetooth telefoniert, sollte das im Hinterkopf behalten, das Sicherheitsupdate aber nicht einfach weglassen.",
+      "quelle": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+      },
+      "weitere_links": [
+        {
+          "name": "BleepingComputer: Druckproblem behoben",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+        }
+      ],
+      "tags": [
+        "Windows 11",
+        "KB5135566",
+        "Bluetooth",
+        "Phone Link",
+        "Drucken",
+        "Patchday"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T22:48:29.983Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-10-windows-dezember-update-bluetooth-drucken.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-10-tsmc-november-umsatz-plus-63",
+      "datum": "2026-12-10T06:56:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "TSMC",
+        "KI"
+      ],
+      "kategorie": "Geschäftszahlen",
+      "titel": "TSMC steigert den Umsatz im November um 63,5 Prozent auf 561,91 Milliarden Taiwan-Dollar, nach elf Monaten liegt das Plus bei 45,3 Prozent",
+      "schlagzeile": "TSMC: November-Umsatz wächst um 63,5 Prozent dank KI-Chips",
+      "kurz": "Der Chipfertiger TSMC hat im November 561,91 Milliarden Taiwan-Dollar umgesetzt, rund 17 Milliarden US-Dollar. Das sind 63,5 Prozent mehr als vor einem Jahr, aber 4,3 Prozent weniger als im Oktober. Treiber bleibt die Nachfrage nach KI-Chips.",
+      "zusammenfassung": "TSMC fertigt Chips unter anderem für Nvidia, AMD und Apple und gilt als Gradmesser für den KI-Boom. Für November meldete der Konzern einen Umsatz von 561,91 Milliarden Taiwan-Dollar, umgerechnet rund 17 Milliarden US-Dollar. Das ist ein Plus von 63,5 Prozent zum Vorjahresmonat und ein Minus von 4,3 Prozent zum Oktober. In den ersten elf Monaten 2026 stieg der Umsatz um 45,3 Prozent auf 5.047,52 Milliarden Taiwan-Dollar. Auch Taiwans Exporte erreichten im November mit 92,73 Milliarden Dollar laut Finanzministerium den zweithöchsten Monatswert der Geschichte, getrieben von KI, Hochleistungsrechnern und Cloud-Diensten. Vergangene Woche hatte TSMC in Arizona den Bau seiner fünften modernen Chipfabrik begonnen, wir berichteten. Monatsumsätze schwanken stark und sind keine Quartalsprognose. Wie die Zahlen an der Börse aufgenommen wurden, nennt die Quelle nicht.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
+      },
+      "weitere_links": [],
+      "tags": [
+        "TSMC",
+        "Umsatz",
+        "KI-Chips",
+        "Taiwan",
+        "Halbleiter"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-10T22:48:31.170Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-10-tsmc-november-umsatz-plus-63.webp",
         "ki_generiert": true
       }
     },
@@ -1738,796 +2100,6 @@
       "ki_unterstuetzt": true,
       "bild": {
         "datei": "assets/img/news/2026-12-09-game-awards-leaks-back4blood2-injustice3-kotor.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-09-gta6-samsung-tv-xbox-cloud",
-      "datum": "2026-12-09T12:33:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "GTA 6",
-        "Xbox"
-      ],
-      "kategorie": "Spiele",
-      "titel": "GTA 6 lässt sich per Xbox Cloud Gaming jetzt auch auf Samsung-Smart-TVs ab Modelljahr 2021 streamen, ohne Konsole",
-      "schlagzeile": "GTA 6 ohne Konsole: Rockstars Hit läuft jetzt auf Samsung-Fernsehern",
-      "kurz": "Microsoft bietet GTA 6 über Xbox Cloud Gaming jetzt auch auf ausgewählten Samsung-Smart-TVs an. Wer das Spiel im Xbox Store gekauft hat, muss es nicht neu kaufen. Nötig sind die Xbox-App und Cloud-Spielzeit.",
-      "zusammenfassung": "Das offizielle Xbox-Konto hat den Start am 8. Dezember angekündigt, Eurogamer und andere Medien haben die Details zusammengefasst. Bisher ließ sich GTA 6 nur auf Konsolen spielen oder per Cloud auf Xbox-Konsolen streamen, auch auf der Xbox One. Jetzt funktioniert das Streaming auch auf ausgewählten Samsung-Fernsehern ab Baujahr 2021 mit der Xbox-App. Microsoft empfiehlt mindestens 20 Mbit/s über LAN-Kabel oder 5-GHz-WLAN. Wer das Spiel bereits im Xbox Store besitzt, muss es nicht erneut kaufen, ansonsten lässt es sich im Xbox Store oder in der App kaufen. Zusätzlich braucht man Cloud-Spielzeit: Game Pass enthält je nach Stufe ein Stundenkontingent, sonst gibt es Pakete ab 4 US-Dollar für 10 Stunden. Es gibt auch eine kostenlose Stufe mit Werbung, die aber Einschränkungen haben kann. Eine PC-Version von GTA 6 hat Rockstar weiterhin nicht angekündigt.",
-      "quelle": {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming"
-      },
-      "weitere_links": [
-        {
-          "name": "XBOX auf X",
-          "url": "https://x.com/XBOX/status/2130361835379650722"
-        },
-        {
-          "name": "Neowin",
-          "url": "https://www.neowin.net/news/you-can-now-play-gta-6-on-samsung-smart-tvs-without-a-console-heres-how/"
-        }
-      ],
-      "tags": [
-        "GTA 6",
-        "Xbox Cloud Gaming",
-        "Samsung",
-        "Smart TV",
-        "Game Pass"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T07:58:25.133Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-09-gta6-samsung-tv-xbox-cloud.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-09-switch2-ndsr-upscaler",
-      "datum": "2026-12-09T11:54:00+01:00",
-      "label": "News",
-      "bereich": "hardware",
-      "themen": [
-        "Nintendo",
-        "Konsole"
-      ],
-      "kategorie": "Konsolen",
-      "titel": "Dataminer: Nintendo Switch 2 nutzt neben DLSS einen eigenen KI-Upscaler namens NDSR, unter anderem im Ocarina-of-Time-Remake und in Mario Kart World",
-      "schlagzeile": "Nicht nur DLSS: Switch 2 nutzt laut Dataminer eigenen KI-Upscaler NDSR",
-      "kurz": "Laut dem Switch-Dataminer OatmealDome hat Nintendo einen eigenen KI-Upscaler namens NDSR entwickelt. Er rechnet einzelne Bilder hoch, ohne Bewegungsvektoren, und läuft auf den Tensor-Kernen der Switch-2-GPU. Nintendo selbst hat NDSR nicht vorgestellt.",
-      "zusammenfassung": "NDSR ist laut der Analyse ein räumlicher Upscaler auf Basis eines neuronalen Netzes. Zuerst glättet SMAA das Bild, dann vergrößert das Netz es um einen festen Faktor wie 1,5 oder 2. Da keine Bewegungsvektoren genutzt werden, ist NDSR eher mit AMD FSR 1 oder Microsofts Auto SR vergleichbar als mit aktuellem DLSS. In Xenoblade Chronicles 2 und 3 sollen beide Verfahren zusammenarbeiten: DLSS rekonstruiert das Bild, NDSR skaliert danach auf 4K. Das soll den Leistungsbedarf von DLSS senken. Genutzt wird NDSR laut ComputerBase auch im Remake von Zelda: Ocarina of Time und im Fotomodus von Mario Kart World. Es gibt drei Varianten mit den Namen Normal, VR und VR Light, die nichts mit Virtual Reality zu tun haben. Alle Angaben stammen aus Datamining, eine offizielle Bestätigung von Nintendo fehlt.",
-      "quelle": {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list"
-      },
-      "weitere_links": [
-        {
-          "name": "ComputerBase",
-          "url": "https://www.computerbase.de/news/gaming/fuer-mario-und-zelda-nintendo-switch-2-nutzt-neben-dlss-eigenes-ndsr-upscaling.100748/"
-        }
-      ],
-      "tags": [
-        "Nintendo Switch 2",
-        "NDSR",
-        "Upscaling",
-        "DLSS",
-        "Nvidia"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T07:58:24.496Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-09-switch2-ndsr-upscaler.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-09-anno-117-deutscher-entwicklerpreis",
-      "datum": "2026-12-09T11:51:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "Anno 117"
-      ],
-      "kategorie": "Spiele",
-      "titel": "Deutscher Entwicklerpreis 2026: Anno 117: Pax Romana von Ubisoft Mainz ist das beste deutsche Spiel, Slots & Daggers gewinnt drei Preise",
-      "schlagzeile": "Anno 117 ist bestes deutsches Spiel 2026 – ein Solo-Entwickler holt drei Preise",
-      "kurz": "Beim Deutschen Entwicklerpreis in Köln hat Anno 117: Pax Romana von Ubisoft Mainz den Hauptpreis gewonnen. Das Aufbauspiel siegte auch beim Audiodesign. Drei Preise gingen an den Solo-Entwickler von Slots & Daggers.",
-      "zusammenfassung": "Der Deutsche Entwicklerpreis wurde am 8. Dezember zum 23. Mal im Kölner Gürzenich verliehen, laut Veranstalter vor rund 500 Gästen. Aus 262 Einreichungen wählten 175 Jurorinnen und Juroren die Sieger in 14 Kategorien. Anno 117: Pax Romana gewann die Hauptkategorie „Bestes Deutsches Spiel“ und den Preis für das beste Audiodesign. Laut heise galt das Spiel als Favorit, zum Start im November 2025 waren die Steam-Wertungen wegen Bugs und Koop-Problemen aber nur ausgeglichen. Der Berliner Solo-Entwickler von Slots & Daggers gewann die Kategorien Indie Game, Casual Game und Gamedesign. Limbic Entertainment holte mit Corsair Cove die Preise für Grafik und technische Leistung. Studio des Jahres wurde das Stray Fawn Studio aus Zürich. Teilnehmen können Spiele, die maßgeblich in Deutschland, Österreich oder der Schweiz entwickelt wurden.",
-      "quelle": {
-        "name": "Golem.de",
-        "url": "https://www.golem.de/news/deutscher-entwicklerpreis-anno-117-ist-das-beste-deutsche-spiel-2026-2612-216163.html"
-      },
-      "weitere_links": [
-        {
-          "name": "Deutscher Entwicklerpreis (Pressemitteilung)",
-          "url": "https://deutscherentwicklerpreis.de/games-branche-feiert-ire-besten-deutscher-entwicklerpreis-2026-verliehen/"
-        },
-        {
-          "name": "heise online",
-          "url": "https://www.heise.de/news/Deutscher-Entwicklerpreis-Anno-117-ist-das-beste-deutsche-Spiel-2026-11552542.html"
-        }
-      ],
-      "tags": [
-        "Anno 117",
-        "Deutscher Entwicklerpreis",
-        "Ubisoft Mainz",
-        "Slots & Daggers"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T07:58:26.221Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-09-anno-117-deutscher-entwicklerpreis.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-09-minecraft-java-26-4-vulkan-standard",
-      "datum": "2026-12-09T11:35:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "Minecraft",
-        "Vulkan"
-      ],
-      "kategorie": "Spiele",
-      "titel": "Minecraft: Java Edition 26.4 „Deep Freeze“ erschienen: Vulkan-Renderer wird Standard, OpenGL bleibt vorerst Rückfallebene, dazu Eishöhlen-Biom und neue Kreatur",
-      "schlagzeile": "Minecraft Java stellt auf Vulkan um – OpenGL ist nur noch Notlösung",
-      "kurz": "Mit dem Update 26.4 „Deep Freeze“ nutzt Minecraft: Java Edition standardmäßig Vulkan statt OpenGL. OpenGL bleibt vorerst als Rückfallebene, soll aber nicht dauerhaft bleiben. Dazu kommen ein Eishöhlen-Biom und neue Inhalte.",
-      "zusammenfassung": "Mojang hat Minecraft: Java Edition 26.4 veröffentlicht, wie unter anderem GamingOnLinux und das offizielle Xbox-Konto melden. Wichtigste technische Neuerung ist der überarbeitete Renderer, der jetzt standardmäßig Vulkan nutzt. OpenGL ist weiter als Rückfallebene vorhanden, laut GamingOnLinux aber nicht auf Dauer. Für PC-Spieler ist das relevant, weil Vulkan moderne Grafikkarten besser auslastet als das alte OpenGL. Auf sehr alten Grafikkarten oder mit veralteten Treibern kann es dagegen Probleme geben. Spielerisch bringt das Update das neue Biom Eishöhlen, Eiszapfen und Eiskristalle sowie die Kreatur Frostbite, die Schneebälle wirft. Neu sind auch Jukebox-Playlists und eine bessere Tastatur-Navigation mit Sprachausgabe in Menüs. Wer nach dem Update Grafikfehler hat, sollte zuerst den Grafiktreiber aktualisieren.",
-      "quelle": {
-        "name": "GamingOnLinux",
-        "url": "https://www.gamingonlinux.com/2026/12/minecraft-java-edition-26-4-deep-freeze-is-out-with-vulkan-as-the-default-lots-of-new-content/"
-      },
-      "weitere_links": [
-        {
-          "name": "XBOX auf X",
-          "url": "https://x.com/XBOX/status/2130407174123684011"
-        }
-      ],
-      "tags": [
-        "Minecraft",
-        "Java Edition",
-        "Vulkan",
-        "OpenGL",
-        "Deep Freeze"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T07:58:25.695Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-09-minecraft-java-26-4-vulkan-standard.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-09-gamestop-verkauft-alle-bitcoin",
-      "datum": "2026-12-09T10:49:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "GameStop",
-        "Bitcoin"
-      ],
-      "kategorie": "Krypto",
-      "titel": "GameStop hat keine Bitcoin mehr: 3.858 BTC für 328,7 Mio. US-Dollar verkauft, Rest für Optionsgeschäfte geliefert",
-      "schlagzeile": "GameStop steigt aus Bitcoin aus – mit Verlust gegenüber dem Kaufpreis",
-      "kurz": "Der Spielehändler GameStop besitzt keine Bitcoin mehr. Laut Quartalsbericht hat das Unternehmen rund 3.858 BTC für 328,7 Millionen US-Dollar verkauft und den Rest für Optionsgeschäfte abgegeben. Gekauft hatte GameStop 2025 für 500 Millionen Dollar.",
-      "zusammenfassung": "Das geht aus dem Quartalsbericht 10-Q für die drei Monate bis 31. Oktober hervor, den GameStop am Dienstag veröffentlicht hat. Laut Decrypt verkaufte GameStop im Quartal rund 3.858 BTC zu durchschnittlich etwa 85.200 Dollar je Coin. Rund 864 weitere BTC gingen zur Abwicklung von Call-Optionen weg, die GameStop auf seine Bestände verkauft hatte. Im Mai 2025 hatte das Unternehmen 4.710 BTC für 500 Millionen Dollar gekauft, im Schnitt rund 106.000 Dollar je Coin. Im Quartal verbuchte GameStop einen Gewinn von 106,7 Millionen Dollar auf die Kryptobestände, dem ein Verlust von 67,4 Millionen aus den Optionen gegenüberstand. Zum Quartalsende hatte GameStop 5,14 Milliarden Dollar an Barmitteln. Chef Ryan Cohen hatte Übernahmen schon früher als attraktiver bezeichnet als Bitcoin. Dies ist keine Anlageberatung.",
-      "quelle": {
-        "name": "Decrypt",
-        "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
-      },
-      "weitere_links": [
-        {
-          "name": "The Block",
-          "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
-        },
-        {
-          "name": "Bitcoin Magazine",
-          "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin"
-        }
-      ],
-      "tags": [
-        "GameStop",
-        "Bitcoin",
-        "Krypto",
-        "10-Q"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T07:58:27.720Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-09-gamestop-verkauft-alle-bitcoin.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-09-sony-disc-stichtag-dezember-2027-leak",
-      "datum": "2026-12-09T10:31:00+01:00",
-      "label": "Leak",
-      "bereich": "games",
-      "themen": [
-        "PlayStation"
-      ],
-      "kategorie": "Konsolen",
-      "zuverlaessigkeit": {
-        "stufe": "mittel-hoch",
-        "begruendung": "Game File berichtet über ein internes Sony-Schreiben an Partner, Eurogamer und TechPowerUp greifen es auf. Das Disc-Ende ab Januar 2028 hat Sony bereits öffentlich angekündigt; die genauen Stichtage hat Sony nicht öffentlich bestätigt."
-      },
-      "titel": "Bericht: Sony nennt Partnern den 1. Dezember 2027 als letzten Bestelltermin für Discs neuer PlayStation-Spiele",
-      "schlagzeile": "Leak: Letzte Disc-Bestellung für neue PS5-Spiele am 1. Dezember 2027?",
-      "kurz": "Sony soll Publishern bis 1. Dezember 2027 Zeit geben, Discs für neue PlayStation-Spiele zu bestellen. Danach sollen neue Spiele nur noch digital erscheinen. Das berichtet Game File unter Berufung auf ein internes Schreiben.",
-      "zusammenfassung": "Sony hat im Sommer angekündigt, die Produktion von PlayStation-Discs ab Januar 2028 einzustellen. Laut Game File hat Sony Partnern diese Woche nun konkrete Fristen genannt, Eurogamer hat den Bericht zusammengefasst. Spielcode und Verpackungsgestaltung sollen bis 22. November 2027 freigegeben sein, Disc-Bestellungen sind bis 1. Dezember 2027 möglich. Spiele, deren Discs bis dahin bestellt sind, dürfen laut dem Bericht auch nach Januar 2028 erscheinen. Für Spiele, die vor 2028 herausgekommen sind, sollen Nachbestellungen auch nach dem Stichtag möglich bleiben. Gegen das Disc-Aus gab es heftigen Widerstand von Fans, darunter Petitionen und Boykottaufrufe. Sony begründet den Schritt mit dem Trend zu digitalen Käufen. Die Stichtage selbst hat Sony nicht öffentlich bestätigt, für Sammler und den Gebrauchtmarkt sind sie trotzdem wichtig.",
-      "quelle": {
-        "name": "Eurogamer",
-        "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away"
-      },
-      "weitere_links": [
-        {
-          "name": "TechPowerUp",
-          "url": "https://www.techpowerup.com/355596/sony-to-close-physical-playstation-game-submissions-in-december-2027"
-        }
-      ],
-      "tags": [
-        "PlayStation",
-        "PS5",
-        "Disc",
-        "Digital",
-        "Sony"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T07:58:25.495Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-09-sony-disc-stichtag-dezember-2027-leak.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-09-patchday-dezember-nemesiis",
-      "datum": "2026-12-09T10:00:00+01:00",
-      "label": "News",
-      "bereich": "software",
-      "themen": [
-        "Windows",
-        "Sicherheit"
-      ],
-      "kategorie": "Sicherheitslücken",
-      "titel": "Patchday Dezember 2026: Microsoft schließt je nach Zählung 1.300 bis 1.541 Lücken, kritische IIS/ASP.NET-Lücke NemesIIS wird bereits angegriffen, KB5135566 behebt Bootschleife",
-      "schlagzeile": "Rekord-Patchday: NemesIIS-Lücke wird schon angegriffen – jetzt updaten",
-      "kurz": "Microsoft hat zum Patchday im Dezember je nach Zählweise zwischen gut 1.300 und 1.541 Sicherheitslücken geschlossen. Besonders kritisch ist NemesIIS in IIS und ASP.NET, die seit der Veröffentlichung von Details aktiv angegriffen wird. Das Windows-11-Update KB5135566 behebt zudem die Bootschleife durch den alten Treiber PxHlpa64.sys.",
-      "zusammenfassung": "SANS und The Register zählen 1.329 Lücken, BleepingComputer kommt mit anderer Zählweise auf 1.541, den größten Patchday in Microsofts Geschichte. Damit hat Microsoft 2026 laut The Register so viele Lücken wie noch nie in einem Jahr gemeldet. Zwei Zero-Days wurden bereits ausgenutzt: eine Lücke in Azure API Management und eine Spoofing-Lücke in Exchange Server. Ob für Exchange schon ein vollständiger Patch bereitsteht, beschreiben die Quellen unterschiedlich. Die gefährlichste neue Lücke heißt NemesIIS (CVE-2026-142748, CVSS 9.8) und betrifft IIS mit ASP.NET Framework: Eine einzige präparierte Anfrage ohne Anmeldung kann Code ausführen, auf Exchange sogar mit SYSTEM-Rechten. Seit am 8. Dezember Details und ein einfacher Exploit erschienen sind, beobachten Sicherheitsfirmen laut BleepingComputer zunehmend Angriffe. Für normale Windows-PCs ohne IIS ist NemesIIS weniger relevant, für Server-Admins aber dringend. Für Heimanwender wichtig: Das Windows-11-Update KB5135566 behebt die Startschleife mit dem alten Brenner-Treiber PxHlpa64.sys, über die wir am 3. Dezember berichtet haben. Bereits betroffene PCs lassen sich über das Quick-Machine-Recovery-Update KB5143112 aus der Wiederherstellung retten. Einige Nutzer melden laut Neowin, dass sich KB5135566 nicht installieren lässt.",
-      "quelle": {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-      },
-      "weitere_links": [
-        {
-          "name": "BleepingComputer: Patch Tuesday Dezember",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
-        },
-        {
-          "name": "SANS ISC",
-          "url": "https://isc.sans.edu/diary/33588"
-        },
-        {
-          "name": "BleepingComputer: Bootschleife behoben",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
-        },
-        {
-          "name": "Neowin: Installationsprobleme",
-          "url": "https://www.neowin.net/news/windows-11-patch-tuesday-update-kb5135566-fails-to-install-for-some-users/"
-        }
-      ],
-      "tags": [
-        "Patchday",
-        "Windows 11",
-        "NemesIIS",
-        "IIS",
-        "ASP.NET",
-        "KB5135566",
-        "Exchange"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T07:58:26.385Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-09-patchday-dezember-nemesiis.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-09-dxvk-3-2-1-mesa-26-3-2",
-      "datum": "2026-12-08T15:07:00+01:00",
-      "label": "News",
-      "bereich": "software",
-      "themen": [
-        "Linux",
-        "Treiber",
-        "Vulkan"
-      ],
-      "kategorie": "Treiber",
-      "titel": "DXVK 3.2.1 umgeht GPU-Hänger auf RTX-50-Karten und behebt Launcher-Fehler, Mesa 26.3.2 bringt Dutzende Treiberkorrekturen",
-      "schlagzeile": "DXVK 3.2.1 stoppt Abstürze auf RTX 50 – Mesa 26.3.2 folgt mit Treiber-Fixes",
-      "kurz": "Die Übersetzungsschicht DXVK, die Valves Proton für DirectX-Spiele auf Linux und SteamOS nutzt, ist in Version 3.2.1 erschienen. Sie umgeht GPU-Hänger auf Nvidias RTX-50-Karten und behebt Fehler in DayZ und Warhammer 40k: Darktide. Parallel ist der Grafiktreiber Mesa 26.3.2 mit vielen Korrekturen erschienen.",
-      "zusammenfassung": "DXVK übersetzt Direct3D 8 bis 11 in Vulkan und ist ein Kernstück von Proton. Version 3.2.1 schaltet laut GamingOnLinux auf Blackwell-GPUs der RTX-50-Serie vorübergehend Descriptor Heaps ab, weil ein Treiberfehler dort GPU-Hänger auslöst. Außerdem behebt das Update einen D3D9-Fehler, der die Launcher von DayZ und Warhammer 40k: Darktide lahmlegte. Ein hängender Shader-Compiler in Black Desert Online und Abstürze vieler Unity-Spiele mit dem Turnip-Treiber für Adreno-GPUs sind ebenfalls behoben. Dawn of War 4 soll mit seinem hohen VRAM-Bedarf besser zurechtkommen. Ab Mittwoch steht zudem Mesa 26.3.2 bereit, laut Phoronix mit Dutzenden Korrekturen an den Intel-, AMD- und Nvidia-Treibern. Einzeln sticht keine Änderung heraus, wer von einem bestimmten Fehler betroffen war, profitiert aber. Neue Proton- und Distributionsversionen übernehmen die Updates in der Regel nach und nach.",
-      "quelle": {
-        "name": "GamingOnLinux",
-        "url": "https://www.gamingonlinux.com/2026/12/dxvk-3-2-1-brings-improvements-for-dawn-of-war-4-dayz-warhammer-40k-darktide-and-more/"
-      },
-      "weitere_links": [
-        {
-          "name": "DXVK auf GitHub",
-          "url": "https://github.com/doitsujin/dxvk/releases"
-        },
-        {
-          "name": "Phoronix: Mesa 26.3.2",
-          "url": "https://www.phoronix.com/news/Mesa-26.3.2-Released"
-        },
-        {
-          "name": "9to5Linux",
-          "url": "https://9to5linux.com/dxvk-3-2-1-fixes-nvidia-blackwell-gpu-hangs-improves-turnip-driver-support"
-        }
-      ],
-      "tags": [
-        "DXVK",
-        "Mesa",
-        "Proton",
-        "SteamOS",
-        "Linux",
-        "RTX 50",
-        "Vulkan"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-10T07:58:26.890Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-09-dxvk-3-2-1-mesa-26-3-2.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-04-trump-tsmc-arizona-spatenstich",
-      "datum": "2026-12-04T17:30:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "TSMC",
-        "Chipfertigung"
-      ],
-      "kategorie": null,
-      "titel": "Trump setzt Spatenstich für die fünfte Ausbaustufe von TSMC Arizona – Teil einer Investition von 265 Milliarden Dollar",
-      "schlagzeile": "TSMC Arizona: Trump setzt Spatenstich für fünfte Ausbaustufe",
-      "kurz": "Präsident Trump hat am Freitag den Spatenstich für die fünfte Phase des TSMC-Campus in Phoenix gesetzt, Teil einer Investition von 265 Milliarden US-Dollar. Jensen Huang war nicht dabei, Nvidia schickte andere Führungskräfte. Trump sagte, TSMC werde wahrscheinlich auch in Texas bauen.",
-      "zusammenfassung": "Der Spatenstich für die fünfte Phase des TSMC-Campus in Phoenix gehört laut Reuters zu einer Investition von 265 Milliarden US-Dollar und gilt als Test für den Plan, modernste Chipfertigung in die USA zurückzuholen. Für die jüngste Ausbaustufe werden laut ABC News und Fox News mehr als 10.000 direkte Arbeitsplätze erwartet. Im Juli hatte TSMC eine Erweiterung seiner US-Investitionen um 100 Milliarden Dollar angekündigt. Die erste Fabrik in Arizona läuft in Serie, die zweite soll im dritten Quartal 2027 starten. Insgesamt soll der Standort aus 12 Fertigungs- und Packaging-Anlagen sowie einem Forschungszentrum bestehen. Nvidia ist TSMCs größter Kunde, Apple folgt dicht dahinter. Jensen Huang reiste nicht mit, Nvidia teilte mit, er sei nach einer Woche in Washington in Santa Clara bei der Arbeit, und andere Führungskräfte vertreten das Unternehmen. Trump sagte am Freitag, TSMC werde wahrscheinlich auch eine Anlage in Texas bauen. TSMC prüft dort laut Reuters eine geplante Fabrik für 22,6 Milliarden Dollar, bei der eine Grundsteuererleichterung entscheidend sei. Mit einer Aktienbewegung von TSMC hat die Meldung in unseren Quellen keinen belegten Zusammenhang.",
-      "quelle": {
-        "name": "Reuters (via Investing.com)",
-        "url": "https://www.investing.com/news/stock-market-news/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push-5066896"
-      },
-      "weitere_links": [
-        {
-          "name": "azfamily: Trump beim TSMC-Spatenstich (Live)",
-          "url": "https://www.azfamily.com/2026/12/03/trump-expected-tsmc-groundbreaking-latest-arizona-expansion/"
-        },
-        {
-          "name": "CBS News: Trump besucht TSMC-Standort in Phoenix",
-          "url": "https://www.cbsnews.com/news/trump-visit-tsmc-semiconductor-facility-phoenix-nvidia/"
-        }
-      ],
-      "tags": [
-        "TSMC",
-        "Arizona",
-        "Trump",
-        "Chipfertigung",
-        "Nvidia"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-04T18:53:51.759Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo of a desert construction site in Arizona at the start of a new building phase: yellow excavator beside freshly turned sandy soil, a row of plain unmarked silver ceremonial shovels upright in a sand mound, orange survey stakes, distant mountains, clear blue sky, teal water tank; no people, no signs, no text.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-04-trump-tsmc-arizona-spatenstich.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-04-nvidia-10q-verspaetung-aktie-minus-8-prozent",
-      "datum": "2026-12-04T15:20:00+01:00",
-      "label": "Leak",
-      "bereich": "finanzen",
-      "themen": [
-        "Nvidia",
-        "SEC"
-      ],
-      "kategorie": null,
-      "zuverlaessigkeit": {
-        "stufe": "mittel-hoch",
-        "hinweis": "Quelle ist ein Reporter von Semafor (ungenannte Quellen), Reuters, CNBC und Bloomberg berichten darüber. Nvidia hat sich nicht geäußert, die SEC lehnte einen Kommentar ab.",
-        "begruendung": "Meldung stammt von Semafor-Reporter Rohan Goswami auf X, von Reuters, Investing.com, Benzinga und CNBC aufgegriffen. Nvidia hat laut Reuters nicht reagiert; ein EconoTimes-Artikel, wonach Nvidia die Einreichung für die kommenden Wochen angekündigt habe, ist nicht durch Nvidia oder die SEC belegt. EDGAR (data.sec.gov) zeigte am 4.12. gegen 19:16 Uhr Wiener Zeit weder 10-Q noch NT 10-Q."
-      },
-      "titel": "Nvidia soll Frist für den Quartalsbericht (10-Q) verpassen – Aktie verliert im Handel rund 9 %",
-      "schlagzeile": "Leak: Nvidia soll 10-Q verspäten – Aktie fällt zeitweise um rund 9 %",
-      "kurz": "Ein Reporter von Semafor meldet, dass Nvidia die Frist für den Quartalsbericht 10-Q bei der US-Börsenaufsicht am Freitag verpasst. Die Aktie fiel daraufhin um bis zu rund 9 %. Nvidia hat sich nicht geäußert, der Grund für die Verspätung ist unbekannt.",
-      "zusammenfassung": "Nvidia soll den am Freitag (4.12.) fälligen Quartalsbericht 10-Q für das dritte Geschäftsquartal nicht rechtzeitig bei der US-Börsenaufsicht SEC einreichen, berichtete ein Semafor-Reporter auf X unter Berufung auf ungenannte Quellen. Der Grund sei nicht bekannt, Nvidia antwortete auf eine Reuters-Anfrage nicht und die SEC lehnte einen Kommentar ab. Die Aktie fiel laut Yahoo Finance bis auf 136,51 Dollar, 9,3 % unter dem Vortagesschluss von 150,57 Dollar (Stand 19:48 Uhr Wiener Zeit, UTC+1); zuletzt notierte sie bei 139,21 Dollar, minus 7,5 %. Der Kurs liegt gemessen am Tagestief rund 43 % unter dem Rekordschluss von 239,24 Dollar (6.10.). Ungewöhnlich ist die Verspätung, weil Nvidia den 10-Q sonst am Tag der Zahlen einreicht. Finanzchefin Colette Kress hatte am Dienstag (1.12.) gesagt, man habe mehr Sorgfalt bei den Risikoangaben gebraucht und der Bericht komme bald. Unternehmen können mit dem Formular 12b-25 fünf zusätzliche Tage beantragen, in diesem Fall bis 9.12. Im SEC-Register EDGAR war am Freitag gegen 19:16 Uhr Wiener Zeit weder ein 10-Q noch eine Verspätungsmeldung gelistet. Ein Artikel von EconoTimes, Nvidia habe die Einreichung für die kommenden Wochen angekündigt, ist durch Nvidia oder die SEC nicht belegt. Hintergrund sind laufende Untersuchungen: Der US-Kongress prüft Nvidias Exportkontrollen und den Verbleib von KI-Chips in China, laut Reuters untersucht die SEC mögliche Bilanzfragen, und S&P Global Ratings stellte Nvidia wegen Zweifeln an der Unabhängigkeit des Verwaltungsrats auf Beobachtung für eine mögliche Herabstufung. Analyst Gil Luria von Davidson hält es für wahrscheinlich, dass Nvidia Angaben zur Aussage von Jensen Huang im Kongress ergänzt und die Verspätung dann nicht wesentlich wäre. Größere Sorge wären Korrekturen früherer Zahlen.",
-      "datum_hinweis": "Alle Kurse sind Zwischenstände vom Handelstag (Freitag, 4.12., 19:48 Uhr Wiener Zeit, UTC+1) laut Yahoo Finance; der Schlusskurs stand bei Redaktionsschluss noch nicht fest.",
-      "quelle": {
-        "name": "Reuters (via Investing.com)",
-        "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539"
-      },
-      "weitere_links": [
-        {
-          "name": "Benzinga: Nvidia fällt um 7,7 %",
-          "url": "https://www.benzinga.com/markets/equities/26/12/63884869/stock-market-today-nvidia-10q-filing-delay-health-care-jobs-report"
-        },
-        {
-          "name": "CFO Dive: Kress zur Verzögerung des 10-Q",
-          "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
-        },
-        {
-          "name": "SEC EDGAR: Nvidia-Einreichungen",
-          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q&dateb=&owner=include&count=10"
-        }
-      ],
-      "tags": [
-        "Nvidia",
-        "10-Q",
-        "SEC",
-        "Aktie",
-        "Quartalsbericht"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-04T18:53:50.822Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm window-light desk: a thick stack of plain unmarked white paper held by a black binder clip with blank yellow sticky tabs beside an unbranded graphics card with two visible axial fans; terracotta plant pot blurred behind; no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-04-nvidia-10q-verspaetung-aktie-minus-8-prozent.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-04-oecd-warnt-ki-korrektur-weltwirtschaft",
-      "datum": "2026-12-04T14:57:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "OECD",
-        "KI-Aktien"
-      ],
-      "kategorie": null,
-      "titel": "OECD warnt: Eine Korrektur bei KI-Aktien könnte das Weltwirtschaftswachstum bremsen",
-      "schlagzeile": "OECD warnt: KI-Kurskorrektur könnte die Weltwirtschaft bremsen",
-      "kurz": "Die OECD hebt ihre Wachstumsprognose leicht an, nennt eine Neubewertung von KI-Aktien aber als großes Risiko. Hohe Schulden und gegenseitige Finanzierungen könnten sie verstärken. Zusammen mit hohen Energiepreisen würde das Wachstum 2027 um rund 0,7 Prozentpunkte drücken.",
-      "zusammenfassung": "Die OECD erwartet in ihrem am Freitag (4.12.) veröffentlichten Wirtschaftsausblick ein globales Wachstum von 3,2 % für 2026 und 3,3 % für 2027 und 2028, etwas mehr als in ihrer Juni-Prognose. Die Weltwirtschaft habe den Energieschock durch den Nahost-Konflikt besser verkraftet als erwartet, auch dank KI-Investitionen. Als großes Risiko nennt die OECD aber eine Neubewertung an den Finanzmärkten, falls die erwarteten Erträge der KI-Investitionen ausbleiben. Wachsende KI-bezogene Schulden und komplexe Finanzierungsmodelle könnten eine Korrektur verstärken und aufs Finanzsystem übergreifen. Simulationen zeigen laut OECD: Dauerhaft hohe Energiepreise zusammen mit einer zusätzlichen Korrektur der Aktienkurse und höheren Risikoaufschlägen könnten das globale Wachstum 2027 um etwa 0,7 und 2028 um etwa 0,6 Prozentpunkte senken. OECD-Generalsekretär Mathias Cormann sagte, die Puffer für den nächsten Schock seien dünn geworden. CNBC verweist darauf, dass am selben Tag ein breiter Tech-Ausverkauf nach Huangs Aussage im Senat und dem Bericht über OpenAIs Umsatz wieder einsetzte.",
-      "quelle": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
-      },
-      "weitere_links": [
-        {
-          "name": "OECD: Pressemitteilung zum Wirtschaftsausblick",
-          "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html"
-        }
-      ],
-      "tags": [
-        "OECD",
-        "KI-Blase",
-        "Wirtschaftsausblick",
-        "Aktienmarkt"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-04T18:53:51.468Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm window-light table: a tall, plausibly balanced stack of bare green circuit boards separated by cardboard spacers, olive and terracotta tones, window and plants blurred behind; no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-04-oecd-warnt-ki-korrektur-weltwirtschaft.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-04-bitcoin-50000-verschluesselung-angst",
-      "datum": "2026-12-04T13:04:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "Bitcoin",
-        "Krypto"
-      ],
-      "kategorie": null,
-      "titel": "Bitcoin fällt nach NSA-Warnung zur Verschlüsselung unter 50.000 US-Dollar – größter Kapitulationstag laut Glassnode",
-      "schlagzeile": "Bitcoin fällt auf 50.000 Dollar – Angst vor KI-Angriffen auf Verschlüsselung",
-      "kurz": "Bitcoin ist nach Warnungen von US-Behörden und Tech-Konzernen zur Verschlüsselung am Donnerstag zweistellig eingebrochen und am Freitag bis an und zeitweise unter die Marke von 50.000 US-Dollar gefallen. Laut Reuters ist das der tiefste Stand seit August 2024. Ein Quantencomputer, der Bitcoin knacken kann, ist nicht bekannt; belegt ist bisher kein Angriff auf Bitcoin.",
-      "zusammenfassung": "Bitcoin ist am Donnerstag (3.12.) zeitweise um fast 14 % eingebrochen und fiel am Freitag (4.12.) unter 50.000 US-Dollar. Um 19:48 Uhr Wiener Zeit (UTC+1) notierte er bei Coinbase bei 49.562,97 Dollar, Yahoo Finance nannte 49.579,11 Dollar und ein Tagestief von 49.509,87 Dollar. Laut Reuters ist das der tiefste Stand seit August 2024, der Kryptomarkt verlor am Freitagvormittag weitere 100 Milliarden Dollar und Bitcoin binnen 48 Stunden rund 15 %. Auslöser war eine gemeinsame Erklärung von NSA, Cybersicherheitsbehörde CISA und dem Nationalen Cyberdirektor vom Mittwoch (2.12.): Die neuesten KI-Modelle hätten schwierige mathematische Probleme gelöst, was Folgen für heute genutzte Verschlüsselung habe. Die Behörden schreiben, das sei derzeit keine unmittelbare, weit verbreitete Bedrohung, nennen aber weder die betroffenen Verfahren noch Bitcoin. Dazu riefen unter anderem OpenAI, Anthropic, Apple, Google, Oracle und Cloudflare in fast gleichlautenden Mitteilungen zum schnellen Umstieg auf Post-Quanten-Verschlüsselung auf. Ein Quantencomputer, der Bitcoin knacken könnte, ist nicht bekannt: Die bisher gebauten Maschinen sind laut Reuters zu klein und fehleranfällig, und laut Decrypt gibt es keinen öffentlich belegten Angriff auf Bitcoins Verschlüsselung. Die Financial Times berichtete außerdem, die Entdeckungen beträfen den Algorithmus RSA nicht; Bitcoin nutzt ohnehin andere Verfahren. Laut Glassnode war Donnerstag der größte Kapitulationstag aller Zeiten, Anleger realisierten 4 Milliarden Dollar Verlust nach dem bisherigen Rekord von 3,2 Milliarden im Juni 2022. Dazu kamen laut CNBC über 2,7 Milliarden Dollar an Liquidationen im gesamten Kryptomarkt. Bitcoin lag zudem schon vorher mehr als 60 % unter dem Rekord von über 126.000 Dollar vom Oktober 2025 und litt laut CNBC unter höheren Zinsen und dem Anleger-Fokus auf KI-Aktien. Ob die Entdeckungen Bitcoin überhaupt betreffen, ist offen.",
-      "datum_hinweis": "Kurse und Prozentwerte laut den genannten Quellen, Stand Freitag (4.12.), 19:48 Uhr Wiener Zeit (UTC+1); sie ändern sich laufend. Die Quellen nennen leicht unterschiedliche Kurse und Tiefstwerte.",
-      "quelle": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
-      },
-      "weitere_links": [
-        {
-          "name": "Reuters (via Investing.com): Bitcoin fällt Richtung 50.000 Dollar",
-          "url": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
-        },
-        {
-          "name": "Reuters: NSA und Tech-Konzerne warnen",
-          "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
-        },
-        {
-          "name": "CISA/NSA/ONCD: Joint Statement (2.12.2026)",
-          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
-        },
-        {
-          "name": "CoinDesk: Die Mathematik hinter der NSA-Warnung",
-          "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning"
-        }
-      ],
-      "tags": [
-        "Bitcoin",
-        "Quantencomputer",
-        "Post-Quanten",
-        "NSA",
-        "Krypto"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-04T18:53:50.362Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Close-up in warm late-morning window light: an old heavy brass padlock with its shackle sprung open on a wooden desk next to a small unbranded black USB device and a few blank round gold-colored metal discs, dusty teal ceramic mug blurred behind. Metaphor for cracked encryption; no symbols, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-04-bitcoin-50000-verschluesselung-angst.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-04-standard-chartered-halbiert-bitcoin-prognosen",
-      "datum": "2026-12-04T11:30:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "Bitcoin",
-        "Analysten"
-      ],
-      "kategorie": null,
-      "titel": "Standard Chartered halbiert langfristige Bitcoin-Prognosen und nennt KI- und Quantenrisiken für ältere Wallets",
-      "schlagzeile": "Standard Chartered halbiert Bitcoin-Prognosen: 2026 nur noch 60.000 Dollar",
-      "kurz": "Die Bank Standard Chartered erwartet Bitcoin Ende 2026 nur noch bei 60.000 statt 100.000 US-Dollar. Als Grund nennt sie KI- und Quantenrisiken für ältere Wallets mit offen liegenden Schlüsseln, nicht für das Netzwerk selbst. Eine Prognose ist eine Einschätzung, keine Tatsache.",
-      "zusammenfassung": "Die Bank Standard Chartered hat am Freitag (4.12.) ihre langfristigen Bitcoin-Prognosen gesenkt, berichtet Reuters (über Investing.com), The Block bestätigt die Zahlen. Für Ende 2026 erwartet Analyst Geoffrey Kendrick nun 60.000 statt 100.000 US-Dollar, für Ende 2027 100.000 statt 200.000 Dollar. Die Ziele für 2028, 2029 und 2030 liegen laut The Block bei 150.000, 200.000 und 250.000 Dollar, jeweils der Hälfte der bisherigen Prognose. Als Grund nennt er die stark gestiegenen wahrgenommenen Risiken durch KI und Quantencomputer für ältere Wallets. Betroffen seien laut Bank rund 2 Millionen Bitcoin in selbst verwahrten Wallets mit offen liegenden öffentlichen Schlüsseln, darunter Coins, die Satoshi Nakamoto zugerechnet werden. The Block gibt zusätzlich an, insgesamt könnten rund 6,5 Millionen Bitcoin gefährdet sein, davon etwa 4,5 Millionen bei großen Verwahrern. Dass das Bitcoin-Netzwerk selbst gefährdet sei, nennt Kendrick weitgehend ein Missverständnis. Schwerer lösbar als bei anderen Netzwerken sei das Problem, weil sich ein Umzug auf neue Wallets bei Bitcoin nicht zentral koordinieren lasse. Ethereum habe dagegen seinen Fahrplan für 2027 und 2028 bekräftigt, laut Kendrick sei es ein Bitcoin-Problem und kein Problem aller digitalen Assets. Mittelfristig bleibt die Bank für digitale Assets optimistisch. Die Financial Times berichtete zudem, die KI-Entdeckungen hätten RSA-2048 nicht gebrochen, und Bitcoin nutzt dieses Verfahren nicht.",
-      "datum_hinweis": "Prognosen einer Bank sind Einschätzungen und können sich ändern. Die Zahlen stammen aus einer Notiz von Geoffrey Kendrick am Freitag (4.12.), wiedergegeben von Reuters (via Investing.com) und The Block.",
-      "quelle": {
-        "name": "Reuters (via Investing.com)",
-        "url": "https://www.investing.com/news/cryptocurrency-news/standard-chartered-warns-of-bitcoin-vulnerabilities-cuts-forecasts-through-2030-5067748"
-      },
-      "weitere_links": [
-        {
-          "name": "The Block: Standard Chartered halbiert Ziele bis 2030",
-          "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"
-        },
-        {
-          "name": "Decrypt: Standard Chartered halbiert langfristige Prognosen",
-          "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
-        }
-      ],
-      "tags": [
-        "Bitcoin",
-        "Standard Chartered",
-        "Prognose",
-        "Quantenrisiko"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-04T18:53:50.673Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm window-light desk: a plain sheet of blank graph paper with a single pencil line sloping downward, a pencil, a calculator with blank keys and blank display, a small black unbranded USB key, terracotta coffee cup blurred behind; no text, no numbers, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-04-standard-chartered-halbiert-bitcoin-prognosen.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-04-openai-umsatzziel-wsj-ki-aktien-fallen",
-      "datum": "2026-12-04T10:13:00+01:00",
-      "label": "Leak",
-      "bereich": "finanzen",
-      "themen": [
-        "OpenAI",
-        "KI-Aktien"
-      ],
-      "kategorie": null,
-      "zuverlaessigkeit": {
-        "stufe": "mittel-hoch",
-        "hinweis": "Basiert auf anonymen Quellen des Wall Street Journal. OpenAI widerspricht nicht direkt, relativiert aber: Interne Ziele könnten schwanken, der Trend sei stark.",
-        "begruendung": "WSJ-Bericht (anonyme Quellen), von CNBC, Yahoo Finance, IBD und Handelsblatt/heise aufgegriffen. OpenAI-Sprecherin nannte Nutzer- und Enterprise-Zahlen, bestritt die 50-Milliarden-Angabe aber nicht."
-      },
-      "titel": "Wall Street Journal: OpenAI liegt mit rund 50 Milliarden Dollar Jahresumsatz fast 20 % unter dem Quartalsziel – KI-Aktien geben nach",
-      "schlagzeile": "Leak: OpenAI soll 20 % hinter dem Umsatzziel liegen – KI-Aktien fallen",
-      "kurz": "Laut Wall Street Journal lag OpenAI Ende November bei rund 50 Milliarden Dollar annualisiertem Umsatz, fast 20 % unter dem internen Ziel fürs vierte Quartal. Daraufhin fielen am Freitag Chip- und Cloud-Aktien deutlich, der Nasdaq verlor zeitweise rund 2,7 %. OpenAI relativiert den Bericht.",
-      "zusammenfassung": "Das Wall Street Journal berichtete am Donnerstagabend (3.12.), OpenAI habe den November mit rund 50 Milliarden Dollar annualisiertem Umsatz beendet. Das seien fast 20 % weniger als das interne Ziel für das vierte Quartal und kaum mehr als Ende September. Laut CNBC ließ das Wachstum nach dem verhaltenen Start des Modells GPT-6.2 nach. OpenAI hatte Investoren laut CNBC gesagt, Ende September rund 50 Milliarden erreicht zu haben, weniger als die zuvor oft genannten 68 Milliarden. Eine OpenAI-Sprecherin verwies auf 1,2 Milliarden wöchentliche ChatGPT-Nutzer, einen verdoppelten Umsatz im Unternehmensgeschäft im dritten Quartal und eine wachsende Werbesparte. Eine Quelle sagte CNBC, interne Ziele könnten schwanken. Am Freitag (4.12.) lag der Nasdaq um 19:49 Uhr Wiener Zeit (UTC+1) laut Yahoo Finance 2,3 % im Minus, das Tagestief lag bei minus 2,7 %. CoreWeave verlor 11,6 %, Nebius 11,1 %, Iren 9,9 %, Arm 9,0 %, AMD 8,3 %, Broadcom 7,7 % und Intel 5,1 %. Oracle fiel um 9,8 % (97,12 Dollar), weil OpenAI mit rund 300 Milliarden Dollar über etwa fünf Jahre sein Ankerkunde für die KI-Cloud ist und Oracle den Ausbau großteils mit Schulden bezahlt. OpenAI hat laut Investor's Business Daily insgesamt rund 750 Milliarden Dollar an mehrjährigen Rechenzusagen gemacht. Nvidia fiel gleichzeitig wegen der Meldung zum Quartalsbericht, die Verluste lassen sich also nicht allein OpenAI zuordnen. Ein flacher Monat kann ein Ausreißer sein, und die Angaben beruhen auf anonymen Quellen.",
-      "datum_hinweis": "Prozentwerte sind Zwischenstände vom Handelstag (Freitag, 4.12., 19:49 Uhr Wiener Zeit, UTC+1) laut Yahoo Finance; sie ändern sich bis Handelsschluss.",
-      "quelle": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-      },
-      "weitere_links": [
-        {
-          "name": "Investor's Business Daily: Oracle und CoreWeave unter Druck",
-          "url": "https://www.investors.com/news/technology/oracle-stock-openai-coreweave-stock-ai-fears/"
-        },
-        {
-          "name": "Yahoo Finance: OpenAI-Sorgen belasten den KI-Handel",
-          "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
-        },
-        {
-          "name": "Motley Fool: Warum die Oracle-Aktie fällt",
-          "url": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/"
-        }
-      ],
-      "tags": [
-        "OpenAI",
-        "Oracle",
-        "CoreWeave",
-        "KI-Aktien",
-        "Nasdaq"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-04T18:53:51.112Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Warm golden-hour documentary photo inside a large data center hall under construction: sunlight through an open loading door across a concrete floor, rows of black steel server racks partly filled and partly empty, cable trays overhead, pallet with plain cardboard boxes, coil of teal cable; no people, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-04-openai-umsatzziel-wsj-ki-aktien-fallen.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-04-cyber-quanten-aktien-krypto-faellt",
-      "datum": "2026-12-04T10:00:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "Cybersecurity",
-        "Quanten"
-      ],
-      "kategorie": null,
-      "titel": "Cybersecurity- und Quantenaktien legen zu, während Kryptowährungen fallen – „quantensichere“ Coins gefragt",
-      "schlagzeile": "Cyber- und Quantenaktien springen, während Krypto abstürzt",
-      "kurz": "Die Verschlüsselungs-Warnung vom Mittwoch hat Börse und Kryptomarkt in entgegengesetzte Richtungen geschickt. Aktien von Sicherheitsfirmen und Quantencomputing-Anbietern stiegen am Donnerstag um mehr als 13 %, während die meisten Kryptowährungen fielen. Nur Coins mit Quantenschutz-Versprechen legten zu.",
-      "zusammenfassung": "Die Warnung vor KI-Fortschritten bei der Verschlüsselung hat am Donnerstag (3.12.) nicht nur Bitcoin getroffen, sie hat auch Aktien gewinnen lassen. Laut Reuters stiegen die Papiere der US-Sicherheitsfirmen CrowdStrike und Palo Alto Networks um mehr als 13 %. Quantencomputing-Aktien zogen ebenfalls an: D-Wave Quantum legte um 13 % zu, IonQ um mehr als 20 %. Am Kryptomarkt flüchteten Anleger in Coins, die sich als quantensicher bezeichnen. Laut Reuters stieg Zcash binnen 24 Stunden um rund 30 %, das kleinere Token Quantus um fast 40 % und NEAR um knapp 10 %, was etwa 500 Millionen Dollar Marktwert entspricht (Daten von CoinMarketCap). Ether fiel dagegen auf ein 20-Monats-Tief und erholte sich nur leicht. Martin Moloney vom Financial Stability Board sagte, Aufseher kämen mit der Geschwindigkeit der Cyber- und Quantenbedrohungen kaum hinterher. Cloudflare-Chef Matthew Prince hatte zuerst eindringlich gewarnt, löschte einen Post und erklärte später, man sei nicht verloren und habe Zeit, bevor mögliche Verfahren veröffentlicht werden. Was genau entdeckt wurde, ist weiter nicht öffentlich.",
-      "datum_hinweis": "Prozentwerte sind Tages- bzw. 24-Stunden-Bewegungen laut Reuters und können je nach Zeitfenster und Datenquelle abweichen.",
-      "quelle": {
-        "name": "Reuters (via Investing.com)",
-        "url": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
-      },
-      "weitere_links": [
-        {
-          "name": "Reuters: NSA und Tech-Konzerne warnen",
-          "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
-        },
-        {
-          "name": "Investing.com: Quanten- und Sicherheitsaktien steigen",
-          "url": "https://www.investing.com/news/stock-market-news/quantum-security-stocks-rally-as-crypto-shares-sink-on-encryption-warning-5063963"
-        }
-      ],
-      "tags": [
-        "Cybersecurity",
-        "Quantencomputing",
-        "CrowdStrike",
-        "IonQ",
-        "Krypto"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-04T18:53:50.511Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photograph of a gold-and-copper quantum computer dilution refrigerator with tiered gold plates and bundled cables inside a real research lab, bright window behind, small teal lab cart in the blurred background; no people, no text, no logos.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-04-cyber-quanten-aktien-krypto-faellt.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-03-anthropic-nasdaq-100-aufnahme",
-      "datum": "2026-12-04T02:18:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "Anthropic",
-        "Nasdaq-100"
-      ],
-      "kategorie": null,
-      "titel": "Anthropic zieht per Fast-Entry-Regel in den Nasdaq-100 ein – Aktie schließt 8 % im Plus",
-      "schlagzeile": "Anthropic zieht am 21.12. in den Nasdaq-100 ein",
-      "kurz": "Die Nasdaq hat angekündigt, Anthropic vor Handelsbeginn am 21. Dezember in den Nasdaq-100 aufzunehmen. Die Aktie schloss am Donnerstag 8 % höher bei 121,04 US-Dollar. Der Einzug läuft über die Schnellregel für neu notierte Unternehmen.",
-      "zusammenfassung": "Anthropic wird in den Nasdaq-100 aufgenommen, teilte die Nasdaq am Donnerstagabend (3.12.) mit. Die Aufnahme gilt vor Handelsbeginn am Montag (21.12.) und läuft über die Fast-Entry-Regel, die neu notierten Unternehmen den Einzug schon nach 15 Handelstagen erlaubt. Die Anthropic-Aktie schloss am Donnerstag 8 % höher bei 121,04 US-Dollar und damit über dem Eröffnungskurs von 111,50 Dollar am ersten Handelstag, nachbörslich legte sie um etwa 2 % zu. Laut CNBC sind an den Index mehr als 800 Milliarden Dollar Vermögen gekoppelt, die Aufnahme kann daher Nachfrage von Indexfonds und ETFs auslösen. SpaceX hat nach seinem Börsengang im Juni dieselbe Regel genutzt. Weitere Zugänge und Abgänge der jährlichen Neuordnung gibt die Nasdaq nach Handelsschluss am 11.12. bekannt. Beim Börsengang lag die Bewertung laut CNBC bei rund 1,5 Billionen Dollar (voll verwässert). Rivale OpenAI steht dagegen unter Druck, weil sein Umsatz laut Wall Street Journal hinter den Zielen zurückliegt.",
-      "datum_hinweis": "Kurse laut CNBC, Handelsschluss Donnerstag (3.12.) New Yorker Zeit; die Aktie hat am Freitag weiter gehandelt.",
-      "quelle": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
-      },
-      "weitere_links": [
-        {
-          "name": "Reuters (via StreetInsider): Anthropic sichert sich Nasdaq-100-Platz",
-          "url": "https://www.streetinsider.com/Reuters/Anthropic+secures+Nasdaq+100+spot+after+volatile+post-IPO+ride/27436264.html"
-        },
-        {
-          "name": "Nasdaq: Methodik des Nasdaq-100",
-          "url": "https://indexes.nasdaqomx.com/docs/Methodology_NDX_Effective_May_1_2026.pdf"
-        }
-      ],
-      "tags": [
-        "Anthropic",
-        "Nasdaq-100",
-        "Börsengang",
-        "Indexfonds"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-04T18:53:51.267Z"
-      },
-      "ki_unterstuetzt": true,
-      "img_prompt": "Documentary hardware photograph, as shot by a tech journalist for a hardware review: real camera look (full-frame mirrorless camera, 35mm or 50mm lens at f/2.8, natural shallow depth of field), warm natural daylight from a window (late-morning sun, gently golden), natural rich colors with healthy saturation, warm honey-toned wood and paper, one small muted accent color in the scene (dusty teal, terracotta or olive object), colors like a well-exposed photo straight from a good camera, not desaturated, not washed out, not grey, realistic materials with fine dust, fingerprints, small scratches and slight wear, ordinary real-world surroundings slightly out of focus, calm uncluttered composition with the subject slightly off-center, mild lens vignetting and subtle sensor noise, not retouched. No neon, no glow effects, no glossy CGI or 3D-render look, no floating objects, no impossible or nonsensical details, no visible text, letters, numbers, logos, brand names or readable labels anywhere (all stickers and screens blank or unreadably out of focus), no people's faces. 16:9 landscape. Documentary photo: a polished brass hand bell with a dark wooden handle on a plain wooden podium in a bright empty hall with stone floor, window light, teal curtain far in background; no screens, no people, no text.",
-      "bild": {
-        "datei": "assets/img/news/2026-12-03-anthropic-nasdaq-100-aufnahme.webp",
         "ki_generiert": true
       }
     }
