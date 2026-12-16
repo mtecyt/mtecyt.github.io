@@ -24,6 +24,26 @@
     return list.slice(0, TOP_N);
   }
 
+  var NEU_MAX = 3;
+  function neuVonMtec() {
+    var list = Array.isArray(w.MTEC_NEU_VON_MTEC) ? w.MTEC_NEU_VON_MTEC.slice() : [];
+    list = list.filter(function (x) { return x && x.titel && x.link; });
+    if (!list.length) return "";
+    list.sort(function (a, b) { return String(b.datum || "").localeCompare(String(a.datum || "")); });
+    var en = I18N().code === "en";
+    function pick(x, k) { return (en && x[k + "_en"]) || x[k] || ""; }
+    function datum(d) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || "")); return m ? m[3] + "." + m[2] + "." + m[1] : ""; }
+    return '<div class="hot-neu"><h3 class="hot-neu-title">' + esc(en ? "New from M-TEC" : "Neu von M-TEC") + "</h3><ul>" +
+      list.slice(0, NEU_MAX).map(function (x) {
+        var href = I18N().explicit && I18N().explicit() && I18N().withLang ? I18N().withLang(x.link) : x.link;
+        return '<li><a href="' + esc(href) + '">' +
+          '<span class="hot-item-title">' + esc(pick(x, "titel")) + "</span>" +
+          (pick(x, "text") ? '<span class="hot-neu-text">' + esc(pick(x, "text")) + "</span>" : "") +
+          (datum(x.datum) ? '<span class="hot-item-meta">' + esc(datum(x.datum)) + "</span>" : "") +
+          "</a></li>";
+      }).join("") + "</ul></div>";
+  }
+
   function paintHotNews() {
     var el = document.getElementById("hot-news");
     if (!el) return;
@@ -42,7 +62,7 @@
       }).join("") + "</ol>";
     }
     el.hidden = false;
-    el.innerHTML = "<h2>" + esc(t("hot_section_a")) + "</h2>" +
+    el.innerHTML = neuVonMtec() + "<h2>" + esc(t("hot_section_a")) + "</h2>" +
       '<p class="hot-lead">' + esc(t("hot_lead_a")) + "</p>" + body;
   }
 

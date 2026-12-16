@@ -53,3 +53,11 @@
 @media (prefers-reduced-motion:reduce){
   .news-card.hot-flash{animation:none;outline:2px solid var(--accent)}
 }
+
+/* „Neu von M-TEC“ – angepinnte eigene Releases oben in der HOT-NEWS-Box */
+.hot-news .hot-neu{margin:0 0 14px;padding:0 0 12px;border-bottom:1px solid rgba(230,160,60,.28)}
+.hot-news .hot-neu-title{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;margin:0 0 6px;color:var(--hot-a)}
+.hot-news .hot-neu ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.hot-news .hot-neu a{background:var(--hot-a-dim)}
+.hot-news .hot-neu a:hover{background:rgba(230,160,60,.26)}
+.hot-news .hot-neu-text{display:block;font-size:.8rem;color:var(--muted);line-height:1.4;margin-top:2px}

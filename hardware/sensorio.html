@@ -6,10 +6,10 @@
 <title data-i18n="tfbafd316dd">MTec Sensorio – Downloads – M-TEC</title>
 <meta name="description" content="MTec Sensorio (Beta): schlanker Hardware-Monitor für Windows 10/11 x64 von M-TEC – alle Versionen zum Download mit Patchnotizen und Prüfsummen." data-i18n-attr="content:t8015509e2d">
 <link rel="icon" href="assets/img/gpu-tycoon-icon.png">
-<link rel="stylesheet" href="assets/style.css?v=ec11dbfda1fa">
-<link rel="stylesheet" href="assets/versionen.css?v=ec11dbfda1fa">
-<link rel="stylesheet" href="assets/sensorio.css?v=ec11dbfda1fa">
-<script src="assets/i18n.js?v=ec11dbfda1fa"></script>
+<link rel="stylesheet" href="assets/style.css?v=55537c34c57d">
+<link rel="stylesheet" href="assets/versionen.css?v=55537c34c57d">
+<link rel="stylesheet" href="assets/sensorio.css?v=55537c34c57d">
+<script src="assets/i18n.js?v=55537c34c57d"></script>
 </head>
 <body>
 <header class="site-header"><div class="wrap">
@@ -31,7 +31,7 @@
 <div class="sens-title"><h1 translate="no">MTec Sensorio</h1><span class="sens-beta" data-i18n="tf03b60f7e5">Beta</span></div>
 <p class="lead" data-i18n="tfcb7a19136">Schlankes, ressourcensparendes Windows-Tool (10/11 x64) für CPU und GPU (GeForce, Radeon, Intel). Zeigt Name, Takt in MHz, Verbrauch in Watt, Temperatur und Last, außerdem RAM und einen FPS-Benchmark. Leichte Alternative zu großen Monitoring-Tools.</p>
 <p class="sens-beta-note" data-i18n="t10b757e6dd">Beta: Tests auf echter Hardware stehen noch aus.</p>
-<p class="btn-row"><a class="btn" href="#v-1-2-0" data-i18n="t5ec7d69240">Zur aktuellen Version 1.2.0</a>
+<p class="btn-row"><a class="btn" href="#v-1-3-1" data-i18n="t57cdea2662">Zur aktuellen Version 1.3.1</a>
 <a class="btn ghost" href="downloads.html#programme" data-i18n="t6df4e87422">Zurück zu Downloads</a></p>
 </div></div>
 
@@ -49,17 +49,57 @@
 <h2 data-i18n="taf49941c6e">Alle Versionen</h2>
 </div>
 <nav class="ver-jump" aria-label="Alle Versionen" data-i18n-attr="aria-label:taf49941c6e">
-<a class="is-latest" href="#v-1-2-0" translate="no">1.2.0</a>
+<a class="is-latest" href="#v-1-3-1" translate="no">1.3.1</a>
+<a href="#v-1-2-0" translate="no">1.2.0</a>
 <a href="#v-1-1-0" translate="no">1.1.0</a>
 <a href="#v-1-0-0" translate="no">1.0.0</a>
 </nav>
 
 <div class="ver-list">
+<article class="ver" id="v-1-3-1">
+<header class="ver-head">
+<div class="ver-kicker">
+<h3 class="ver-id" translate="no">Version 1.3.1</h3>
+<span class="ver-badge apk" data-i18n="tff637165ee">Aktuell</span><span class="sens-beta" data-i18n="tf03b60f7e5">Beta</span>
+</div>
+</header>
+<h4 class="ver-sub" data-i18n="t821f976bed">Downloads für Windows 10/11 x64</h4>
+<ul class="sens-dl">
+<li>
+<p class="sens-dl-name"><span data-i18n="t0e696640a2">Klein</span> <span class="sens-dl-size" data-i18n="t7ec7d3582f">2,5 MB (2.476.061 Bytes)</span></p>
+<p class="sens-dl-req" data-i18n="tf879547363">Braucht die .NET 8 Desktop Runtime (x64).</p>
+<a class="btn" href="https://github.com/mtecyt/mtecyt.github.io/releases/download/sensorio-v1.3.1/MTecSensorio-v1.3.1-win-x64-klein.zip" download data-i18n="t89648df41c">Herunterladen: MTecSensorio-v1.3.1-win-x64-klein.zip</a>
+<p class="sens-sha" data-i18n="t33e3b82d20">SHA-256<code translate="no">c4e52f5d0ab423cdbac9d16ad994882fb2db72335d6ffa3a1948fd0d3b17a501</code></p>
+</li>
+<li>
+<p class="sens-dl-name"><span data-i18n="t8212f72892">Eigenständig</span> <span class="sens-dl-size" data-i18n="tbf735b2585">62,9 MB (62.932.191 Bytes)</span></p>
+<p class="sens-dl-req" data-i18n="t96663cbae0">Eigenständig, keine zusätzliche Installation nötig.</p>
+<a class="btn ghost" href="https://github.com/mtecyt/mtecyt.github.io/releases/download/sensorio-v1.3.1/MTecSensorio-v1.3.1-win-x64.zip" download data-i18n="t736cfcdc0a">Herunterladen: MTecSensorio-v1.3.1-win-x64.zip</a>
+<p class="sens-sha" data-i18n="t5247a7f262">SHA-256<code translate="no">5c2225def6f8f1e1786d39c3e8d9de540fe9bc3eefc711c03ee1212782b18c94</code></p>
+</li>
+</ul>
+<p class="sens-release" data-i18n="t72f970aa52">Release auf GitHub: <a href="https://github.com/mtecyt/mtecyt.github.io/releases/tag/sensorio-v1.3.1" target="_blank" rel="noopener" translate="no">sensorio-v1.3.1 ↗</a> · <a href="assets/sensorio/SHA256SUMS-v1.3.1.txt">SHA256SUMS.txt</a></p>
+<h4 class="ver-sub" data-i18n="tb2b1ab9ea7">Patchnotizen</h4>
+<ul class="ver-notes">
+<li data-i18n="ta98b387f85"><b>V-Sync und FPS-Limits werden zuverlässiger erkannt:</b> Bottleneck Mark erkennt V-Sync am Spiel selbst und liest die echte Bildwiederholrate des Spiel-Monitors – auch krumme Werte wie 143,98 oder 59,94 Hz.</li>
+<li data-i18n="t754782c992"><b>Beliebige FPS-Limits:</b> Sammeln sich mindestens 60 % der Frames bei einem einzigen FPS-Wert und hat die GPU noch Luft, wird das als FPS-Limit erkannt – egal bei welchem Wert, z. B. 117 oder 200.</li>
+<li data-i18n="t0698ab3e49"><b>Warnung im Live-Fenster</b> bei aktivem V-Sync oder erkanntem FPS-Limit.</li>
+<li data-i18n="t7cddbb9916"><b>Bereinigter Bericht:</b> nennt Limit-Art und -Wert; CPU- und GPU-Anteile werden nur über die Zeit ohne Limit gerechnet. War mehr als die Hälfte der Zeit ein Limit aktiv, heißt es: Ergebnis nicht aussagekräftig.</li>
+<li data-i18n="tc0516013ae"><b>Auch im normalen Benchmark:</b> Ergebnis-Karte und Zusammenfassung nennen die Bildwiederholrate und weisen auf erkanntes V-Sync oder FPS-Limit hin.</li>
+</ul>
+<h4 class="ver-sub" data-i18n="t178a0fd4ee">Enthalten aus Version 1.3.0 (nicht separat veröffentlicht)</h4>
+<ul class="ver-notes">
+<li data-i18n="t2f6d1ba8d9"><b>Bottleneck Mark:</b> neues kleines Live-Fenster, das in Klartext zeigt, ob gerade ein GPU-Limit, ein CPU-Limit oder ein FPS-Cap/V-Sync vorliegt – mit Bericht nach jedem Lauf.</li>
+<li data-i18n="tdfe4bbbb2e"><b>Overlay-Modus für Spiele:</b> legt sich halbtransparent und klick-durchlässig über das Spiel – ohne Hook und ohne Injection.</li>
+<li data-i18n="t3595a9363f"><b>Neues Logo-Icon:</b> das Sensorio-„S“ als App- und Fenster-Icon.</li>
+</ul>
+</article>
+
 <article class="ver" id="v-1-2-0">
 <header class="ver-head">
 <div class="ver-kicker">
 <h3 class="ver-id" translate="no">Version 1.2.0</h3>
-<span class="ver-badge apk" data-i18n="tff637165ee">Aktuell</span><span class="sens-beta" data-i18n="tf03b60f7e5">Beta</span>
+<span class="sens-beta" data-i18n="tf03b60f7e5">Beta</span>
 </div>
 </header>
 <h4 class="ver-sub" data-i18n="t821f976bed">Downloads für Windows 10/11 x64</h4>
@@ -167,7 +207,7 @@
 <div><a href="archiv.html" data-i18n="t83c33d3e51">News-Archiv</a> · <a href="quellen.html" data-i18n="t606e08cdd5">Quellenliste</a> · <a href="impressum.html" data-i18n="t5c3175413b">Impressum</a> · <a href="datenschutz.html" data-i18n="t606838b247">Datenschutz</a> · <a href="https://mtecyt.github.io/gpu-tycoon/privacy/" data-i18n="tdf00029c14">Datenschutz GPU Tycoon (App)</a></div>
 <div style="flex-basis:100%" data-i18n="tce05a1577e">Inhalte teilweise KI-gestützt erstellt. Alle Markennamen gehören ihren Inhabern.</div>
 </div></footer>
-<script src="assets/app.js?v=ec11dbfda1fa" defer></script>
+<script src="assets/app.js?v=55537c34c57d" defer></script>
 
 </body>
 </html>
