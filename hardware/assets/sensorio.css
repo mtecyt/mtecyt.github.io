@@ -42,3 +42,9 @@
 @media (max-width:480px){.download-card img.sens-card-logo{width:110px;height:110px}}
 @media (max-width:760px){.sens-hero.tycoon-hero{grid-template-columns:280px 1fr;gap:28px}}
 @media (max-width:640px){.sens-hero.tycoon-hero{grid-template-columns:1fr;gap:22px}.sens-logo{width:240px}}
+
+/* Download-Zähler (assets/download-counter.js): klein, dezent; unsichtbar bis die Zahlen da sind */
+.dl-count{color:var(--muted);font-size:.82rem;font-weight:500;font-variant-numeric:tabular-nums}
+.dl-count[hidden]{display:none}
+p.dl-count{margin:6px 0 0}
+p.dl-count-total{margin-top:10px}
