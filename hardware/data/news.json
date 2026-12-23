@@ -7,6 +7,268 @@
   },
   "eintraege": [
     {
+      "id": "2026-12-23-rtx-3070-ti-neuauflage-deutschland-620-euro",
+      "datum": "2026-12-23T15:30:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "Nvidia",
+        "GPU",
+        "RTX 3070 Ti",
+        "MSI"
+      ],
+      "titel": "MSI-Neuauflagen der Geforce RTX 3070 Ti mit 320 Watt TDP tauchen ab 620 Euro in deutschen Shops und bei Geizhals auf",
+      "schlagzeile": "RTX 3070 Ti: Neuauflage mit 320 Watt ab 620 Euro im deutschen Handel",
+      "kurz": "Nach Gainward in China listet nun auch MSI zwei neu aufgelegte Modelle der Geforce RTX 3070 Ti, die bereits in deutschen Preisvergleichen auftauchen. Die TDP steigt von 290 auf 320 Watt, was laut Berichten auf eine beschnittene GA102-GPU hindeutet. Zwei deutsche Händler führen die OC-Variante ab 620 Euro, allerdings noch nicht lieferbar.",
+      "zusammenfassung": "Die Geforce RTX 3070 Ti kehrt unerwartet in den deutschen Handel zurück. Laut PC Games Hardware hat MSI auf seiner globalen Webseite die beiden neuen Modelle Geforce RTX 3070 Ti Ventus 3X Plus 8G und Ventus 3X Plus 8G OC gelistet. Beide Karten wurden am 21. und 22. Dezember auch in die Datenbank des Preisvergleichs Geizhals aufgenommen. Gegenüber den ursprünglichen Ventus-Modellen von 2021 steigt die TDP von 290 auf 320 Watt. Wie schon bei einer kurz zuvor in China aufgetauchten Gainward-Neuauflage deutet das laut Videocardz auf den Einsatz von GA102-150-KCD-Chips hin, die ursprünglich für die RTX 3080 Ti gefertigt wurden. Auch die veränderte Backplate, die Kondensatoranordnung und die Produktnummer V389-483R sprechen für ein angepasstes GA102-Platinenlayout. An den Kerndaten ändert sich hingegen nichts: Es bleiben 6.144 CUDA-Kerne, 8 GiB GDDR6X-Speicher am 256-Bit-Interface sowie Boost-Taktraten von 1.770 beziehungsweise 1.800 MHz. Zwei deutsche Shops – Bora Computer und PC:Media Store – listen das OC-Modell für 620 Euro beziehungsweise 664,90 Euro, beide jedoch ohne Verfügbarkeit. Weder den verwendeten Chip noch einen konkreten Verkaufsstart hat MSI bisher offiziell bestätigt.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-rtx-3070-ti-neuauflage-deutschland-620-euro.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "PC Games Hardware (PCGH)",
+        "url": "https://www.pcgameshardware.de/Geforce-RTX-3070-Ti-Grafikkarte-277502/News/Neuauflage-mit-320-Watt-ab-620-Euro-im-deutschen-Handel-1563140/",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:30.460Z"
+      }
+    },
+    {
+      "id": "2026-12-23-amd-noexcuse-mod-multi-frame-gen-rx-6000-7000",
+      "datum": "2026-12-23T15:30:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "AMD",
+        "GPU",
+        "FSR",
+        "Radeon"
+      ],
+      "titel": "Community-Mod NoExcuse bringt ML-gestützte 6x-Multi-Frame-Generation und RX-9000-Upscaling auf Radeon RX 6000, RX 7000 und RX 9000",
+      "schlagzeile": "NoExcuse-Mod bringt 6x-Frame-Gen und RX-9000-Upscaling auf RX 6000 & 7000",
+      "kurz": "Mit der Community-Mod NoExcuse von Entwickler Umut Can Çil erhalten ältere AMD-Grafikkarten der Serien Radeon RX 6000 und RX 7000 eine ML-gestützte Multi-Frame-Generation bis Faktor 6 sowie das Upscaling der RX-9000-Reihe. Auch RX-9000-Besitzer profitieren vom erweiterten Multi-Frame-Gen. Wegen DLL-Injektion eignet sich die Mod derzeit nur für Einzelspieler-Titel.",
+      "zusammenfassung": "Während AMD seine neuesten FSR-Funktionen bislang nicht offiziell auf alle älteren Grafikkarten-Generationen gebracht hat, springt nun die Community ein. Laut Tom's Hardware hat Entwickler Umut Can Çil das Mod-Paket NoExcuse mit eigenem Launcher veröffentlicht. Die Variante NoExcuse-FG erweitert die Frame-Generation auf RDNA-2- und RDNA-3-Karten (Radeon RX 6000 und RX 7000) auf bis zu fünf generierte Zwischenbilder (6x) und nutzt dafür Shader-Pakete auf Basis des ML-Algorithmus der RX-9000-Serie. Standardmäßig unterstützt AMD auf diesen Karten nur ein Zwischenbild (2x) mit einem analytischen Verfahren; auch RX-9000-Karten erhalten über die Mod bis zu 6x Multi-Frame-Generation. Die zweite Variante, NoExcuse-SR, portiert das Upscaling der RX-9000-Reihe in drei im Spiel umschaltbaren Modi („FSR4+“, „FSR-“ und „FSR4- Lite“) auf ältere Karten und nutzt dazu ein quantisiertes Hybridmodell aus FP16 und INT8. Beide Module lassen sich getrennt nutzen oder kombinieren und unterstützen bereits Optiscaler. Da NoExcuse keine AMD-DLLs mitliefert, müssen Nutzer diese selbst bereitstellen. Außerdem weist der Entwickler darauf hin, dass DLL-Injektion Anti-Cheat-Systeme auslöst – die Mod ist daher vorerst nur für Singleplayer-Spiele gedacht und noch in einem frühen Stadium.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-amd-noexcuse-mod-multi-frame-gen-rx-6000-7000.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:30.755Z"
+      }
+    },
+    {
+      "id": "2026-12-23-nvidia-a30x-cuda-kerne-verdoppelt-raspberry-pi",
+      "datum": "2026-12-23T06:00:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "Nvidia",
+        "GPU",
+        "CUDA",
+        "Raspberry Pi"
+      ],
+      "titel": "Techniker verdoppelt mit einem 5-Euro-Raspberry-Pi-Pico die aktiven CUDA-Kerne auf Nvidias Server-GPU A30X auf 7.168",
+      "schlagzeile": "Hardware-Hack: 5-Euro-Raspberry-Pi verdoppelt CUDA-Kerne auf Nvidia A30X",
+      "kurz": "Mit einem rund fünf Euro teuren Raspberry Pi Pico hat der Techniker Greg Sky auf einer Nvidia A30X die Zahl der aktiven CUDA-Kerne von 3.584 auf 7.168 verdoppelt. Damit besitzt die modifizierte Server-GPU sogar mehr aktive Recheneinheiten als eine Nvidia A100. Das 230-Watt-Power-Limit bremst den realen Leistungsgewinn jedoch aus.",
+      "zusammenfassung": "Ein ungewöhnlicher Hardware-Hack sorgt in der GPU-Szene für Aufsehen. Wie ComputerBase berichtet, hat der auf Nvidia-Grafikkarten spezialisierte Techniker Greg Sky am 19. Dezember auf X gezeigt, wie er auf einer Server-Karte vom Typ Nvidia A30X die aktiven Streaming-Multiprozessoren von 56 auf 112 verdoppelt hat. Damit stehen statt 3.584 nun 7.168 CUDA-Kerne und 448 statt 224 Tensor-Kerne bereit – sogar mehr als auf einer regulären Nvidia A100 (6.912 CUDA-Kerne), die denselben GA100-Chip nutzt. Zusätzlich wurde ein weiterer Hardware-Videodecoder (NVDEC) freigeschaltet, während der 24 GB große HBM2e-Speicher unverändert blieb. Auf den Fotos ist ein aufgeklebter Raspberry Pi (vermutlich ein Pico 2) mit dünnen Drähten an der Kartenrückseite zu sehen, was auf eine sogenannte Voltage Fault Injection hindeutet. Dabei wird die Versorgungsspannung kurzzeitig manipuliert, um Schutzmechanismen des Chips zu umgehen. In ersten Messungen erreichte die Karte 16,2 TFLOPS bei FP32 – rund 57 Prozent mehr als im Datenblatt der A30X – sowie 147,6 TFLOPS bei FP16 auf den Tensor-Kernen. Weil sich GPU und BlueField-2-Netzwerkprozessor das Power-Limit von 230 Watt teilen, verdoppelt sich die Leistung in der Praxis nicht. Wie Sky genau vorgegangen ist und ob die Freischaltung dauerhaft erhalten bleibt, ist bisher offen.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-nvidia-a30x-cuda-kerne-verdoppelt-raspberry-pi.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/grafikkarten/hardware-hack-5-euro-raspberry-pi-verdoppelt-nvidias-cuda-kerne.100959/",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:31.007Z"
+      }
+    },
+    {
+      "id": "2026-12-23-kotor-remake-kein-day-one-game-pass",
+      "datum": "2026-12-22T20:32:00+01:00",
+      "bereich": "games",
+      "label": "News",
+      "themen": [
+        "Star Wars",
+        "KOTOR",
+        "Xbox Game Pass",
+        "Switch 2"
+      ],
+      "titel": "Saber-Interactive-CEO Matt Karch bestätigt: Star Wars: Knights of the Old Republic Remake erscheint nicht zum Start im Xbox Game Pass",
+      "schlagzeile": "Star Wars: KOTOR-Remake kommt doch nicht zum Start in den Xbox Game Pass",
+      "kurz": "Obwohl im geleakten Trailer zum Star-Wars-KOTOR-Remake das Logo des Xbox Game Pass zu sehen war, erscheint das Spiel nicht zum Start im Abo. Saber-Interactive-CEO Matt Karch bestätigte das nun in einem Interview und erklärte, man wisse nicht, wie das Logo ans Trailer-Ende geraten sei. Einen konkreten Erscheinungstermin gibt es weiterhin nicht.",
+      "zusammenfassung": "Rund um den ersten großen Trailer zum Remake von Star Wars: Knights of the Old Republic reißt die Pechsträhne für Entwickler Saber Interactive nicht ab. Nachdem ein vorzeitiger Leak das Studio laut Berichten bereits einen prominenten Platz bei den Game Awards gekostet hatte, sorgt nun das Ende desselben Trailers für Korrekturen. Dort war das Logo des Xbox Game Pass eingeblendet, was auf einen Day-One-Start im Microsoft-Abo hindeutete. In einem Interview mit The Game File, über das TechPowerUp unter Berufung auf Insider Gaming berichtet, stellte Saber-CEO Matt Karch nun klar: Das KOTOR-Remake werde definitiv kein Day-One-Titel im Xbox Game Pass. Karch zeigte sich wenig begeistert über den Fehler und erklärte, er habe keine Ahnung, wie der Hinweis an das Ende des Trailers gelangt sei. Schon zuvor hatte Saber-COO Tim Willits betont, dass weder ein Erscheinungstermin feststehe noch ein Day-One-Vertrag für den Game Pass unterzeichnet worden sei. Auf welchen Plattformen das Rollenspiel erscheinen soll, nimmt dagegen weiter Form an: Nintendo of America bewarb den Titel am 23. Dezember auf X auch offiziell für die Nintendo Switch 2.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-kotor-remake-kein-day-one-game-pass.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356060/star-wars-kotor-skips-day-one-xbox-game-pass-despite-trailer-inclusion",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "Nintendo of America (X)",
+          "url": "https://x.com/NintendoAmerica/status/2135540894807769139"
+        }
+      ],
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:31.215Z"
+      }
+    },
+    {
+      "id": "2026-12-23-hollow-knight-silksong-steelslayer-dlc-2027",
+      "datum": "2026-12-23T12:00:00+01:00",
+      "bereich": "games",
+      "label": "News",
+      "themen": [
+        "Hollow Knight",
+        "Silksong",
+        "DLC",
+        "Indie"
+      ],
+      "titel": "Team Cherry kündigt für 2027 den nächsten kostenlosen Hollow-Knight:-Silksong-DLC „Steelslayer“ mit Steel Assassin Sharpe an",
+      "schlagzeile": "Hollow Knight: Silksong bekommt 2027 gratis „Steelslayer“-DLC",
+      "kurz": "Entwickler Team Cherry hat nach der ersten Erweiterung bereits den nächsten kostenlosen DLC für Hollow Knight: Silksong angekündigt. „Steelslayer“ soll 2027 erscheinen und bringt neue Bosskämpfe, Werkzeuge, Musik sowie die Figur Steel Assassin Sharpe ins Spiel. Zudem deutet das Studio etwas zu einem wichtigen Jubiläum an.",
+      "zusammenfassung": "Hollow Knight: Silksong erhält im kommenden Jahr weiteren kostenlosen Nachschub. Wie Insider Gaming berichtet, hat Entwickler Team Cherry kurz nach dem ersten DLC „Sea of Sorrow“ nun die nächste Erweiterung mit dem Titel „Steelslayer“ angekündigt. Der Zusatzinhalt soll 2027 gratis für alle Besitzer von Silksong erscheinen und ein weiteres Gebiet in Pharloom erschließen. Laut der offiziellen Mitteilung von Team Cherry umfasst „Steelslayer“ neue Bosskämpfe, zusätzliche Werkzeuge für das eigene Arsenal sowie neue Musik von Komponist Christopher Larkin. Im Mittelpunkt steht mit Steel Assassin Sharpe eine Figur, die ursprünglich auf einem Kickstarter-Unterstützer-Entwurf basiert. Weitere Details oder einen genaueren Termin als 2027 nannte das Studio neben dem Trailer noch nicht. Darüber hinaus deutete Team Cherry in seinem Beitrag ein bevorstehendes wichtiges Jubiläum an – vermutlich das zehnjährige Bestehen des ursprünglichen Hollow Knight –, ließ aber offen, was dafür geplant ist.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-hollow-knight-silksong-steelslayer-dlc-2027.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/hollow-knight-silksong-steelslayer-dlc-releases-in-2027/",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:31.419Z"
+      }
+    },
+    {
+      "id": "2026-12-23-nvidia-app-screenshot-bug-ssd-cpu-last",
+      "datum": "2026-12-23T12:00:00+01:00",
+      "bereich": "software",
+      "label": "News",
+      "themen": [
+        "Nvidia",
+        "Treiber",
+        "SSD",
+        "Windows"
+      ],
+      "titel": "Nutzerbericht im Geforce-Forum: Screenshot-Funktion der Nvidia App (11.0.9.603) soll bei jedem Start die gesamte Galerie neu indizieren",
+      "schlagzeile": "Nvidia App: Screenshot-Bug soll hohe CPU-Last und SSD-Schreiblast auslösen",
+      "kurz": "Nach den jüngsten Treiberproblemen mit SSD-Schreibzugriffen steht nun die Nvidia App im Verdacht, unnötig CPU und Datenträger zu belasten. Laut einem Bericht im Geforce-Forum soll die Screenshot-Funktion des Overlays eine veraltete Prüfsumme speichern und beim nächsten Start die gesamte Galerie neu indizieren. Eine offizielle Bestätigung von Nvidia steht noch aus.",
+      "zusammenfassung": "Kaum hat Nvidia das Treiberproblem mit übermäßigen SSD-Schreibzugriffen per Hotfix 621.35 adressiert, taucht laut PC Games Hardware der nächste Verdachtsfall in der Nvidia App auf. Im offiziellen Geforce-Forum beschreibt Nutzer JohnB1911 mit der App-Version 11.0.9.603 und dem Geforce-Treiber 621.47 eine 30 bis 40 Minuten anhaltende hohe CPU-Auslastung nach dem Start des Overlays, begleitet von wiederholten Schreibzugriffen auf die Datei UGCTracker.json. Ursache soll die Screenshot-Funktion (Alt + F1) sein: Beim Erstellen eines Bildschirmfotos berechne die App die Prüfsumme des Aufnahmeordners zweimal kurz hintereinander, speichere aber den ersten, veralteten Wert. Beim nächsten Start erkenne das Overlay deshalb eine Abweichung und indiziere die komplette Medien-Galerie neu; auch das Löschen einer Datei könne das auslösen. Auf dem System des Nutzers mit rund 27.000 Dateien registrierte Windows über sieben Wochen hinweg rund 7 TByte an Schreibzugriffen des Overlays, wobei das nicht eins zu eins den physisch auf die SSD geschriebenen Daten entspricht. Ob der eigene PC betroffen ist, lässt sich laut Bericht über abweichende CRC-Werte in der Datei CxNative_NVIDIA Overlay.log prüfen. Als Übergangslösung nennt der Nutzer, nach dem letzten Screenshot eine kurze Videoaufnahme zu machen oder das Overlay abzuschalten. Nvidia hat den Fehler bislang nicht offiziell bestätigt.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-nvidia-app-screenshot-bug-ssd-cpu-last.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "PC Games Hardware (PCGH)",
+        "url": "https://www.pcgameshardware.de/CPU-CPU-154106/News/Nvidia-App-Screenshot-Bug-CPU-Auslastung-SSD-Schreibzugriffe-1563186/",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:31.654Z"
+      }
+    },
+    {
+      "id": "2026-12-23-steamos-3-10-2-preview-nvidia-gpu-support",
+      "datum": "2026-12-23T14:18:00+01:00",
+      "bereich": "software",
+      "label": "News",
+      "themen": [
+        "SteamOS",
+        "Linux",
+        "Nvidia",
+        "Valve"
+      ],
+      "titel": "SteamOS 3.10.2 im Preview-Kanal macht Nvidia-Grafikkarten laut Nutzerberichten nahezu stabil nutzbar, Installation bleibt aber umständlich",
+      "schlagzeile": "SteamOS 3.10.2 Preview macht Nvidia-Grafikkarten fast stabil nutzbar",
+      "kurz": "Das neue SteamOS-Preview-Update 3.10.2 bringt laut Berichten aus der Community eine überraschend stabile Unterstützung für Nvidia-Grafikkarten. Valve selbst erwähnt in den Patchnotes nur wenige Nvidia-Fixes wie Mesh-Shader ab Turing. Da das offizielle Installations-Image noch auf Version 3.8 basiert, bleibt die Einrichtung auf Nvidia-PCs aber vorerst umständlich.",
+      "zusammenfassung": "Für Linux-Spieler mit Nvidia-Grafikkarte macht Valves Betriebssystem SteamOS einen wichtigen Schritt nach vorn. Wie Tom's Hardware berichtet, liefert die aktuelle Vorschauversion SteamOS 3.10.2 laut Nutzern im Subreddit r/SteamOS erstmals eine nahezu stabile Nvidia-Unterstützung, sofern die Hardware-Beschleunigung für den Big-Picture- und Gaming-Modus manuell aktiviert wird. In den offiziellen Patchnotes stapelt Valve jedoch tief und spricht lediglich von einem kleinen Update mit Stabilitäts- und Leistungsverbesserungen. Namentlich genannt werden für Nvidia nur drei Punkte: Unterstützung für Mesh-Shader ab der Turing-Architektur sowie Fehlerbehebungen für Grafikfehler in Shadow of the Tomb Raider und The Surge 2. Für den breiten Einsatz gibt es allerdings noch einen deutlichen Haken: Das von Valve bereitgestellte Installations-Image entspricht noch SteamOS 3.8. Wer das System auf einem Nvidia-Rechner ausprobieren möchte, muss die Grafikkarte vor der Installation deaktivieren und erst nach dem Wechsel in den Preview-Kanal auf 3.10.2 wieder zuschalten – oder eine bereits auf einem AMD-System eingerichtete SSD umbauen. Offiziell gibt Valve SteamOS damit weiterhin nicht breit für Nvidia-Desktops frei.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-steamos-3-10-2-preview-nvidia-gpu-support.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:31.896Z"
+      }
+    },
+    {
+      "id": "2026-12-23-nvidia-huang-nachfolgeplan-sp-rating-aa-minus",
+      "datum": "2026-12-23T07:23:00+01:00",
+      "bereich": "finanzen",
+      "label": "News",
+      "themen": [
+        "Nvidia",
+        "Jensen Huang",
+        "S&P",
+        "Finanzen"
+      ],
+      "titel": "Nvidia-Chef Jensen Huang legt schriftlichen Nachfolgeplan und Übergangsteam vor; S&P senkt Kreditrating am 22. Dezember von AA auf AA-",
+      "schlagzeile": "Nvidia: Huang legt Nachfolgeplan vor – S&P stuft Bonität auf AA- herab",
+      "kurz": "Nvidia-Chef Jensen Huang hat ein Übergangsteam für den Fall seines plötzlichen Ausfalls eingesetzt und einen schriftlichen Nachfolgeplan vorgelegt. Gleichzeitig hat die Ratingagentur S&P am Dienstag, 22. Dezember 2026, die Kreditwürdigkeit von Nvidia wegen Mängeln in der Unternehmensführung von AA auf AA- gesenkt. Der Ausblick bleibt negativ.",
+      "zusammenfassung": "Nach monatelanger Kritik an fehlenden Nachfolgeregelungen zieht Nvidia nun Konsequenzen. Wie das Handelsblatt berichtet, erklärte Konzernchef Jensen Huang in dem am Dienstag, 22. Dezember 2026, veröffentlichten Podcast „No Priors“, dass Nvidia ein Übergangsteam für den Fall seines plötzlichen Ausfalls gebildet habe. Dieses bestehe aus der Finanzchefin sowie den Leitern für Vertrieb und Lieferketten und solle die Erreichung der Quartalsziele absichern. Zudem habe Huang dem Management und dem Verwaltungsrat einen schriftlichen Nachfolgeplan vorgelegt, damit interne und externe Kandidaten idealerweise ein Jahr vor einem Führungswechsel geprüft werden können. Darüber hinaus stelle Nvidia ehemalige US-Geheimdienstmitarbeiter ein und vermiete einige KI-Chips statt sie zu verkaufen, um Exportkontrollen besser einzuhalten. Ebenfalls am Dienstag, 22. Dezember 2026, senkte jedoch die Ratingagentur S&P die langfristige Kreditwürdigkeit von Nvidia um eine Stufe von „AA“ auf „AA-“ und begründete das mit Mängeln in der Unternehmensführung. Der Ausblick bleibt negativ, was laut S&P auf mögliche weitere Herabstufungen hindeutet – auch wenn Marktposition und Finanzkraft des Konzerns weiterhin als stark bewertet werden. Das ist keine Anlageberatung.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-nvidia-huang-nachfolgeplan-sp-rating-aa-minus.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/technik/it-internet/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:32.132Z"
+      }
+    },
+    {
       "id": "2026-12-16-radeon-rx-9000-preiserhoehung-gddr6-leak",
       "datum": "2026-12-16T11:45:00+01:00",
       "label": "Leak",
