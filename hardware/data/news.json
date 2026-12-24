@@ -7,6 +7,311 @@
   },
   "eintraege": [
     {
+      "id": "2026-12-24-intel-nova-lake-s-geekbench-6-leak",
+      "datum": "2026-12-24T12:00:00+01:00",
+      "bereich": "hardware",
+      "label": "Leak",
+      "themen": [
+        "Intel",
+        "CPU",
+        "Nova Lake-S",
+        "Arrow Lake-S",
+        "Zen 6"
+      ],
+      "titel": "Erste Geekbench-6-Werte zeigen Intel Nova Lake-S (Core Ultra 9 4950K) nur knapp vor Arrow Lake-S",
+      "schlagzeile": "Leak: Intel Nova Lake-S im ersten Geekbench 6 kaum vor Arrow Lake-S",
+      "kurz": "Ein mutmaßlicher Geekbench-6-Eintrag eines Intel Core Ultra 9 4950K (Nova Lake-S) zeigt 12 Prozent mehr Single-Core-Leistung, aber nur 2 Prozent Plus im Multi-Core gegenüber dem 270K Plus. Mit Intels Binary Optimization Tool liegt der Vorgänger im Multi-Core sogar leicht vorn. Da es sich um ein sehr frühes Sample handelt, sind die Werte noch mit Vorsicht zu genießen.",
+      "zusammenfassung": "Erste unbestätigte Geekbench-6-Ergebnisse von Intels kommender Desktop-Generation Nova Lake-S sind aufgetaucht und sorgen für Ernüchterung. Laut TechPowerUp erreichte ein mutmaßliches Engineering-Sample des Core Ultra 9 4950K mit 28 Kernen 3.695 Punkte im Single-Core und 23.804 Punkte im Multi-Core. Im Vergleich zu einem Core Ultra 270K Plus (Arrow Lake-S, 24 Kerne), der im Test von Club386 auf 3.311 beziehungsweise 23.318 Punkte kam, entspricht das einem Plus von rund 12 Prozent bei einem Kern, aber lediglich 2 Prozent bei allen Kernen. Der geringe Multi-Core-Vorsprung trotz vier zusätzlicher Kerne dürfte laut Bericht daran liegen, dass es sich um sparsame LPE-Kerne handelt. Mit aktiviertem Intel Binary Optimization Tool (BOT) kam der 270K Plus im selben Test sogar auf 3.513 und 24.233 Punkte und überholte damit das frühe Nova-Lake-Sample im Multi-Core. Im Vergleich zu einem älteren 10-Kern-Sample von AMDs Zen-6-Plattform „Medusa Point“ (3.407 / 16.826 Punkte) liegt der 4950K zwar rund 8 Prozent im Single-Core und 41 Prozent im Multi-Core vorn. Ein echtes Duell mit AMDs Desktop-Zen-6-CPUs dürfte allerdings erst Mitte 2027 zur Computex anstehen. Wie bei frühen Benchmark-Leaks üblich, können Taktfrequenzen, BIOS-Stand und Plattform-Treiber das Ergebnis noch deutlich verfälschen.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356095/early-geekbench-6-runs-put-intel-nova-lake-s-up-against-arrow-lake-s-and-amd-zen-6",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-24T21:33:03.137Z"
+      },
+      "zuverlaessigkeit": {
+        "stufe": "niedrig bis mittel",
+        "begruendung": "Früher Geekbench-6-Datenbankeintrag eines Engineering-Samples, aufgegriffen von TechPowerUp; Intel hat keine offiziellen Nova-Lake-S-Daten genannt."
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-24-intel-nova-lake-s-geekbench-6-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-24-amd-medusa-point-ryzen-ai-500-laptop-leak",
+      "datum": "2026-12-24T07:30:00+01:00",
+      "bereich": "hardware",
+      "label": "Leak",
+      "themen": [
+        "AMD",
+        "Medusa Point",
+        "Ryzen AI 500",
+        "Asus",
+        "Laptop"
+      ],
+      "titel": "Erster AMD-Laptop mit Medusa Point (Ryzen AI 9 500) für rund 3.500 Dollar bei Händler gelistet",
+      "schlagzeile": "Leak: Erster AMD-Medusa-Point-Laptop mit Ryzen AI 500 für 3.500 Dollar gelistet",
+      "kurz": "Kurz vor der CES 2027 ist erstmals ein Notebook mit AMDs kommendem „Medusa Point“-Chip bei einem Online-Händler aufgetaucht. Das Asus Zenbook S16 (2027) soll einen 10-Kern-Prozessor der Ryzen-AI-500-Serie, 32 GB RAM und ein 16-Zoll-OLED-Display bieten. Der gelistete Preis von umgerechnet rund 3.500 US-Dollar dürfte allerdings noch ein Platzhalter sein.",
+      "zusammenfassung": "Kurz vor der CES 2027 liefert ein Online-Händler einen ersten unbestätigten Blick auf AMDs nächste Notebook-Generation „Medusa Point“. Wie Wccftech nach einem Hinweis auf X berichtet, hat der aserbaidschanische Händler Eratech ein Asus Zenbook S16 des Modelljahres 2027 (Modellnummer UM5606ZA-SS064W) gelistet. Als Prozessor wird ein AMD Ryzen AI 9 500 mit 10 Kernen und 20 Threads genannt. Zur weiteren Ausstattung zählen laut Produktseite 32 GB Arbeitsspeicher sowie ein 16 Zoll großes OLED-Display mit WQXGA+-Auflösung. Aufmerksamkeit erregt vor allem der angegebene Preis von umgerechnet rund 3.500 US-Dollar. Solche frühen Händlerlistungen arbeiten vor der offiziellen Vorstellung häufig mit vorläufigen Platzhalterpreisen, sodass der tatsächliche Straßenpreis niedriger ausfallen könnte. Neben Asus haben auch HP und Gigabyte bereits neue Notebook-Serien für die CES 2027 angedeutet. Offizielle Spezifikationen, Taktraten und Preise zur Ryzen-AI-500-Serie hat AMD bislang noch nicht bestätigt.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/first-amd-medusa-point-ryzen-ai-500-laptop-listed-online-asus-zenbook-s16-2027/",
+        "bewertung": "mittel"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-24T21:33:03.323Z"
+      },
+      "zuverlaessigkeit": {
+        "stufe": "mittel",
+        "begruendung": "Händlerlistung bei Eratech vor der CES 2027, aufgegriffen von Wccftech nach X-Hinweis; AMD und Asus haben Modell und Preis bislang nicht bestätigt."
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-24-amd-medusa-point-ryzen-ai-500-laptop-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-24-intel-open-image-denoise-3-0-ray-reconstruction",
+      "datum": "2026-12-24T14:56:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "Intel",
+        "Raytracing",
+        "Open Source",
+        "GPU",
+        "KI"
+      ],
+      "titel": "Intel veröffentlicht Open Image Denoise 3.0 Alpha mit KI-Ray-Reconstruction für alle GPUs",
+      "schlagzeile": "Intel Open Image Denoise 3.0 Alpha: Offene KI-Ray-Reconstruction für alle GPUs",
+      "kurz": "Intel hat die erste Alpha-Version von Open Image Denoise 3.0 (OIDN 3) freigegeben. Die Open-Source-Bibliothek bringt temporales KI-Denoising und Upscaling und will eine herstellerübergreifende Alternative zu Nvidias DLSS Ray Reconstruction und AMDs FSR Ray Regeneration werden. Unterstützung für AMD- und Nvidia-GPUs steht bereits auf der Roadmap.",
+      "zusammenfassung": "Intel baut seine Open-Source-Bibliothek für KI-gestütztes Raytracing deutlich aus und hat die erste Alpha-Version von Open Image Denoise 3.0 (OIDN 3) veröffentlicht. Wie Intels Entwickler Attila Áfra laut Wccftech ankündigte, nutzt die neue Version ein überarbeitetes neuronales Netz (Kernel Prediction), das deutlich schärfere Raytracing-Bilder liefern soll als der Vorgänger. Zu den wichtigsten Neuerungen zählen temporales Denoising und integriertes Upscaling. Damit positioniert Intel OIDN 3 perspektivisch als offene, herstellerunabhängige Alternative zu Nvidias DLSS Ray Reconstruction und AMDs FSR Ray Regeneration. Während sich bisherige Versionen vor allem im Offline-Rendering etabliert haben, rückt die neue Architektur näher an Echtzeit-Anwendungen und Spiele-Engines heran. Besonders interessant für PC-Spieler und Entwickler: Neben Intel-Hardware steht ausdrücklich auch die Unterstützung für Grafikkarten von AMD und Nvidia auf dem Fahrplan. Da es sich um eine frühe Alpha handelt, dürften Leistung, Bildqualität und breite Engine-Integration erst in kommenden Releases im Detail messbar werden.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/intel-open-image-denoise-3-0-alpha-brings-ai-powered-ray-reconstruction-with-amd-and-nvidia-gpu-support-coming-soon/",
+        "bewertung": "mittel"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-24T21:33:03.501Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-24-intel-open-image-denoise-3-0-ray-reconstruction.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-24-amd-bulldozer-piledriver-gcc-patch-boost",
+      "datum": "2026-12-24T11:22:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "AMD",
+        "CPU",
+        "Bulldozer",
+        "FX",
+        "Linux",
+        "GCC"
+      ],
+      "titel": "KI-gestützte GCC-Compiler-Patches beschleunigen alte AMD-Bulldozer- und Piledriver-CPUs um bis zu 6,5x",
+      "schlagzeile": "KI-gestützte GCC-Patches machen alte AMD-Bulldozer-CPUs bis zu 6,5-mal schneller",
+      "kurz": "Über zehn Jahre alte AMD-Prozessoren der Bulldozer-, Piledriver- und Excavator-Ära erhalten per GCC-Compiler-Patch einen unerwarteten Leistungsschub. Ein Entwickler spürte mithilfe von KI-Werkzeugen vier übersehene Optimierungen auf. In speziellen Vektor-Schleifen sind bis zu 6,5-fache Geschwindigkeitsgewinne möglich, im Schnitt rund 10 Prozent.",
+      "zusammenfassung": "Für Besitzer betagter AMD-FX-Rechner gibt es zum Jahresende eine ungewöhnliche Überraschung aus der Linux- und Compiler-Welt. Wie TechPowerUp und PC Games Hardware berichten, hat der Entwickler Laurent Wandrebeck vier neue Patches für den GCC-Compiler eingereicht, die mithilfe von KI-Tools identifiziert wurden. Sie beheben lange übersehene Schwächen bei der Code-Optimierung für AMDs Bulldozer-Familie aus den Jahren 2011 bis 2015. Bei der ursprünglichen Bulldozer-Architektur (2011) verbessern die Patches bestimmte Vektorisierungen um bis zu Faktor 2,2. Noch stärker profitiert Piledriver (2012, bekannt aus der FX-8300-Reihe): In speziellen „Masked-Store“-Schleifen steigen die Werte um bis zu das 6,5-Fache, was im geometrischen Mittel über entsprechende Workloads etwa 10 Prozent Mehrleistung ergibt. Auch Excavator (2015) legt bei der Vektorisierung um bis zu Faktor 2 zu, während für Steamroller (2014) keine separaten Patches eingereicht wurden. Im Alltag unter Windows ändert sich dadurch zunächst nichts, doch unter Linux und bei frisch kompilierten Programmen zeigt der Fund, wie viel brachliegendes Potenzial selbst in über einem Jahrzehnt alter Hardware noch stecken kann.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-24T21:33:03.683Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-24-amd-bulldozer-piledriver-gcc-patch-boost.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-24-resident-evil-requiem-denuvo-entfernt",
+      "datum": "2026-12-24T14:30:00+01:00",
+      "bereich": "games",
+      "label": "News",
+      "themen": [
+        "Capcom",
+        "Resident Evil Requiem",
+        "Denuvo",
+        "PC-Gaming"
+      ],
+      "titel": "Capcom entfernt zehn Monate nach dem Release den Denuvo-Kopierschutz aus Resident Evil Requiem",
+      "schlagzeile": "Resident Evil Requiem: Capcom entfernt Denuvo-Kopierschutz auf dem PC",
+      "kurz": "Zehn Monate nach der Veröffentlichung streicht Capcom den umstrittenen Denuvo-Kopierschutz aus der PC-Version von Resident Evil Requiem. Das Weihnachts-Update folgt damit Capcoms bekannter Linie, DRM nach dem ersten Verkaufsjahr zu entfernen. Für PC-Spieler entfallen Online-Prüfungen und möglicher Kopierschutz-Overhead.",
+      "zusammenfassung": "Pünktlich zu den Feiertagen liefert Capcom PC-Spielern von Resident Evil Requiem ein willkommenes Update: Der umstrittene Kopierschutz Denuvo wurde aus der PC-Fassung entfernt. Wie PC Games berichtet, erfolgt der Schritt rund zehn Monate nach dem ursprünglichen Release des Horrorspiels. Capcom bleibt damit seiner bisherigen Praxis treu, Denuvo in der wichtigen Startphase gegen Raubkopien einzusetzen und den Schutz später per Patch wieder auszubauen. In der PC-Community steht Denuvo seit Jahren in der Kritik, weil der Kopierschutz gelegentlich höhere CPU-Last, längere Ladezeiten oder Probleme beim Offline-Spielen und auf dem Steam Deck verursachen kann. Erst kurz zuvor hatte sich der japanische Publisher nach längerer Funkstille auch wieder zum geplanten Story-DLC für Resident Evil Requiem geäußert. Wer bisher wegen des Kopierschutzes gezögert hat, kann das Spiel nun ohne Denuvo auf dem PC spielen.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "PC Games",
+        "url": "https://www.pcgames.de/Resident-Evil-Requiem-Spiel-75240/News/Capcom-Entfernt-Denuvo-Kopierschutz-1563259/",
+        "bewertung": "mittel"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-24T21:33:03.862Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-24-resident-evil-requiem-denuvo-entfernt.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-24-ki-malware-brotato-steam-workshop-vimms-lair",
+      "datum": "2026-12-24T13:40:00+01:00",
+      "bereich": "games",
+      "label": "News",
+      "themen": [
+        "Steam",
+        "Brotato",
+        "Malware",
+        "KI",
+        "Sicherheit"
+      ],
+      "titel": "KI-gestützte Malware-Flut zwingt Brotato-Entwickler zur Sperrung des Steam Workshops",
+      "schlagzeile": "KI-Malware zwingt Brotato zur Sperrung des Steam Workshops",
+      "kurz": "Die Entwickler des Indie-Hits Brotato haben ihren Steam Workshop vorübergehend offline genommen, nachdem täglich immer mehr mit Malware verseuchte Mods hochgeladen wurden. Laut Studio erleichtern KI-Werkzeuge die massenhafte Erstellung solcher Schad-Mods erheblich. Auch die bekannte Retro-Plattform Vimm's Lair wurde Ziel ähnlicher Angriffe.",
+      "zusammenfassung": "KI-gestützte Malware-Angriffe treffen zum Jahresende gezielt Gaming-Communities und Mod-Plattformen. Wie Eurogamer berichtet, haben die Entwickler des beliebten Top-Down-Shooters Brotato die komplette Steam-Workshop-Seite des Spiels gesperrt. Grund war eine rasch wachsende Welle schädlicher Mods, die täglich neu hochgeladen wurden und die Sicherheit der Spieler gefährdeten. In einer Stellungnahme auf Steam erklärten die Entwickler, dass moderne KI-Tools die Erstellung solcher Malware-Mods so stark vereinfachen, dass ein kritischer Punkt erreicht worden sei. Der Workshop soll erst zu einem späteren Zeitpunkt in kuratierter Form zurückkehren. Parallel dazu meldete laut Eurogamer auch die bekannte Retro-ROM-Webseite Vimm's Lair einen Angriff im selben Umfeld. Der Vorfall verdeutlicht, dass selbst offizielle Mod-Hubs wie der Steam Workshop künftig strengere Prüfmechanismen brauchen – Spieler sollten bei unbekannten oder frisch hochgeladenen Mods besonders vorsichtig sein.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-24T21:33:04.043Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-24-ki-malware-brotato-steam-workshop-vimms-lair.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-24-windows-11-nativer-nvme-treiber-2027",
+      "datum": "2026-12-24T14:16:00+01:00",
+      "bereich": "software",
+      "label": "News",
+      "themen": [
+        "Microsoft",
+        "Windows 11",
+        "NVMe",
+        "SSD",
+        "Treiber"
+      ],
+      "titel": "Microsoft bringt nativen NVMe-Treiber für Windows 11 – schnellere SSDs und weniger CPU-Last erwartet",
+      "schlagzeile": "Windows 11: Nativer NVMe-Treiber soll SSDs deutlich schneller machen",
+      "kurz": "Nach dem Start in Windows Server 2025 kommt Microsofts neuer nativer NVMe-Treiber nun auch für reguläre Windows-11-PCs. Ein aufgetauchtes Vortragsvideo eines Microsoft-Speicheringenieurs bestätigt die Pläne für den Insider-Canary-Kanal. Der neue Treiber umgeht ältere SCSI-Übersetzungsschichten und soll Leseleistung steigern sowie CPU-Last senken.",
+      "zusammenfassung": "Windows-11-Nutzer mit schnellen NVMe-SSDs dürfen auf ein spürbares Speicher-Upgrade hoffen. Nachdem Microsoft bereits im Dezember 2025 eine optionale native NVMe-Unterstützung in Windows Server 2025 eingeführt hatte, blieben reguläre Desktop-Nutzer bislang außen vor. Wie TechPowerUp und Windows Latest berichten, bestätigt nun eine aufgetauchte Aufzeichnung eines Workshops von Microsoft-Ingenieur Greg Garbern auf der Fachkonferenz FMS, dass der native NVMe-Treiber auch für Windows 11 kommt. Geplant war demnach zunächst ein Test im Windows-Insider-Canary-Kanal ab Build-Nummern über 29500; Windows Latest rechnet nach Stabilitätsarbeiten an Windows 11 mit einem Start Anfang 2027. Technisch verzichtet der neue Treiber auf veraltete SCSI-Zwischenschichten und spricht NVMe-Laufwerke direkter an. In Microsofts eigenen Server-Tests stieg die Leseleistung dadurch deutlich an, während gleichzeitig der CPU-Overhead sank und SLC-Caching besser genutzt werden konnte. Ein konkretes Release-Datum für die finale Windows-11-Version hat Microsoft aber noch nicht genannt.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-24T21:33:04.217Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-24-windows-11-nativer-nvme-treiber-2027.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-24-windows-smb-sicherheitsluecke-cve-2026-126983",
+      "datum": "2026-12-24T11:50:00+01:00",
+      "bereich": "software",
+      "label": "News",
+      "themen": [
+        "Microsoft",
+        "Windows 11",
+        "SMB",
+        "Sicherheit",
+        "CVE"
+      ],
+      "titel": "Microsoft warnt vor ungepatchter SMB-3.1.1-Sicherheitslücke CVE-2026-126983 in Windows 11 und Server",
+      "schlagzeile": "Windows 11 & Server: Microsoft warnt vor ungepatchter SMB-Lücke CVE-2026-126983",
+      "kurz": "Microsoft hat Gegenmaßnahmen für eine noch ungepatchte, als hoch eingestufte SMB-Schwachstelle in Windows 11 und Windows Server veröffentlicht. Über CVE-2026-126983 könnten Angreifer bei abgefangenen Netzwerkverbindungen mit AES-GMAC-Signierung fremde Freigaben ohne Zugangsdaten lesen, ändern oder löschen. Ein regulärer Patch ist noch in Arbeit.",
+      "zusammenfassung": "Administratoren und Nutzer von Windows-Netzwerkfreigaben sollten eine neue Sicherheitswarnung von Microsoft beachten. Wie BleepingComputer berichtet, handelt es sich bei CVE-2026-126983 um eine als hoch eingestufte, derzeit noch ungepatchte Schwachstelle im SMB-3.1.1-Protokoll. Ursache ist eine Schwäche bei der Wiederverwendung von Nonces, wenn eine SMB-Sitzung das Signierverfahren AES-GMAC aushandelt. Gelingt einem Angreifer ein Man-in-the-Middle-Angriff auf den Datenverkehr, kann er gültig signierte SMB-Anfragen fälschen. Dadurch ließen sich freigegebene Dateien lesen, verändern oder löschen, auf die der angemeldete Nutzer Zugriff hat – ein eigenes Konto auf dem Server ist dafür nicht nötig. Entdeckt und gemeldet wurde das Protokollproblem vom Samba-Sicherheitsteam, das bereits Anfang Dezember Updates für Linux (Samba 4.25.3, 4.24.10 und 4.23.14) bereitstellte. Microsoft arbeitet derzeit an Sicherheitsupdates für Windows 11 und Windows Server und empfiehlt bis dahin die veröffentlichten Gegenmaßnahmen; Systeme ohne AES-GMAC-Signierung sind laut Hinweis nicht betroffen.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-24T21:33:04.384Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-24-windows-smb-sicherheitsluecke-cve-2026-126983.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-24-meta-smart-glasses-verkaufsverbot-niederlande",
+      "datum": "2026-12-24T13:32:00+01:00",
+      "bereich": "finanzen",
+      "label": "News",
+      "themen": [
+        "Meta",
+        "Smart Glasses",
+        "Datenschutz",
+        "DSGVO",
+        "Regulierung"
+      ],
+      "titel": "Amsterdamer Gericht verhängt sofortiges Verkaufsverbot für Meta-Smart-Glasses in den Niederlanden",
+      "schlagzeile": "Gericht verbietet Verkauf von Meta-Smart-Glasses in den Niederlanden",
+      "kurz": "Ein Gericht in Amsterdam hat Meta am 24. Dezember 2026 den Verkauf seiner KI-Kamerabrillen in den Niederlanden mit sofortiger Wirkung untersagt. Zudem darf der Konzern keine Videos von Menschen aus den Niederlanden für das KI-Training nutzen. Das Urteil setzt ein wichtiges regulatorisches Signal für Metas Wearables-Geschäft in Europa.",
+      "zusammenfassung": "Rückschlag für Metas milliardenschwere Hardware- und KI-Strategie in Europa: Das Bezirksgericht Amsterdam hat am 24. Dezember 2026 per einstweiliger Verfügung ein sofortiges Verkaufsverbot für Metas Smart Glasses in den Niederlanden verhängt. Wie BBC News berichtet, sieht das Gericht den Konzern in der Verantwortung, weil die Kamerabrillen ohne ausreichend wirksame Schutzmaßnahmen für die Privatsphäre unbeteiligter Passanten verkauft würden. Zusätzlich untersagte das Gericht Meta, Videoaufnahmen von Menschen mit Wohnsitz in den Niederlanden zum Training eigener KI-Modelle zu verwenden. Geklagt hatten die Verbraucherorganisation Consumentenbond sowie die Bürgerrechtsgruppen Offlimits und The Firewall. Meta kündigte umgehend Berufung an und erklärte, die Brillen erfüllten alle Vorgaben einschließlich der europäischen DSGVO und böten weitergehende Datenschutzfunktionen als normale Smartphones. Für Anleger und die Tech-Branche ist der Fall bedeutsam, weil ein vergleichbares Vorgehen anderer EU-Gerichte das Wachstum von KI-Wearables in Europa spürbar bremsen könnte. Da es sich um eine vorläufige Entscheidung handelt, bleibt der Ausgang des Berufungsverfahrens abzuwarten.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-24T21:33:04.559Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-24-meta-smart-glasses-verkaufsverbot-niederlande.webp",
+        "ki_generiert": true
+      }
+    },
+    {
       "id": "2026-12-23-rtx-3070-ti-neuauflage-deutschland-620-euro",
       "datum": "2026-12-23T15:30:00+01:00",
       "bereich": "hardware",
