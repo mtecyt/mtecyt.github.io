@@ -2,10 +2,162 @@
   "_info": {
     "beschreibung": "News & Leaks-Archiv: Einträge, die älter als 7 Tage sind. Bilder werden beim Archivieren aus assets/img/news entfernt, vorher aber in der Bildbibliothek data/img-library/ gesichert (Text bleibt).",
     "regel": "älter als 7x24 h ab 'datum'; der Ticker behält mindestens die 4 neuesten Einträge",
-    "stand": "2026-12-23T15:21:41.003Z",
+    "stand": "2026-12-24T21:26:59.553Z",
     "zeitzone": "Europe/Vienna"
   },
   "eintraege": [
+    {
+      "id": "2026-12-16-radeon-rx-9000-preiserhoehung-gddr6-leak",
+      "datum": "2026-12-16T11:45:00+01:00",
+      "label": "Leak",
+      "bereich": "hardware",
+      "themen": [
+        "AMD",
+        "Radeon",
+        "Preise"
+      ],
+      "kategorie": "Grafikkarten",
+      "zuverlaessigkeit": {
+        "stufe": "niedrig bis mittel",
+        "begruendung": "Bericht aus dem chinesischen Board-Channels-Forum, wiedergegeben von PCGH und Wccftech. AMD hat sich nicht geäußert."
+      },
+      "titel": "Laut Bericht aus China will AMD Anfang 2027 die Preise der Radeon RX 9000 anheben, weil GDDR6-Speicher um rund 20 Prozent teurer wird",
+      "schlagzeile": "Leak: Werden Radeon RX 9000 Anfang 2027 noch teurer?",
+      "kurz": "Laut einem Bericht aus dem chinesischen Board-Channels-Forum plant AMD für Anfang 2027 höhere Preise bei seinen Radeon-Grafikkarten. Grund sollen um etwa 20 Prozent steigende Kosten für GDDR6-Speicher sein. In Deutschland liegen alle RDNA-4-Karten schon jetzt mindestens 30 Prozent über der UVP.",
+      "zusammenfassung": "Trotz Berichten über sinkende Spotmarktpreise bei DRAM und NAND scheint es beim Grafikspeicher kaum Entspannung zu geben. Laut dem Forumsbericht rechnet AMD noch in diesem Quartal mit höheren Preisen für GDDR6-Chips. Die offiziellen GDDR6-Preise sollen demnach um 20 Prozent von etwa 50 auf 60 US-Dollar steigen. Das würde die Speicher-Kits verteuern, die AMD an seine Boardpartner liefert, und damit meist auch die Karten im Handel. Umsetzen will AMD die Erhöhung laut Bericht im ersten Quartal 2027. Wie stark einzelne Modelle teurer würden, ist nicht bekannt. Asrock hat in China bereits in diesem Monat die Preise einiger Radeon-Karten erhöht, etwa die RX 9070 XT um umgerechnet 37 US-Dollar. Ob das mit den Plänen von AMD zusammenhängt, ist offen. Laut PCGH lagen am 16. Dezember um 11 Uhr alle RDNA-4-Karten in Deutschland über AMDs Listenpreis, die 9070 XT um knapp 38 Prozent, die 9060 XT mit 16 GiByte sogar um knapp 84 Prozent. Bestätigt ist die Preiserhöhung nicht, AMD hat sich dazu nicht geäußert.",
+      "quelle": {
+        "name": "PC Games Hardware",
+        "url": "https://www.pcgameshardware.de/AMD-Radeon-Grafikkarte-255597/News/RX-9000-RDNA-4-AMD-hebt-Preise-bei-GDDR6-Speicher-an-1562677/"
+      },
+      "weitere_links": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/amd-radeon-rx-9000-gpus-price-increase-january-2027-gddr6-memory-costs-rise/"
+        }
+      ],
+      "tags": [
+        "AMD",
+        "Radeon RX 9000",
+        "RDNA 4",
+        "GDDR6",
+        "Preise"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:02.218Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-24T21:26:57.977Z"
+    },
+    {
+      "id": "2026-12-16-steam-jahresrueckblick-neuerscheinungen-10-prozent",
+      "datum": "2026-12-16T11:00:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "Steam"
+      ],
+      "kategorie": "Spiele",
+      "titel": "Steam-Jahresrückblick 2026: Nur 10 Prozent der Spielzeit entfielen auf Neuerscheinungen, 46 Prozent auf mindestens acht Jahre alte Spiele",
+      "schlagzeile": "Steam-Bilanz 2026: Nur 10 Prozent der Spielzeit ging an neue Spiele",
+      "kurz": "Valve hat den Steam-Jahresrückblick 2026 veröffentlicht. Nur zehn Prozent der erfassten Spielzeit entfielen auf Neuerscheinungen dieses Jahres. Mindestens acht Jahre alte Spiele kamen dagegen auf 46 Prozent.",
+      "zusammenfassung": "Der Steam-Jahresrückblick zeigt, womit PC-Spieler ihre Zeit verbringen. 2026 entfielen nur zehn Prozent der erfassten Spielzeit auf Spiele, die in diesem Jahr erschienen sind. Spiele, die vor ein bis sieben Jahren herauskamen, kamen auf 42 Prozent. Den größten Anteil hatten mit 46 Prozent Spiele, die mindestens acht Jahre alt sind. Ganz neu ist der Trend nicht, schon 2025 ging ein Großteil der Zeit an ältere Spiele. In diesem Jahr hat er sich aber noch verstärkt. Für Entwickler heißt das, dass sie nicht nur mit anderen Neuerscheinungen konkurrieren, sondern auch mit lange etablierten Titeln. Den persönlichen Jahresrückblick können Steam-Nutzer über den Steam-Replay-Banner abrufen. Er zeigt unter anderem die meistgespielten Spiele, die Zahl der gespielten Spiele und die freigeschalteten Erfolge. Am 17. Dezember startet außerdem der Steam Winter Sale 2026.",
+      "quelle": {
+        "name": "PC Games",
+        "url": "https://www.pcgames.de/Steam-Software-69900/News/steam-jahresrueckblick-spieler-statistik-1562646/"
+      },
+      "weitere_links": [],
+      "tags": [
+        "Steam",
+        "Valve",
+        "Steam Replay",
+        "Jahresrückblick"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:02.629Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-24T21:26:58.541Z"
+    },
+    {
+      "id": "2026-12-16-nvidia-aktie-halbiert-seit-oktober",
+      "datum": "2026-12-16T07:53:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Nvidia",
+        "Aktie"
+      ],
+      "kategorie": "Börse",
+      "titel": "Nvidia-Aktie fällt am Dienstag, 15.12., auf 119,22 US-Dollar und ist damit weniger als halb so viel wert wie beim Höchststand Anfang Oktober; rund 2,9 Billionen US-Dollar Marktwert verloren",
+      "schlagzeile": "Nvidia-Aktie halbiert: Seit dem Hoch im Oktober rund 2,9 Billionen Dollar weg",
+      "kurz": "Die Nvidia-Aktie ist am Dienstag auf 119,22 US-Dollar gefallen und damit weniger als halb so viel wert wie beim Höchststand Anfang Oktober. Seitdem sind laut heise rund 2,9 Billionen US-Dollar an Marktwert verloren gegangen. Belastet wird die Aktie auch durch neue Berichte über Nvidia-Chef Jensen Huang.",
+      "zusammenfassung": "Laut heise fiel der Kurs der Nvidia-Aktie am Dienstag, 15. Dezember, auf 119,22 US-Dollar. Damit sind die Anteile weniger als halb so viel wert wie während des Höchststands Anfang Oktober. Allein durch den Absturz in diesem Herbst sind demnach gut 2,9 Billionen US-Dollar an Marktwert verloren gegangen. Bei der Marktkapitalisierung liegt Nvidia jetzt auf Platz 4, nur noch knapp vor Amazon. CNBC meldete für Dienstag einen Schlusskurs von 123,62 US-Dollar nach einem Minus von 3,1 Prozent, den niedrigsten Schluss seit Mai 2025. Der Wert von heise dürfte daher ein Tagestief oder ein anderer Zeitpunkt sein, die Quellen weichen voneinander ab. Belastend wirken laut heise auch Berichte über Jensen Huang. Die New York Times berichtet, Huang habe bei einer nicht öffentlichen Befragung im US-Kongress mindestens zwei weitere Beziehungen zu Frauen ohne US-Staatsbürgerschaft eingestanden. Geprüft werde, ob das Aussagen aus einer öffentlichen Anhörung widerspricht. Hinzu kommen Sorgen um die Finanzierung von KI-Rechenzentren und strengere US-Exportregeln. Das ist keine Anlageberatung.",
+      "datum_hinweis": "Kurs 119,22 US-Dollar laut heise online (veröffentlicht 16.12.2026, 07:53 Uhr Wiener Zeit) für Dienstag, 15.12.2026, Uhrzeit nicht genannt; CNBC nennt als Schlusskurs 123,62 US-Dollar.",
+      "quelle": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Nvidia-Skandal-Aktienkurs-halbiert-Jensen-Huang-gesteht-weitere-Affaeren-ein-11562365.html"
+      },
+      "weitere_links": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Aktie",
+        "Jensen Huang",
+        "KI"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:03.344Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-24T21:26:59.058Z"
+    },
+    {
+      "id": "2026-12-16-windows-27h2-legacy-bios-entfernt",
+      "datum": "2026-12-16T00:00:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Windows"
+      ],
+      "kategorie": "Windows",
+      "titel": "Microsoft entfernt laut Support-Dokument vom 12. Dezember die Legacy-BIOS-Startkomponenten aus den nächsten Versionen von Windows 11 und Windows Server; Windows Latest nennt Windows 11 27H2",
+      "schlagzeile": "Windows 11 27H2: Alte PCs ohne UEFI sollen nicht mehr starten können",
+      "kurz": "Microsoft will aus den nächsten Versionen von Windows 11 und Windows Server die Komponenten für den Start per Legacy-BIOS entfernen. Damit sollen auch die bisherigen Umgehungen nicht mehr funktionieren, mit denen Windows 11 auf alten PCs ohne UEFI läuft. Windows Latest nennt als nächste Version Windows 11 27H2.",
+      "zusammenfassung": "Windows 11 verlangt offiziell UEFI, weil Secure Boot darauf aufbaut. Trotzdem ließ sich das System bisher mit Tools wie Rufus oder einem Registry-Eintrag auch auf Rechnern mit klassischem BIOS installieren und starten. Das ging, weil Microsoft die nötigen Startkomponenten weiter mitlieferte. In einem Support-Dokument vom 12. Dezember bestätigt Microsoft laut Windows Latest, dass diese Legacy-BIOS-Komponenten aus den neuen Versionen von Windows 11 und Windows Server entfernt werden. Dort heißt es, es gebe dann keinen unterstützten Weg mehr, diese Versionen auf Legacy-BIOS zu installieren oder zu starten. Microsoft hat Legacy-BIOS außerdem in die Liste der abgekündigten Windows-Funktionen aufgenommen. Für Windows Server 2028 war die Entfernung schon angekündigt, jetzt betrifft sie auch die Windows-11-Versionen für Endkunden. Laut Windows Latest hatte Microsoft kürzlich Windows 27H2 als nächste Version gelistet und den Hinweis dann wieder entfernt. Wer heute einen alten PC ohne UEFI mit Windows 11 betreibt, könnte damit auf der bisherigen Version festhängen. Ein genaues Datum für die neue Version hat Microsoft nicht genannt.",
+      "quelle": {
+        "name": "Windows Latest",
+        "url": "https://www.windowslatest.com/2026/12/16/ive-run-windows-11-on-an-unsupported-pc-since-2021-but-microsoft-is-removing-the-code-that-lets-it-boot-the-next-version/"
+      },
+      "weitere_links": [],
+      "tags": [
+        "Windows 11",
+        "27H2",
+        "UEFI",
+        "Legacy BIOS",
+        "alte PCs"
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-16T11:37:03.015Z"
+      },
+      "ki_unterstuetzt": true,
+      "archiviert_am": "2026-12-24T21:26:59.552Z"
+    },
     {
       "id": "2026-12-15-speicherpreise-jahresende-hoechststaende",
       "datum": "2026-12-15T16:23:00+01:00",

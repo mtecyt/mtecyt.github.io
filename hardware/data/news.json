@@ -2,7 +2,7 @@
   "_info": {
     "beschreibung": "Freigegebene bzw. zur Freigabe vorbereitete Einträge für den M-TEC News- & Leak-Ticker. Zusammenfassungen sind KI-gestützt (Grok Bot) in eigenen Worten verfasst.",
     "modus": "live",
-    "stand": "2026-12-23T15:21:41.005Z",
+    "stand": "2026-12-24T21:26:59.555Z",
     "zeitzone": "Europe/Vienna"
   },
   "eintraege": [
@@ -68,6 +68,134 @@
         "status": "freigegeben",
         "von": "M-TEC",
         "am": "2026-12-23T15:42:30.755Z"
+      }
+    },
+    {
+      "id": "2026-12-23-steamos-3-10-2-preview-nvidia-gpu-support",
+      "datum": "2026-12-23T14:18:00+01:00",
+      "bereich": "software",
+      "label": "News",
+      "themen": [
+        "SteamOS",
+        "Linux",
+        "Nvidia",
+        "Valve"
+      ],
+      "titel": "SteamOS 3.10.2 im Preview-Kanal macht Nvidia-Grafikkarten laut Nutzerberichten nahezu stabil nutzbar, Installation bleibt aber umständlich",
+      "schlagzeile": "SteamOS 3.10.2 Preview macht Nvidia-Grafikkarten fast stabil nutzbar",
+      "kurz": "Das neue SteamOS-Preview-Update 3.10.2 bringt laut Berichten aus der Community eine überraschend stabile Unterstützung für Nvidia-Grafikkarten. Valve selbst erwähnt in den Patchnotes nur wenige Nvidia-Fixes wie Mesh-Shader ab Turing. Da das offizielle Installations-Image noch auf Version 3.8 basiert, bleibt die Einrichtung auf Nvidia-PCs aber vorerst umständlich.",
+      "zusammenfassung": "Für Linux-Spieler mit Nvidia-Grafikkarte macht Valves Betriebssystem SteamOS einen wichtigen Schritt nach vorn. Wie Tom's Hardware berichtet, liefert die aktuelle Vorschauversion SteamOS 3.10.2 laut Nutzern im Subreddit r/SteamOS erstmals eine nahezu stabile Nvidia-Unterstützung, sofern die Hardware-Beschleunigung für den Big-Picture- und Gaming-Modus manuell aktiviert wird. In den offiziellen Patchnotes stapelt Valve jedoch tief und spricht lediglich von einem kleinen Update mit Stabilitäts- und Leistungsverbesserungen. Namentlich genannt werden für Nvidia nur drei Punkte: Unterstützung für Mesh-Shader ab der Turing-Architektur sowie Fehlerbehebungen für Grafikfehler in Shadow of the Tomb Raider und The Surge 2. Für den breiten Einsatz gibt es allerdings noch einen deutlichen Haken: Das von Valve bereitgestellte Installations-Image entspricht noch SteamOS 3.8. Wer das System auf einem Nvidia-Rechner ausprobieren möchte, muss die Grafikkarte vor der Installation deaktivieren und erst nach dem Wechsel in den Preview-Kanal auf 3.10.2 wieder zuschalten – oder eine bereits auf einem AMD-System eingerichtete SSD umbauen. Offiziell gibt Valve SteamOS damit weiterhin nicht breit für Nvidia-Desktops frei.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-steamos-3-10-2-preview-nvidia-gpu-support.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:31.896Z"
+      }
+    },
+    {
+      "id": "2026-12-23-hollow-knight-silksong-steelslayer-dlc-2027",
+      "datum": "2026-12-23T12:00:00+01:00",
+      "bereich": "games",
+      "label": "News",
+      "themen": [
+        "Hollow Knight",
+        "Silksong",
+        "DLC",
+        "Indie"
+      ],
+      "titel": "Team Cherry kündigt für 2027 den nächsten kostenlosen Hollow-Knight:-Silksong-DLC „Steelslayer“ mit Steel Assassin Sharpe an",
+      "schlagzeile": "Hollow Knight: Silksong bekommt 2027 gratis „Steelslayer“-DLC",
+      "kurz": "Entwickler Team Cherry hat nach der ersten Erweiterung bereits den nächsten kostenlosen DLC für Hollow Knight: Silksong angekündigt. „Steelslayer“ soll 2027 erscheinen und bringt neue Bosskämpfe, Werkzeuge, Musik sowie die Figur Steel Assassin Sharpe ins Spiel. Zudem deutet das Studio etwas zu einem wichtigen Jubiläum an.",
+      "zusammenfassung": "Hollow Knight: Silksong erhält im kommenden Jahr weiteren kostenlosen Nachschub. Wie Insider Gaming berichtet, hat Entwickler Team Cherry kurz nach dem ersten DLC „Sea of Sorrow“ nun die nächste Erweiterung mit dem Titel „Steelslayer“ angekündigt. Der Zusatzinhalt soll 2027 gratis für alle Besitzer von Silksong erscheinen und ein weiteres Gebiet in Pharloom erschließen. Laut der offiziellen Mitteilung von Team Cherry umfasst „Steelslayer“ neue Bosskämpfe, zusätzliche Werkzeuge für das eigene Arsenal sowie neue Musik von Komponist Christopher Larkin. Im Mittelpunkt steht mit Steel Assassin Sharpe eine Figur, die ursprünglich auf einem Kickstarter-Unterstützer-Entwurf basiert. Weitere Details oder einen genaueren Termin als 2027 nannte das Studio neben dem Trailer noch nicht. Darüber hinaus deutete Team Cherry in seinem Beitrag ein bevorstehendes wichtiges Jubiläum an – vermutlich das zehnjährige Bestehen des ursprünglichen Hollow Knight –, ließ aber offen, was dafür geplant ist.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-hollow-knight-silksong-steelslayer-dlc-2027.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/hollow-knight-silksong-steelslayer-dlc-releases-in-2027/",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:31.419Z"
+      }
+    },
+    {
+      "id": "2026-12-23-nvidia-app-screenshot-bug-ssd-cpu-last",
+      "datum": "2026-12-23T12:00:00+01:00",
+      "bereich": "software",
+      "label": "News",
+      "themen": [
+        "Nvidia",
+        "Treiber",
+        "SSD",
+        "Windows"
+      ],
+      "titel": "Nutzerbericht im Geforce-Forum: Screenshot-Funktion der Nvidia App (11.0.9.603) soll bei jedem Start die gesamte Galerie neu indizieren",
+      "schlagzeile": "Nvidia App: Screenshot-Bug soll hohe CPU-Last und SSD-Schreiblast auslösen",
+      "kurz": "Nach den jüngsten Treiberproblemen mit SSD-Schreibzugriffen steht nun die Nvidia App im Verdacht, unnötig CPU und Datenträger zu belasten. Laut einem Bericht im Geforce-Forum soll die Screenshot-Funktion des Overlays eine veraltete Prüfsumme speichern und beim nächsten Start die gesamte Galerie neu indizieren. Eine offizielle Bestätigung von Nvidia steht noch aus.",
+      "zusammenfassung": "Kaum hat Nvidia das Treiberproblem mit übermäßigen SSD-Schreibzugriffen per Hotfix 621.35 adressiert, taucht laut PC Games Hardware der nächste Verdachtsfall in der Nvidia App auf. Im offiziellen Geforce-Forum beschreibt Nutzer JohnB1911 mit der App-Version 11.0.9.603 und dem Geforce-Treiber 621.47 eine 30 bis 40 Minuten anhaltende hohe CPU-Auslastung nach dem Start des Overlays, begleitet von wiederholten Schreibzugriffen auf die Datei UGCTracker.json. Ursache soll die Screenshot-Funktion (Alt + F1) sein: Beim Erstellen eines Bildschirmfotos berechne die App die Prüfsumme des Aufnahmeordners zweimal kurz hintereinander, speichere aber den ersten, veralteten Wert. Beim nächsten Start erkenne das Overlay deshalb eine Abweichung und indiziere die komplette Medien-Galerie neu; auch das Löschen einer Datei könne das auslösen. Auf dem System des Nutzers mit rund 27.000 Dateien registrierte Windows über sieben Wochen hinweg rund 7 TByte an Schreibzugriffen des Overlays, wobei das nicht eins zu eins den physisch auf die SSD geschriebenen Daten entspricht. Ob der eigene PC betroffen ist, lässt sich laut Bericht über abweichende CRC-Werte in der Datei CxNative_NVIDIA Overlay.log prüfen. Als Übergangslösung nennt der Nutzer, nach dem letzten Screenshot eine kurze Videoaufnahme zu machen oder das Overlay abzuschalten. Nvidia hat den Fehler bislang nicht offiziell bestätigt.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-nvidia-app-screenshot-bug-ssd-cpu-last.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "PC Games Hardware (PCGH)",
+        "url": "https://www.pcgameshardware.de/CPU-CPU-154106/News/Nvidia-App-Screenshot-Bug-CPU-Auslastung-SSD-Schreibzugriffe-1563186/",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:31.654Z"
+      }
+    },
+    {
+      "id": "2026-12-23-nvidia-huang-nachfolgeplan-sp-rating-aa-minus",
+      "datum": "2026-12-23T07:23:00+01:00",
+      "bereich": "finanzen",
+      "label": "News",
+      "themen": [
+        "Nvidia",
+        "Jensen Huang",
+        "S&P",
+        "Finanzen"
+      ],
+      "titel": "Nvidia-Chef Jensen Huang legt schriftlichen Nachfolgeplan und Übergangsteam vor; S&P senkt Kreditrating am 22. Dezember von AA auf AA-",
+      "schlagzeile": "Nvidia: Huang legt Nachfolgeplan vor – S&P stuft Bonität auf AA- herab",
+      "kurz": "Nvidia-Chef Jensen Huang hat ein Übergangsteam für den Fall seines plötzlichen Ausfalls eingesetzt und einen schriftlichen Nachfolgeplan vorgelegt. Gleichzeitig hat die Ratingagentur S&P am Dienstag, 22. Dezember 2026, die Kreditwürdigkeit von Nvidia wegen Mängeln in der Unternehmensführung von AA auf AA- gesenkt. Der Ausblick bleibt negativ.",
+      "zusammenfassung": "Nach monatelanger Kritik an fehlenden Nachfolgeregelungen zieht Nvidia nun Konsequenzen. Wie das Handelsblatt berichtet, erklärte Konzernchef Jensen Huang in dem am Dienstag, 22. Dezember 2026, veröffentlichten Podcast „No Priors“, dass Nvidia ein Übergangsteam für den Fall seines plötzlichen Ausfalls gebildet habe. Dieses bestehe aus der Finanzchefin sowie den Leitern für Vertrieb und Lieferketten und solle die Erreichung der Quartalsziele absichern. Zudem habe Huang dem Management und dem Verwaltungsrat einen schriftlichen Nachfolgeplan vorgelegt, damit interne und externe Kandidaten idealerweise ein Jahr vor einem Führungswechsel geprüft werden können. Darüber hinaus stelle Nvidia ehemalige US-Geheimdienstmitarbeiter ein und vermiete einige KI-Chips statt sie zu verkaufen, um Exportkontrollen besser einzuhalten. Ebenfalls am Dienstag, 22. Dezember 2026, senkte jedoch die Ratingagentur S&P die langfristige Kreditwürdigkeit von Nvidia um eine Stufe von „AA“ auf „AA-“ und begründete das mit Mängeln in der Unternehmensführung. Der Ausblick bleibt negativ, was laut S&P auf mögliche weitere Herabstufungen hindeutet – auch wenn Marktposition und Finanzkraft des Konzerns weiterhin als stark bewertet werden. Das ist keine Anlageberatung.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-23-nvidia-huang-nachfolgeplan-sp-rating-aa-minus.webp",
+        "ki_generiert": true
+      },
+      "quelle": {
+        "name": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/technik/it-internet/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
+        "bewertung": "hoch"
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-23T15:42:32.132Z"
       }
     },
     {
@@ -138,298 +266,6 @@
         "status": "freigegeben",
         "von": "M-TEC",
         "am": "2026-12-23T15:42:31.215Z"
-      }
-    },
-    {
-      "id": "2026-12-23-hollow-knight-silksong-steelslayer-dlc-2027",
-      "datum": "2026-12-23T12:00:00+01:00",
-      "bereich": "games",
-      "label": "News",
-      "themen": [
-        "Hollow Knight",
-        "Silksong",
-        "DLC",
-        "Indie"
-      ],
-      "titel": "Team Cherry kündigt für 2027 den nächsten kostenlosen Hollow-Knight:-Silksong-DLC „Steelslayer“ mit Steel Assassin Sharpe an",
-      "schlagzeile": "Hollow Knight: Silksong bekommt 2027 gratis „Steelslayer“-DLC",
-      "kurz": "Entwickler Team Cherry hat nach der ersten Erweiterung bereits den nächsten kostenlosen DLC für Hollow Knight: Silksong angekündigt. „Steelslayer“ soll 2027 erscheinen und bringt neue Bosskämpfe, Werkzeuge, Musik sowie die Figur Steel Assassin Sharpe ins Spiel. Zudem deutet das Studio etwas zu einem wichtigen Jubiläum an.",
-      "zusammenfassung": "Hollow Knight: Silksong erhält im kommenden Jahr weiteren kostenlosen Nachschub. Wie Insider Gaming berichtet, hat Entwickler Team Cherry kurz nach dem ersten DLC „Sea of Sorrow“ nun die nächste Erweiterung mit dem Titel „Steelslayer“ angekündigt. Der Zusatzinhalt soll 2027 gratis für alle Besitzer von Silksong erscheinen und ein weiteres Gebiet in Pharloom erschließen. Laut der offiziellen Mitteilung von Team Cherry umfasst „Steelslayer“ neue Bosskämpfe, zusätzliche Werkzeuge für das eigene Arsenal sowie neue Musik von Komponist Christopher Larkin. Im Mittelpunkt steht mit Steel Assassin Sharpe eine Figur, die ursprünglich auf einem Kickstarter-Unterstützer-Entwurf basiert. Weitere Details oder einen genaueren Termin als 2027 nannte das Studio neben dem Trailer noch nicht. Darüber hinaus deutete Team Cherry in seinem Beitrag ein bevorstehendes wichtiges Jubiläum an – vermutlich das zehnjährige Bestehen des ursprünglichen Hollow Knight –, ließ aber offen, was dafür geplant ist.",
-      "approved": true,
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-23-hollow-knight-silksong-steelslayer-dlc-2027.webp",
-        "ki_generiert": true
-      },
-      "quelle": {
-        "name": "Insider Gaming",
-        "url": "https://insider-gaming.com/hollow-knight-silksong-steelslayer-dlc-releases-in-2027/",
-        "bewertung": "hoch"
-      },
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-23T15:42:31.419Z"
-      }
-    },
-    {
-      "id": "2026-12-23-nvidia-app-screenshot-bug-ssd-cpu-last",
-      "datum": "2026-12-23T12:00:00+01:00",
-      "bereich": "software",
-      "label": "News",
-      "themen": [
-        "Nvidia",
-        "Treiber",
-        "SSD",
-        "Windows"
-      ],
-      "titel": "Nutzerbericht im Geforce-Forum: Screenshot-Funktion der Nvidia App (11.0.9.603) soll bei jedem Start die gesamte Galerie neu indizieren",
-      "schlagzeile": "Nvidia App: Screenshot-Bug soll hohe CPU-Last und SSD-Schreiblast auslösen",
-      "kurz": "Nach den jüngsten Treiberproblemen mit SSD-Schreibzugriffen steht nun die Nvidia App im Verdacht, unnötig CPU und Datenträger zu belasten. Laut einem Bericht im Geforce-Forum soll die Screenshot-Funktion des Overlays eine veraltete Prüfsumme speichern und beim nächsten Start die gesamte Galerie neu indizieren. Eine offizielle Bestätigung von Nvidia steht noch aus.",
-      "zusammenfassung": "Kaum hat Nvidia das Treiberproblem mit übermäßigen SSD-Schreibzugriffen per Hotfix 621.35 adressiert, taucht laut PC Games Hardware der nächste Verdachtsfall in der Nvidia App auf. Im offiziellen Geforce-Forum beschreibt Nutzer JohnB1911 mit der App-Version 11.0.9.603 und dem Geforce-Treiber 621.47 eine 30 bis 40 Minuten anhaltende hohe CPU-Auslastung nach dem Start des Overlays, begleitet von wiederholten Schreibzugriffen auf die Datei UGCTracker.json. Ursache soll die Screenshot-Funktion (Alt + F1) sein: Beim Erstellen eines Bildschirmfotos berechne die App die Prüfsumme des Aufnahmeordners zweimal kurz hintereinander, speichere aber den ersten, veralteten Wert. Beim nächsten Start erkenne das Overlay deshalb eine Abweichung und indiziere die komplette Medien-Galerie neu; auch das Löschen einer Datei könne das auslösen. Auf dem System des Nutzers mit rund 27.000 Dateien registrierte Windows über sieben Wochen hinweg rund 7 TByte an Schreibzugriffen des Overlays, wobei das nicht eins zu eins den physisch auf die SSD geschriebenen Daten entspricht. Ob der eigene PC betroffen ist, lässt sich laut Bericht über abweichende CRC-Werte in der Datei CxNative_NVIDIA Overlay.log prüfen. Als Übergangslösung nennt der Nutzer, nach dem letzten Screenshot eine kurze Videoaufnahme zu machen oder das Overlay abzuschalten. Nvidia hat den Fehler bislang nicht offiziell bestätigt.",
-      "approved": true,
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-23-nvidia-app-screenshot-bug-ssd-cpu-last.webp",
-        "ki_generiert": true
-      },
-      "quelle": {
-        "name": "PC Games Hardware (PCGH)",
-        "url": "https://www.pcgameshardware.de/CPU-CPU-154106/News/Nvidia-App-Screenshot-Bug-CPU-Auslastung-SSD-Schreibzugriffe-1563186/",
-        "bewertung": "hoch"
-      },
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-23T15:42:31.654Z"
-      }
-    },
-    {
-      "id": "2026-12-23-steamos-3-10-2-preview-nvidia-gpu-support",
-      "datum": "2026-12-23T14:18:00+01:00",
-      "bereich": "software",
-      "label": "News",
-      "themen": [
-        "SteamOS",
-        "Linux",
-        "Nvidia",
-        "Valve"
-      ],
-      "titel": "SteamOS 3.10.2 im Preview-Kanal macht Nvidia-Grafikkarten laut Nutzerberichten nahezu stabil nutzbar, Installation bleibt aber umständlich",
-      "schlagzeile": "SteamOS 3.10.2 Preview macht Nvidia-Grafikkarten fast stabil nutzbar",
-      "kurz": "Das neue SteamOS-Preview-Update 3.10.2 bringt laut Berichten aus der Community eine überraschend stabile Unterstützung für Nvidia-Grafikkarten. Valve selbst erwähnt in den Patchnotes nur wenige Nvidia-Fixes wie Mesh-Shader ab Turing. Da das offizielle Installations-Image noch auf Version 3.8 basiert, bleibt die Einrichtung auf Nvidia-PCs aber vorerst umständlich.",
-      "zusammenfassung": "Für Linux-Spieler mit Nvidia-Grafikkarte macht Valves Betriebssystem SteamOS einen wichtigen Schritt nach vorn. Wie Tom's Hardware berichtet, liefert die aktuelle Vorschauversion SteamOS 3.10.2 laut Nutzern im Subreddit r/SteamOS erstmals eine nahezu stabile Nvidia-Unterstützung, sofern die Hardware-Beschleunigung für den Big-Picture- und Gaming-Modus manuell aktiviert wird. In den offiziellen Patchnotes stapelt Valve jedoch tief und spricht lediglich von einem kleinen Update mit Stabilitäts- und Leistungsverbesserungen. Namentlich genannt werden für Nvidia nur drei Punkte: Unterstützung für Mesh-Shader ab der Turing-Architektur sowie Fehlerbehebungen für Grafikfehler in Shadow of the Tomb Raider und The Surge 2. Für den breiten Einsatz gibt es allerdings noch einen deutlichen Haken: Das von Valve bereitgestellte Installations-Image entspricht noch SteamOS 3.8. Wer das System auf einem Nvidia-Rechner ausprobieren möchte, muss die Grafikkarte vor der Installation deaktivieren und erst nach dem Wechsel in den Preview-Kanal auf 3.10.2 wieder zuschalten – oder eine bereits auf einem AMD-System eingerichtete SSD umbauen. Offiziell gibt Valve SteamOS damit weiterhin nicht breit für Nvidia-Desktops frei.",
-      "approved": true,
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-23-steamos-3-10-2-preview-nvidia-gpu-support.webp",
-        "ki_generiert": true
-      },
-      "quelle": {
-        "name": "Tom's Hardware",
-        "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
-        "bewertung": "hoch"
-      },
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-23T15:42:31.896Z"
-      }
-    },
-    {
-      "id": "2026-12-23-nvidia-huang-nachfolgeplan-sp-rating-aa-minus",
-      "datum": "2026-12-23T07:23:00+01:00",
-      "bereich": "finanzen",
-      "label": "News",
-      "themen": [
-        "Nvidia",
-        "Jensen Huang",
-        "S&P",
-        "Finanzen"
-      ],
-      "titel": "Nvidia-Chef Jensen Huang legt schriftlichen Nachfolgeplan und Übergangsteam vor; S&P senkt Kreditrating am 22. Dezember von AA auf AA-",
-      "schlagzeile": "Nvidia: Huang legt Nachfolgeplan vor – S&P stuft Bonität auf AA- herab",
-      "kurz": "Nvidia-Chef Jensen Huang hat ein Übergangsteam für den Fall seines plötzlichen Ausfalls eingesetzt und einen schriftlichen Nachfolgeplan vorgelegt. Gleichzeitig hat die Ratingagentur S&P am Dienstag, 22. Dezember 2026, die Kreditwürdigkeit von Nvidia wegen Mängeln in der Unternehmensführung von AA auf AA- gesenkt. Der Ausblick bleibt negativ.",
-      "zusammenfassung": "Nach monatelanger Kritik an fehlenden Nachfolgeregelungen zieht Nvidia nun Konsequenzen. Wie das Handelsblatt berichtet, erklärte Konzernchef Jensen Huang in dem am Dienstag, 22. Dezember 2026, veröffentlichten Podcast „No Priors“, dass Nvidia ein Übergangsteam für den Fall seines plötzlichen Ausfalls gebildet habe. Dieses bestehe aus der Finanzchefin sowie den Leitern für Vertrieb und Lieferketten und solle die Erreichung der Quartalsziele absichern. Zudem habe Huang dem Management und dem Verwaltungsrat einen schriftlichen Nachfolgeplan vorgelegt, damit interne und externe Kandidaten idealerweise ein Jahr vor einem Führungswechsel geprüft werden können. Darüber hinaus stelle Nvidia ehemalige US-Geheimdienstmitarbeiter ein und vermiete einige KI-Chips statt sie zu verkaufen, um Exportkontrollen besser einzuhalten. Ebenfalls am Dienstag, 22. Dezember 2026, senkte jedoch die Ratingagentur S&P die langfristige Kreditwürdigkeit von Nvidia um eine Stufe von „AA“ auf „AA-“ und begründete das mit Mängeln in der Unternehmensführung. Der Ausblick bleibt negativ, was laut S&P auf mögliche weitere Herabstufungen hindeutet – auch wenn Marktposition und Finanzkraft des Konzerns weiterhin als stark bewertet werden. Das ist keine Anlageberatung.",
-      "approved": true,
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-23-nvidia-huang-nachfolgeplan-sp-rating-aa-minus.webp",
-        "ki_generiert": true
-      },
-      "quelle": {
-        "name": "Handelsblatt",
-        "url": "https://www.handelsblatt.com/technik/it-internet/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
-        "bewertung": "hoch"
-      },
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-23T15:42:32.132Z"
-      }
-    },
-    {
-      "id": "2026-12-16-radeon-rx-9000-preiserhoehung-gddr6-leak",
-      "datum": "2026-12-16T11:45:00+01:00",
-      "label": "Leak",
-      "bereich": "hardware",
-      "themen": [
-        "AMD",
-        "Radeon",
-        "Preise"
-      ],
-      "kategorie": "Grafikkarten",
-      "zuverlaessigkeit": {
-        "stufe": "niedrig bis mittel",
-        "begruendung": "Bericht aus dem chinesischen Board-Channels-Forum, wiedergegeben von PCGH und Wccftech. AMD hat sich nicht geäußert."
-      },
-      "titel": "Laut Bericht aus China will AMD Anfang 2027 die Preise der Radeon RX 9000 anheben, weil GDDR6-Speicher um rund 20 Prozent teurer wird",
-      "schlagzeile": "Leak: Werden Radeon RX 9000 Anfang 2027 noch teurer?",
-      "kurz": "Laut einem Bericht aus dem chinesischen Board-Channels-Forum plant AMD für Anfang 2027 höhere Preise bei seinen Radeon-Grafikkarten. Grund sollen um etwa 20 Prozent steigende Kosten für GDDR6-Speicher sein. In Deutschland liegen alle RDNA-4-Karten schon jetzt mindestens 30 Prozent über der UVP.",
-      "zusammenfassung": "Trotz Berichten über sinkende Spotmarktpreise bei DRAM und NAND scheint es beim Grafikspeicher kaum Entspannung zu geben. Laut dem Forumsbericht rechnet AMD noch in diesem Quartal mit höheren Preisen für GDDR6-Chips. Die offiziellen GDDR6-Preise sollen demnach um 20 Prozent von etwa 50 auf 60 US-Dollar steigen. Das würde die Speicher-Kits verteuern, die AMD an seine Boardpartner liefert, und damit meist auch die Karten im Handel. Umsetzen will AMD die Erhöhung laut Bericht im ersten Quartal 2027. Wie stark einzelne Modelle teurer würden, ist nicht bekannt. Asrock hat in China bereits in diesem Monat die Preise einiger Radeon-Karten erhöht, etwa die RX 9070 XT um umgerechnet 37 US-Dollar. Ob das mit den Plänen von AMD zusammenhängt, ist offen. Laut PCGH lagen am 16. Dezember um 11 Uhr alle RDNA-4-Karten in Deutschland über AMDs Listenpreis, die 9070 XT um knapp 38 Prozent, die 9060 XT mit 16 GiByte sogar um knapp 84 Prozent. Bestätigt ist die Preiserhöhung nicht, AMD hat sich dazu nicht geäußert.",
-      "quelle": {
-        "name": "PC Games Hardware",
-        "url": "https://www.pcgameshardware.de/AMD-Radeon-Grafikkarte-255597/News/RX-9000-RDNA-4-AMD-hebt-Preise-bei-GDDR6-Speicher-an-1562677/"
-      },
-      "weitere_links": [
-        {
-          "name": "Wccftech",
-          "url": "https://wccftech.com/amd-radeon-rx-9000-gpus-price-increase-january-2027-gddr6-memory-costs-rise/"
-        }
-      ],
-      "tags": [
-        "AMD",
-        "Radeon RX 9000",
-        "RDNA 4",
-        "GDDR6",
-        "Preise"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-16T11:37:02.218Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-16-radeon-rx-9000-preiserhoehung-gddr6-leak.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-16-steam-jahresrueckblick-neuerscheinungen-10-prozent",
-      "datum": "2026-12-16T11:00:00+01:00",
-      "label": "News",
-      "bereich": "games",
-      "themen": [
-        "Steam"
-      ],
-      "kategorie": "Spiele",
-      "titel": "Steam-Jahresrückblick 2026: Nur 10 Prozent der Spielzeit entfielen auf Neuerscheinungen, 46 Prozent auf mindestens acht Jahre alte Spiele",
-      "schlagzeile": "Steam-Bilanz 2026: Nur 10 Prozent der Spielzeit ging an neue Spiele",
-      "kurz": "Valve hat den Steam-Jahresrückblick 2026 veröffentlicht. Nur zehn Prozent der erfassten Spielzeit entfielen auf Neuerscheinungen dieses Jahres. Mindestens acht Jahre alte Spiele kamen dagegen auf 46 Prozent.",
-      "zusammenfassung": "Der Steam-Jahresrückblick zeigt, womit PC-Spieler ihre Zeit verbringen. 2026 entfielen nur zehn Prozent der erfassten Spielzeit auf Spiele, die in diesem Jahr erschienen sind. Spiele, die vor ein bis sieben Jahren herauskamen, kamen auf 42 Prozent. Den größten Anteil hatten mit 46 Prozent Spiele, die mindestens acht Jahre alt sind. Ganz neu ist der Trend nicht, schon 2025 ging ein Großteil der Zeit an ältere Spiele. In diesem Jahr hat er sich aber noch verstärkt. Für Entwickler heißt das, dass sie nicht nur mit anderen Neuerscheinungen konkurrieren, sondern auch mit lange etablierten Titeln. Den persönlichen Jahresrückblick können Steam-Nutzer über den Steam-Replay-Banner abrufen. Er zeigt unter anderem die meistgespielten Spiele, die Zahl der gespielten Spiele und die freigeschalteten Erfolge. Am 17. Dezember startet außerdem der Steam Winter Sale 2026.",
-      "quelle": {
-        "name": "PC Games",
-        "url": "https://www.pcgames.de/Steam-Software-69900/News/steam-jahresrueckblick-spieler-statistik-1562646/"
-      },
-      "weitere_links": [],
-      "tags": [
-        "Steam",
-        "Valve",
-        "Steam Replay",
-        "Jahresrückblick"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-16T11:37:02.629Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-16-steam-jahresrueckblick-neuerscheinungen-10-prozent.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-16-nvidia-aktie-halbiert-seit-oktober",
-      "datum": "2026-12-16T07:53:00+01:00",
-      "label": "News",
-      "bereich": "finanzen",
-      "themen": [
-        "Nvidia",
-        "Aktie"
-      ],
-      "kategorie": "Börse",
-      "titel": "Nvidia-Aktie fällt am Dienstag, 15.12., auf 119,22 US-Dollar und ist damit weniger als halb so viel wert wie beim Höchststand Anfang Oktober; rund 2,9 Billionen US-Dollar Marktwert verloren",
-      "schlagzeile": "Nvidia-Aktie halbiert: Seit dem Hoch im Oktober rund 2,9 Billionen Dollar weg",
-      "kurz": "Die Nvidia-Aktie ist am Dienstag auf 119,22 US-Dollar gefallen und damit weniger als halb so viel wert wie beim Höchststand Anfang Oktober. Seitdem sind laut heise rund 2,9 Billionen US-Dollar an Marktwert verloren gegangen. Belastet wird die Aktie auch durch neue Berichte über Nvidia-Chef Jensen Huang.",
-      "zusammenfassung": "Laut heise fiel der Kurs der Nvidia-Aktie am Dienstag, 15. Dezember, auf 119,22 US-Dollar. Damit sind die Anteile weniger als halb so viel wert wie während des Höchststands Anfang Oktober. Allein durch den Absturz in diesem Herbst sind demnach gut 2,9 Billionen US-Dollar an Marktwert verloren gegangen. Bei der Marktkapitalisierung liegt Nvidia jetzt auf Platz 4, nur noch knapp vor Amazon. CNBC meldete für Dienstag einen Schlusskurs von 123,62 US-Dollar nach einem Minus von 3,1 Prozent, den niedrigsten Schluss seit Mai 2025. Der Wert von heise dürfte daher ein Tagestief oder ein anderer Zeitpunkt sein, die Quellen weichen voneinander ab. Belastend wirken laut heise auch Berichte über Jensen Huang. Die New York Times berichtet, Huang habe bei einer nicht öffentlichen Befragung im US-Kongress mindestens zwei weitere Beziehungen zu Frauen ohne US-Staatsbürgerschaft eingestanden. Geprüft werde, ob das Aussagen aus einer öffentlichen Anhörung widerspricht. Hinzu kommen Sorgen um die Finanzierung von KI-Rechenzentren und strengere US-Exportregeln. Das ist keine Anlageberatung.",
-      "datum_hinweis": "Kurs 119,22 US-Dollar laut heise online (veröffentlicht 16.12.2026, 07:53 Uhr Wiener Zeit) für Dienstag, 15.12.2026, Uhrzeit nicht genannt; CNBC nennt als Schlusskurs 123,62 US-Dollar.",
-      "quelle": {
-        "name": "heise online",
-        "url": "https://www.heise.de/news/Nvidia-Skandal-Aktienkurs-halbiert-Jensen-Huang-gesteht-weitere-Affaeren-ein-11562365.html"
-      },
-      "weitere_links": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
-        }
-      ],
-      "tags": [
-        "Nvidia",
-        "Aktie",
-        "Jensen Huang",
-        "KI"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-16T11:37:03.344Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-16-nvidia-aktie-halbiert-seit-oktober.webp",
-        "ki_generiert": true
-      }
-    },
-    {
-      "id": "2026-12-16-windows-27h2-legacy-bios-entfernt",
-      "datum": "2026-12-16T00:00:00+01:00",
-      "label": "News",
-      "bereich": "software",
-      "themen": [
-        "Windows"
-      ],
-      "kategorie": "Windows",
-      "titel": "Microsoft entfernt laut Support-Dokument vom 12. Dezember die Legacy-BIOS-Startkomponenten aus den nächsten Versionen von Windows 11 und Windows Server; Windows Latest nennt Windows 11 27H2",
-      "schlagzeile": "Windows 11 27H2: Alte PCs ohne UEFI sollen nicht mehr starten können",
-      "kurz": "Microsoft will aus den nächsten Versionen von Windows 11 und Windows Server die Komponenten für den Start per Legacy-BIOS entfernen. Damit sollen auch die bisherigen Umgehungen nicht mehr funktionieren, mit denen Windows 11 auf alten PCs ohne UEFI läuft. Windows Latest nennt als nächste Version Windows 11 27H2.",
-      "zusammenfassung": "Windows 11 verlangt offiziell UEFI, weil Secure Boot darauf aufbaut. Trotzdem ließ sich das System bisher mit Tools wie Rufus oder einem Registry-Eintrag auch auf Rechnern mit klassischem BIOS installieren und starten. Das ging, weil Microsoft die nötigen Startkomponenten weiter mitlieferte. In einem Support-Dokument vom 12. Dezember bestätigt Microsoft laut Windows Latest, dass diese Legacy-BIOS-Komponenten aus den neuen Versionen von Windows 11 und Windows Server entfernt werden. Dort heißt es, es gebe dann keinen unterstützten Weg mehr, diese Versionen auf Legacy-BIOS zu installieren oder zu starten. Microsoft hat Legacy-BIOS außerdem in die Liste der abgekündigten Windows-Funktionen aufgenommen. Für Windows Server 2028 war die Entfernung schon angekündigt, jetzt betrifft sie auch die Windows-11-Versionen für Endkunden. Laut Windows Latest hatte Microsoft kürzlich Windows 27H2 als nächste Version gelistet und den Hinweis dann wieder entfernt. Wer heute einen alten PC ohne UEFI mit Windows 11 betreibt, könnte damit auf der bisherigen Version festhängen. Ein genaues Datum für die neue Version hat Microsoft nicht genannt.",
-      "quelle": {
-        "name": "Windows Latest",
-        "url": "https://www.windowslatest.com/2026/12/16/ive-run-windows-11-on-an-unsupported-pc-since-2021-but-microsoft-is-removing-the-code-that-lets-it-boot-the-next-version/"
-      },
-      "weitere_links": [],
-      "tags": [
-        "Windows 11",
-        "27H2",
-        "UEFI",
-        "Legacy BIOS",
-        "alte PCs"
-      ],
-      "approved": true,
-      "freigabe": {
-        "status": "freigegeben",
-        "von": "M-TEC",
-        "am": "2026-12-16T11:37:03.015Z"
-      },
-      "ki_unterstuetzt": true,
-      "bild": {
-        "datei": "assets/img/news/2026-12-16-windows-27h2-legacy-bios-entfernt.webp",
-        "ki_generiert": true
       }
     }
   ]
