@@ -7,6 +7,274 @@
   },
   "eintraege": [
     {
+      "id": "2026-12-25-amd-zen-1-bis-4-linux-7-5-leistungsplus",
+      "datum": "2026-12-25T10:00:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "AMD",
+        "Ryzen",
+        "Zen 1",
+        "Zen 4",
+        "Linux 7.5",
+        "CPU"
+      ],
+      "titel": "67 gelöschte Codezeilen in Linux 7.5 bringen AMD Zen 1 bis Zen 4 bis zu 8 Prozent mehr Leistung",
+      "schlagzeile": "AMD Zen 1 bis 4: 67 gelöschte Codezeilen in Linux 7.5 bringen bis zu 8 % Plus",
+      "kurz": "Ein kleiner Kernel-Patch für Linux 7.5 entfernt 67 überflüssige Codezeilen in der x86-Speicherverwaltung und beschleunigt damit ältere AMD-Prozessoren von Zen 1 bis Zen 4. Bei aktivierter SafeRET-Schutzmaßnahme gegen SRSO steigt die Leistung bestimmter Speicheroperationen um bis zu 8 Prozent. Gerade für Besitzer älterer Ryzen- und EPYC-Systeme ist das ein spürbares Gratis-Upgrade.",
+      "zusammenfassung": "Manchmal macht weniger Code ältere Hardware schneller: Im x86/mm-Zweig für den kommenden Linux-Kernel 7.5 hat Meta-Entwickler Kiryl Shutsemau einen Patch eingereicht, der lediglich 67 Zeilen überflüssigen Code entfernt. Konkret streicht die Änderung redundante Prüfungen auf Shadow-Stack-Einträge (arch_check_zapped_pte und verwandte Funktionen) beim Freigeben von Speicherseiten. Ohne aktiviertes Debugging waren diese Funktionen zwar leer, verursachten aber dennoch bei jedem Aufruf einen Funktionssprung. Auf AMD-Prozessoren der Generationen Zen 1 bis Zen 4, auf denen standardmäßig die Software-Schutzmaßnahme SafeRET gegen die Sicherheitslücke SRSO (auch bekannt als Inception) aktiv ist, führte jeder dieser unnötigen Rücksprünge zu einer Sprungfehlvorhersage. Laut den Messungen des Entwicklers in einer KVM-Gastmaschine auf einer Zen-4-CPU sinkt die Zahl der Fehlvorhersagen beim Freigeben von 4K-Seiten um genau eine pro Seite. Dadurch laufen MADV_DONTNEED-Operationen über 1 GiB auf anonymem Speicher 6 Prozent schneller und auf Shared Memory (shmem) sogar 8 Prozent schneller. Auch der Systemaufruf munmap() legt um 5 Prozent zu, während Transparent Huge Pages unverändert bleiben. Da andere Kernel-Hilfsfunktionen fehlerhafte Shadow-Stack-Einträge bereits zuverlässig verhindern, entsteht laut Patch-Beschreibung kein Sicherheitsverlust. Für Nutzer älterer AMD-Systeme unter Linux bedeutet der Patch eine willkommene Leistungssteigerung ganz ohne neue Hardware.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "Phoronix",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Delete-67-Lines-AMD-Zen",
+        "bewertung": "hoch"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-25-amd-zen-1-bis-4-linux-7-5-leistungsplus.webp",
+        "ki_generiert": true
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-25T22:34:45.587Z"
+      }
+    },
+    {
+      "id": "2026-12-25-winpopbit-windows-11-amd-athlon-64",
+      "datum": "2026-12-25T22:01:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "AMD",
+        "Athlon 64",
+        "Windows 11",
+        "Retro-Hardware",
+        "WinPOPBit"
+      ],
+      "titel": "WinPOPBit 1.1 lässt Windows 11 26H2 und 27H2 auf 23 Jahre alten AMD-Athlon-64-CPUs laufen",
+      "schlagzeile": "WinPOPBit 1.1: Windows 11 26H2 & 27H2 laufen auf 23 Jahre altem AMD Athlon 64",
+      "kurz": "Das Open-Source-Tool WinPOPBit 1.1 umgeht die strengen CPU-Befehlssatz-Anforderungen neuer Windows-11-Versionen. In einer Demonstration läuft selbst Windows 11 27H2 Insider Build 29728 auf einem 23 Jahre alten AMD Athlon 64 3400+ samt GeForce 6200 AGP. Für den produktiven Alltag ist das zwar nicht gedacht, zeigt aber eindrucksvoll, wie weit Community-Mods alte Hardware noch bringen.",
+      "zusammenfassung": "Microsofts immer strengere Hardware-Anforderungen für Windows 11 halten Enthusiasten nicht davon ab, uralte PCs wiederzubeleben. Mit dem Open-Source-Werkzeug WinPOPBit 1.1 lassen sich laut einem Bericht von Wccftech nun sogar früheste x86-64-Prozessoren aus dem Jahr 2003 mit Windows 11 26H2 und neueren Builds betreiben. Der bekannte Windows-Tester Bob Pony demonstrierte auf X ein System mit einem Sockel-754-Prozessor AMD Athlon 64 3400+ und einer Nvidia GeForce 6200 AGP, auf dem Windows 11 27H2 Insider Build 29728 erfolgreich startet. Solche Hardware stammt noch aus der Zeit vor Windows Vista und unterstützt moderne CPU-Befehle nicht, die Microsoft seit neueren Windows-11-Versionen zwingend voraussetzt. WinPOPBit 1.1 arbeitet genau um diese fehlenden CPU-Instruktionen herum und öffnet den Weg damit sowohl für alte AMD- als auch für betagte Intel-Prozessoren. Im regulären Betrieb bleibt ein derart altes System natürlich sehr langsam und erhält offiziell keinerlei Support von Microsoft. Für Retro-Bastler und Fans alter Gebraucht-Hardware ist der Nachweis dennoch ein faszinierendes technisches Kunststück.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/windows-11-26h2-can-now-run-on-23-year-old-amd-athlon-64-cpus-thanks-to-winpopbit-1-1/",
+        "bewertung": "mittel"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-25-winpopbit-windows-11-amd-athlon-64.webp",
+        "ki_generiert": true
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-25T22:34:45.815Z"
+      }
+    },
+    {
+      "id": "2026-12-25-neushade-neural-path-tracing-rtx-4070",
+      "datum": "2026-12-25T17:19:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "Path Tracing",
+        "Neural Rendering",
+        "RTX 4070",
+        "GPU",
+        "Engine"
+      ],
+      "titel": "Neushade-Engine: Indie-Entwickler zeigt Echtzeit-Neural-Path-Tracing mit 60 FPS auf einer RTX 4070",
+      "schlagzeile": "Neushade-Engine: Echtzeit-Neural-Path-Tracing mit 60 FPS auf einer RTX 4070",
+      "kurz": "Der Indie-Entwickler FrostPunchGames hat mit der experimentellen Engine Neushade Echtzeit-Neural-Path-Tracing bei 60 FPS auf einer GeForce RTX 4070 demonstriert. Statt riesiger KI-Modelle kommen winzige neuronale Netze mit rund 10.000 Gewichten pro Netz zum Einsatz. Die Tech-Demo nutzt die bekannte Lumberyard-Bistro-Szene und zeigt Reflexionen sowie Lichtbrechung.",
+      "zusammenfassung": "Neuronales Rendering gilt als einer der wichtigsten Trends für die nächste Generation von Spielegrafik – nun sorgt ein Indie-Projekt für Aufsehen. Der Entwickler FrostPunchGames hat seine von Grund auf neu entwickelte, experimentelle Engine Neushade vorgestellt, die laut eigenen Angaben Echtzeit-Neural-Path-Tracing mit 60 Bildern pro Sekunde auf einer Nvidia GeForce RTX 4070 erreicht. Bemerkenswert ist dabei vor allem die Hardware-Basis: Die RTX 4070 ist eine Mittelklasse-Grafikkarte der Ada-Lovelace-Generation aus dem Jahr 2023 und kein aktuelles Flaggschiff. In einem auf X geteilten Video demonstriert der Entwickler die Beleuchtung anhand der bekannten Amazon-Lumberyard-Bistro-Szene aus Nvidias Open Research Content Archive (ORCA). Laut FrostPunchGames übernimmt ein Ansatz aus extrem kompakten neuronalen Netzen mit jeweils nur rund 10.000 Gewichten die Schattierung der 3D-Szene in Echtzeit. Dabei werden anspruchsvolle Lichteffekte wie Path-Tracing-Reflexionen und Lichtbrechung (Refraction) dargestellt. Unabhängige Tests oder eine öffentliche Demo liegen bislang zwar noch nicht vor, die Präsentation zeigt jedoch eindrucksvoll, welches Potenzial kleine neuronale Netze für Echtzeit-Path-Tracing auf bezahlbaren GPUs bieten.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks/",
+        "bewertung": "mittel"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-25-neushade-neural-path-tracing-rtx-4070.webp",
+        "ki_generiert": true
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-25T22:34:46.032Z"
+      }
+    },
+    {
+      "id": "2026-12-25-gigabyte-z990-stealth-duo-x-ice-ces-2027",
+      "datum": "2026-12-25T00:58:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "Gigabyte",
+        "Z990",
+        "Mainboard",
+        "Intel",
+        "Nova Lake-S",
+        "CES 2027"
+      ],
+      "titel": "Gigabyte zeigt weißes Z990 Stealth Duo X Ice Mainboard für Intel Nova Lake-S vor der CES 2027",
+      "schlagzeile": "Gigabyte Z990 Stealth Duo X Ice: Nova-Lake-Board mit Rückseiten-Anschlüssen",
+      "kurz": "Kurz vor der CES 2027 hat Gigabyte auf X ein weißes Z990-Mainboard mit Anschlüssen auf der Rückseite angeteasert. Das Z990 AORUS Stealth Duo X Ice nutzt den kommenden Sockel LGA1954 für Intels Nova-Lake-S-CPUs und setzt auf zwei DDR5-Slots. Ein kleines CQDIMM-Logo deutet zudem auf Unterstützung für extrem große Speichermodule hin.",
+      "zusammenfassung": "Gigabyte bereitet die nächste Intel-Desktop-Plattform für die CES 2027 vor und hat auf X einen ersten Teaser des Z990 AORUS Stealth Duo X Ice veröffentlicht. Das komplett in Weiß gehaltene Mainboard setzt auf das Stealth-Konzept mit nach hinten verlegten Anschlüssen für einen möglichst kabelfreien Innenraum – vorausgesetzt, man nutzt ein entsprechend kompatibles PC-Gehäuse. Wie TechPowerUp berichtet, zeigt die stark verkleidete Vorderseite im Wesentlichen nur den neuen Sockel LGA1954 für Intels kommende Nova-Lake-S-Prozessoren, zwei DDR5-Steckplätze sowie zwei vollwertige PCIe-Slots. Auf der Rückseite sind unter anderem der 24-Pin-ATX-Stromanschluss, ein weiterer 8-Pin-Anschluss, ein 20-Gbit/s-USB-C-Header und zwei ARGB-Anschlüsse zu erkennen. Besonders interessant ist ein kleines CQDIMM-Logo neben den Speicherslots: Quad-Rank-CQDIMM-Module erlauben bis zu 128 GB pro Riegel, wodurch selbst ein Board mit nur zwei Slots bis zu 256 GB Arbeitsspeicher aufnehmen könnte. Bisher hatte Gigabyte die Stealth-Reihe seit 2024 vor allem auf AMDs AM5-Plattform konzentriert. Preise, genaue Spezifikationen und den Marktstart will der Hersteller erst im Rahmen der CES 2027 bekannt geben.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027",
+        "bewertung": "hoch"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-25-gigabyte-z990-stealth-duo-x-ice-ces-2027.webp",
+        "ki_generiert": true
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-25T22:34:46.296Z"
+      }
+    },
+    {
+      "id": "2026-12-25-gta-6-pc-fanport-tequila-0-6-0-raytracing",
+      "datum": "2026-12-25T18:00:00+01:00",
+      "bereich": "games",
+      "label": "News",
+      "themen": [
+        "GTA 6",
+        "PC",
+        "Raytracing",
+        "GeForce RTX",
+        "Modding"
+      ],
+      "titel": "GTA 6 auf dem PC: Inoffizieller Fan-Port Tequila 0.6.0 verbessert Raytracing auf GeForce RTX",
+      "schlagzeile": "GTA 6 auf dem PC: Inoffizieller Fan-Port Tequila 0.6.0 verbessert Raytracing",
+      "kurz": "Das inoffizielle Fan-Projekt Tequila für GTA 6 unter Windows ist in Version 0.6.0 erschienen und verspricht über 40 Korrekturen, weniger Ruckler und schärferes Raytracing. Voraussetzung für die Verbesserungen ist allerdings eine Nvidia-GeForce-RTX-Grafikkarte. Eine offizielle PC-Version von GTA 6 hat Rockstar Games weiterhin nicht angekündigt.",
+      "zusammenfassung": "Rund um eine inoffizielle PC-Fassung von GTA 6 bleibt die Community aktiv: Nachdem Take-Two das frühere Projekt VODKA auf GitHub sperren ließ, entwickelt der Programmierer Xmarc seinen Ableger unter dem Namen Tequila weiter. Wie PC Games Hardware unter Berufung auf eine Ankündigung auf X und einen Bericht von Wccftech meldet, bringt die neue Version 0.6.0 mehr als 40 Fehlerbehebungen und technische Verbesserungen. Im Fokus stehen stabilere Bildraten mit weniger Stottern sowie sauberer dargestellte Raytracing-Reflexionen. Die neuen Raytracing-Optimierungen setzen laut Bericht allerdings zwingend eine Nvidia-GeForce-RTX-Grafikkarte voraus. In den vom Entwickler selbst veröffentlichten Messwerten fällt der Zugewinn besonders bei den langsamsten Frametimes deutlich größer aus als bei den durchschnittlichen FPS. Unabhängige Benchmarks von Fachredaktionen zu Version 0.6.0 liegen bislang jedoch noch nicht vor. Klar bleibt zudem: Mit einer offiziellen PC-Umsetzung hat Tequila nichts zu tun, und Rockstar Games unterstützt das Fan-Projekt nicht.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "PC Games Hardware (PCGH)",
+        "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/C-Port-Tequila-Raytracing-Geforce-RTX-1563299/",
+        "bewertung": "hoch"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-25-gta-6-pc-fanport-tequila-0-6-0-raytracing.webp",
+        "ki_generiert": true
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-25T22:34:46.568Z"
+      }
+    },
+    {
+      "id": "2026-12-25-linux-anacron-hintertuer-cve-2026-159651",
+      "datum": "2026-12-25T14:38:00+01:00",
+      "bereich": "software",
+      "label": "News",
+      "themen": [
+        "Linux",
+        "Sicherheit",
+        "Debian",
+        "Ubuntu",
+        "Anacron",
+        "CVE-2026-159651"
+      ],
+      "titel": "Linux-Hintertür CVE-2026-159651: Manipulierter Anacron-Patch ein Jahr lang in Debian und Ubuntu",
+      "schlagzeile": "Linux-Hintertür: Manipulierter Anacron-Patch ein Jahr in Debian und Ubuntu",
+      "kurz": "Sicherheitsforscher von Google haben eine gezielt eingebaute Hintertür im Linux-Systemdienst Anacron (CVE-2026-159651) entdeckt, die rund ein Jahr lang unbemerkt blieb. Betroffen waren Debian testing und unstable sowie Ubuntu 26.10 und Kali Linux, während das stabile Debian 13 (Trixie) verschont blieb. Bereinigte Pakete stehen ab sofort bereit und sollten umgehend eingespielt werden.",
+      "zusammenfassung": "Schwerer Sicherheitsvorfall im Linux-Ökosystem: Google-Sicherheitsforscher haben während einer Paketprüfung eine vorsätzlich eingeschleuste Hintertür im Aufgabenplaner Anacron aufgedeckt, die unter der Kennung CVE-2026-159651 geführt wird. Wie heise online und BleepingComputer berichten, wurde der Schadcode bereits im Dezember 2025 als Teil einer regulären Fehlerkorrektur eingebracht und blieb rund zwölf Monate unentdeckt. Über die normale Paketverteilung gelangten die manipulierten Versionen 2.3-46 bis 2.3-53 in die Entwicklungszweige Debian testing, unstable und experimental. Da andere Distributionen direkt auf diesen Zweigen aufbauen, landete die Hintertür auch in der regulären Veröffentlichung Ubuntu 26.10 sowie in Kali Linux. Die aktuelle stabile Version Debian 13 (Trixie) liefert hingegen das ältere Paket 2.3-43 aus und ist laut BleepingComputer nicht betroffen. Angreifer, die bereits über normale lokale Benutzerrechte auf einem betroffenen Rechner verfügen, konnten sich mithilfe einer speziellen Datei volle Root-Rechte verschaffen. Inzwischen haben Debian, Ubuntu und Kali Linux bereinigte Pakete veröffentlicht, sodass Administratoren und Nutzer betroffener Systeme schnellstmöglich aktualisieren sollten.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571753.html",
+        "bewertung": "hoch"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-25-linux-anacron-hintertuer-cve-2026-159651.webp",
+        "ki_generiert": true
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-25T22:34:46.828Z"
+      }
+    },
+    {
+      "id": "2026-12-25-windows-11-gaming-optimierungen-hohe-ram-preise",
+      "datum": "2026-12-25T08:30:00+01:00",
+      "bereich": "software",
+      "label": "News",
+      "themen": [
+        "Windows 11",
+        "Microsoft",
+        "Gaming-PC",
+        "RAM",
+        "DDR5"
+      ],
+      "titel": "Windows 11: Wegen hoher RAM-Preise will Microsoft 2027 bestehende Gaming-PCs optimieren",
+      "schlagzeile": "Windows 11: Microsoft optimiert Gaming-PCs wegen hoher RAM-Preise für 2027",
+      "kurz": "Angesichts extrem gestiegener Arbeitsspeicherpreise rückt Microsoft bei den Gaming-Plänen für Windows 11 vorhandene Hardware in den Fokus. Windows-Manager Ian LeGrow stellte für 2027 unter anderem kürzere Spielestarts bei Steam und Epic sowie ein sparsameres System in Aussicht. Konkrete Zusagen für höhere Bildraten in Spielen gibt es bislang allerdings nicht.",
+      "zusammenfassung": "Die massive Teuerung bei Arbeitsspeicher prägt inzwischen auch Microsofts Strategie für PC-Spieler. In einem Interview mit PCMag, das Windows Latest und PC Games Hardware aufgriffen, verwies Windows-Manager Ian LeGrow ausdrücklich auf die hohen RAM-Preise und erklärte, Gaming-Verbesserungen unter Windows 11 sollten spürbar auf bereits vorhandener Hardware ankommen. Das ist besonders für Spieler mit 16 GiB RAM oder weniger relevant: Laut der Steam-Hardware-Umfrage vom November 2026 verfügen nur rund 44 Prozent der erfassten PCs über mindestens 32 GiB Arbeitsspeicher. Ein Aufrüsten ist derzeit drastisch teurer als noch im Vorjahr – laut dem PCGH-RAM-Barometer lag ein 32-GiB-Kit DDR5-6000 CL30 (Kingston Fury Beast) Anfang Dezember 2026 bei einem Bestpreis von 675 Euro, nachdem im September 2025 noch 114 Euro genügten. Für 2027 verspricht Microsoft vor allem kürzere Wartezeiten beim ersten Spielstart über Steam und den Epic Games Store durch beschleunigte Shader-Kompilierung. Zudem sollen auch Systeme mit integrierter Grafik (iGPU) profitieren und Windows 11 insgesamt ressourcenschonender werden. Feste Versprechen zu messbar höheren FPS in einzelnen Spielen oder genauen Einsparungen beim Speicherverbrauch machte Microsoft bislang jedoch nicht.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "PC Games Hardware (PCGH)",
+        "url": "https://www.pcgameshardware.de/Windows-Software-277633/News/AM-Preise-Gaming-PC-Optimierung-Microsoft-1563277/",
+        "bewertung": "hoch"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-25-windows-11-gaming-optimierungen-hohe-ram-preise.webp",
+        "ki_generiert": true
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-25T22:34:47.041Z"
+      }
+    },
+    {
+      "id": "2026-12-25-us-ki-chip-exportverbote-trump-china",
+      "datum": "2026-12-25T15:54:00+01:00",
+      "bereich": "finanzen",
+      "label": "News",
+      "themen": [
+        "USA",
+        "China",
+        "KI-Chips",
+        "Exportkontrollen",
+        "ASML",
+        "Halbleiter"
+      ],
+      "titel": "US-KI-Chip-Exportverbote: Trump will Kongress-Gesetz unterzeichnen, China droht mit Vergeltung",
+      "schlagzeile": "US-KI-Chip-Exportverbote: Trump will Gesetz unterzeichnen, China droht",
+      "kurz": "US-Präsident Donald Trump will das vom Kongress beschlossene Gesetzespaket zur Verschärfung der Exportkontrollen für KI-Chips und Fertigungsanlagen unterzeichnen. Zwar äußerte er Bedenken wegen möglicher Schäden für die US-Chipbranche, verzichtet aber auf ein Veto. China warnt vor schweren Lieferkettenschocks und droht mit Vergeltung – auch europäische Ausrüster wie ASML geraten unter Druck.",
+      "zusammenfassung": "In der Halbleiterbranche droht zum Jahreswechsel eine deutliche Verschärfung der US-Handelsregeln: US-Präsident Donald Trump kündigte an Heiligabend im Gespräch mit NBC News an, den vom Kongress verabschiedeten „Export Controls Modernization Act“ zu unterzeichnen. Wie heise online Wirtschaft berichtet, hatte Trump noch am Vortag vor wirtschaftlichen Schäden für die US-Chipindustrie und einem neuen Handelskrieg mit China gewarnt, will aber dennoch kein Veto einlegen. Während er die leistungsfähigsten KI-Chips von chinesischem Zugriff abschotten will, hält er das Gesetz insgesamt für unnötig, da US-Hersteller andere hochwertige Chips weiter weltweit verkaufen sollten. Das Gesetzespaket beschneidet zudem den Handlungsspielraum des Präsidenten bei künftigen Ausnahmen für KI-Chips und Chipfertigungsanlagen. Aus Peking folgten prompt scharfe Warnungen: Laut Berichten von Bloomberg und der Financial Times droht China mit Vergeltungsmaßnahmen und warnt vor massiven Schocks für globale Lieferketten. Für Anleger im Tech- und Halbleitersektor sind nicht nur US-Konzernriesen wie Nvidia und AMD betroffen, sondern auch europäische Schlüsselzulieferer wie der Lithografie-Spezialist ASML, die erneut unter politischen Druck geraten. Wie stark sich die verschärften Regeln auf die Umsätze im Geschäftsjahr 2027 auswirken, hängt nun von der konkreten Umsetzung nach der Unterzeichnung ab.",
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "quelle": {
+        "name": "heise online Wirtschaft",
+        "url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html",
+        "bewertung": "hoch"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-25-us-ki-chip-exportverbote-trump-china.webp",
+        "ki_generiert": true
+      },
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-25T22:34:47.284Z"
+      }
+    },
+    {
       "id": "2026-12-24-intel-nova-lake-s-geekbench-6-leak",
       "datum": "2026-12-24T12:00:00+01:00",
       "bereich": "hardware",
