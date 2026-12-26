@@ -7,6 +7,190 @@
   },
   "eintraege": [
     {
+      "id": "2026-12-26-speicherkrise-samsung-sk-hynix-rahmenvertraege-sieben-jahre",
+      "datum": "2026-12-26T15:07:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "RAM",
+        "DRAM",
+        "SSD",
+        "Speicherpreise",
+        "Samsung",
+        "SK Hynix"
+      ],
+      "titel": "Samsung und SK Hynix verlängern Langzeitverträge mit Großkunden auf sieben Jahre – Speicher könnte teuer bleiben",
+      "schlagzeile": "Speicherkrise: Samsung und SK Hynix binden Großkunden nun bis zu sieben Jahre",
+      "kurz": "Samsung und SK Hynix haben laut einem südkoreanischen Bericht ihre Langzeitverträge mit Großkunden auf sieben Jahre erweitert. Gemeinsam stellen die beiden Hersteller rund zwei Drittel der weltweiten Speicherchips her. Für Käufer von RAM und SSDs könnte das bedeuten, dass die Preise länger hoch bleiben.",
+      "zusammenfassung": "Die Speicherkrise könnte länger dauern als erhofft. Wie heise online unter Berufung auf die Wirtschaftszeitung Seoul Economic Daily berichtet, haben Samsung und SK Hynix kurz vor Weihnachten ihre Langzeitverträge mit Großkunden erweitert. Solche „Long Term Agreements“ (LTA) liefen bisher über maximal fünf Jahre, nun sollen sie sieben Jahre gelten. Kunden der beiden Chiphersteller sollen dafür eine Option ihrer Verträge genutzt haben. Diese Abkommen über Preise und feste Abnahmemengen können jährlich neu verhandelt und dabei auch verlängert werden, und auch Micron, der dritte große Speicherhersteller, soll die Laufzeit seiner LTAs auf sieben Jahre erweitert haben. Samsung habe seine LTAs bereits mit zehn Kunden abgeschlossen, mit zehn weiteren werde noch verhandelt; die Namen nennt die Zeitung nicht. Laut dem Bericht sollen 70 Prozent der Chipproduktion von Samsung bis ins Jahr 2030 von den Verträgen betroffen sein. Hersteller von Speichermodulen für Endkunden müssten sich dann um die verbleibenden 30 Prozent streiten. Bei SK Hynix sollen 50 Prozent des Volumens bis 2028 quasi schon verkauft sein. Für diese Reservierungen sollen bei beiden Unternehmen auch Vorauszahlungen geleistet werden, was sich in den Bilanzen niederschlagen könnte. Hintergrund ist die anhaltend hohe Nachfrage der KI-Industrie nach Speicherchips, die für LPDDR- und HBM-Bausteine nahezu jeden Preis zahlt. Die großen Hersteller haben ihre Produktion deshalb auf diese Typen verlagert, sodass das für PCs gefragte DDR5 knapp wurde. Zuletzt gab es laut heise leicht sinkende Preise, vor allem bei SSDs, weil Privatanwender und kleine Gerätehersteller nicht jeden Preis zahlen können, eine Rückkehr auf das sehr niedrige Niveau von etwa Mitte 2025 hatte Micron jedoch schon Mitte 2026 ausgeschlossen. Für Aufrüster und Käufer gebrauchter Hardware bleibt die Preisentwicklung bei RAM und SSDs damit ein wichtiger Faktor. Das ist keine Anlageberatung.",
+      "quelle": {
+        "name": "heise online",
+        "url": "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html"
+      },
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-26T21:42:47.541Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-26-speicherkrise-samsung-sk-hynix-rahmenvertraege-sieben-jahre.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-26-coinbase-exploit-weihnachtstag-unternehmensgelder",
+      "datum": "2026-12-26T16:32:00+01:00",
+      "label": "News",
+      "bereich": "finanzen",
+      "themen": [
+        "Coinbase",
+        "Krypto",
+        "Sicherheit",
+        "Exploit"
+      ],
+      "titel": "Coinbase bestätigt Exploit am Weihnachtstag: Angreifer erbeuteten Unternehmensgelder über einen Fehler bei der Einzahlungsverarbeitung",
+      "schlagzeile": "Coinbase bestätigt Exploit am Weihnachtstag – Kundengelder laut Börse sicher",
+      "kurz": "Die Kryptobörse Coinbase hat bestätigt, dass Angreifer am Weihnachtstag einen Fehler auf ihrer Plattform ausgenutzt und Unternehmensgelder gestohlen haben. Zuvor hatten Blockchain-Analysten verdächtige Abflüsse von mehr als 86 Millionen US-Dollar gemeldet. Laut Coinbase sind Kundengelder nicht betroffen und die Lücke ist geschlossen.",
+      "zusammenfassung": "Die Kryptobörse Coinbase hat einen Sicherheitsvorfall am Weihnachtstag bestätigt. Früh am Freitagmorgen hatte der Blockchain-Forscher MLM auf Telegram über Abflüsse von rund 80 Millionen US-Dollar in Kryptowährungen von Coinbase über mehrere Stunden berichtet. Die Abflüsse bestanden überwiegend aus dem Stablecoin USDC sowie aus Coinbase Wrapped Bitcoin (cbBTC). Die Analyseplattform Lookonchain meldete später, dass 40 Wallets, die möglicherweise vom selben Akteur kontrolliert werden, mehr als 86 Millionen US-Dollar von Coinbase abgezogen hätten, darunter über 80 Millionen USDC und 115,5 cbBTC im Wert von 5,76 Millionen US-Dollar. Der Großteil sei anschließend in 41.791 ETH, damals etwa 66,79 Millionen US-Dollar wert, und 18,68 Millionen DAI getauscht worden. Coinbase bestätigte danach, dass Angreifer einen Fehler auf der Plattform ausgenutzt hätten, um Unternehmensgelder zu stehlen. Der Support schrieb auf X, es habe keinen Zugriff auf Coinbase-Systeme oder -Konten gegeben und es sei ein kleiner Betrag der Unternehmenskasse über einen Fehler entwendet worden. Die Lücke sei geschlossen, man verfolge die Verantwortlichen und arbeite an der Rückholung der Gelder, weder der Geschäftsbetrieb noch Kundengelder seien betroffen. Wie viel tatsächlich gestohlen wurde und ob die gemeldeten Abflüsse vollständig mit dem Fehler zusammenhängen, hat Coinbase nicht offengelegt, sodass die Bezeichnung als kleiner Betrag im Kontrast zu den von Analysten genannten Summen steht. Laut BleepingComputer hielt Coinbase Ende September 2026 rund 8,6 Milliarden US-Dollar an Zahlungsmitteln und Zahlungsmitteläquivalenten. Am Samstag berichtete der Blockchain-Forscher Darcy, dass etwa 604.095 USDC von Adressen, die dem mutmaßlichen Angreifer zugerechnet werden, an sechs Einzahlungsadressen der Börse Bybit gegangen seien; die Gelder seien in Abstimmung mit Bybit eingefroren worden. Den Ermittlungen zufolge könnten die Vorbereitungen für den Angriff mehr als zwei Monate zuvor begonnen haben. Das ist keine Anlageberatung.",
+      "quelle": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+      },
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-26T21:42:47.335Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-26-coinbase-exploit-weihnachtstag-unternehmensgelder.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-26-take-two-sixm-markenanmeldung-gta-online",
+      "datum": "2026-12-26T14:50:00+01:00",
+      "label": "News",
+      "bereich": "games",
+      "themen": [
+        "GTA 6",
+        "Rockstar",
+        "Take-Two",
+        "SixM",
+        "FiveM"
+      ],
+      "titel": "Take-Two meldet die Marke „SixM“ an – Hinweise auf eigene Multiplayer-Server, Mods und einen Marktplatz",
+      "schlagzeile": "„SixM“: Take-Two-Markenanmeldung weckt Hoffnungen auf RP-Server für GTA 6",
+      "kurz": "Take-Two Interactive hat die Bezeichnung „SixM“ in Großbritannien und den USA als Marke angemeldet. Der Name erinnert an FiveM, die beliebte Plattform für Community-Server und Rollenspiel in GTA V. Die Anmeldungen nennen unter anderem eigene Multiplayer-Server, Modding-Werkzeuge und einen Online-Marktplatz, GTA 6 wird darin aber nicht ausdrücklich erwähnt.",
+      "zusammenfassung": "Der Rockstar-Mutterkonzern Take-Two Interactive hat die Bezeichnung „SixM“ als Marke angemeldet. Nach Angaben von XboxDynasty, das sich auf den Rockstar-Insider Tex2 beruft, erfolgte die Anmeldung am 21. Dezember 2026 in Großbritannien und am 23. Dezember in den USA. Der Name erinnert deutlich an FiveM, die Plattform, mit der PC-Spieler von GTA V eigene Multiplayer-Server außerhalb des regulären Online-Modus betreiben, besonders beliebt für Rollenspiel-Server. Die britische Anmeldung bezieht sich laut GamesRadar+ auf „computer software for the administration of online games“. XboxDynasty listet als genannte Bereiche unter anderem die Erstellung und das Hosting individueller Multiplayer-Server, Werkzeuge zur Modifikation von Multiplayer-Spielen, Software Development Kits für Content-Ersteller sowie die Veröffentlichung spielergenerierter Inhalte und Mods auf. Außerdem genannt werden ein Online-Marktplatz für individuelle Spielinhalte, virtuelle Gegenstände wie Karten, Charaktere, Kleidung und Fahrzeuge sowie Abonnementdienste für Spielerweiterungen. Ein solcher Marktplatz könnte es Spielern ermöglichen, eigene Kreationen nicht nur zu verbreiten, sondern auch zu verkaufen. Die aufgeführten Kategorien belegen allerdings nicht, dass alle diese Funktionen tatsächlich entwickelt werden. Rockstar hatte im August 2023 das Team Cfx.re übernommen, das hinter FiveM und RedM steht. SixM wäre vor diesem Hintergrund ein naheliegender Name für eine entsprechende Plattform der nächsten GTA-Generation. Allerdings verwenden laut XboxDynasty auch inoffizielle Multiplayer-Projekte bereits diese Bezeichnung, sodass die Anmeldungen ebenso dem Schutz des Namens dienen könnten. Rockstar hat bisher weder SixM noch den Multiplayer-Modus von GTA 6 offiziell angekündigt, GTA VI wird in den Anmeldungen nicht ausdrücklich genannt, und offen ist auch, ob eine solche Plattform nur für den PC oder auch für Xbox und PlayStation gedacht wäre. GamesRadar+ verweist zudem auf einen Bericht, wonach der Online-Modus von GTA 6 frühestens in sechs Monaten startbereit sein soll; bestätigt ist das nicht.",
+      "quelle": {
+        "name": "GamesRadar+",
+        "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/"
+      },
+      "weitere_links": [
+        {
+          "name": "XboxDynasty",
+          "url": "https://www.xboxdynasty.de/news/grand-theft-auto-vi/sixm-markenanmeldung-deutet-auf-rp-server-hin/"
+        }
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-26T21:42:46.902Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-26-take-two-sixm-markenanmeldung-gta-online.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-26-nvidia-open-iov-geforce-gpu-sharing-linux-kernel-abgelehnt",
+      "datum": "2026-12-26T13:15:00+01:00",
+      "label": "News",
+      "bereich": "software",
+      "themen": [
+        "Nvidia",
+        "Linux",
+        "Treiber",
+        "Nova",
+        "Open-IOV",
+        "Virtualisierung"
+      ],
+      "titel": "Nova-Maintainer lehnt Open-IOV ab: Kostenloses GPU-Sharing für GeForce-Karten soll nicht in den Linux-Kernel",
+      "schlagzeile": "Linux: Nvidia-Ingenieur lehnt freies GPU-Sharing für GeForce-Karten im Kernel ab",
+      "kurz": "Der Nvidia-Ingenieur Alexandre Courbot, Mitbetreuer des neuen quelloffenen Linux-Treibers Nova, hat den Vorschlag abgelehnt, den Treiber Open-IOV in den Linux-Kernel aufzunehmen. Open-IOV erlaubt es, eine GeForce-Grafikkarte kostenlos von mehreren virtuellen Maschinen gemeinsam nutzen zu lassen – eine Funktion, die sonst meist Enterprise-Karten und Lizenzen vorbehalten ist. Der Entwickler von Open-IOV sieht darin einen Interessenkonflikt.",
+      "zusammenfassung": "Auf der Mailingliste des Linux-Kernels ist ein Streit um GPU-Sharing für GeForce-Karten eskaliert. Der Entwickler Arthur Rasmusson hatte vorgeschlagen, seinen Treiber Open-IOV in den Kernel aufzunehmen. Open-IOV lässt mehrere virtuelle Maschinen eine einzige GeForce-GPU gemeinsam nutzen, ohne dass eine kostenpflichtige vGPU-Lizenz nötig ist. Ab der RTX-20-Serie übernimmt bei Nvidia-Karten ein kleiner Prozessor auf der GPU, der GPU System Processor (GSP), Verwaltungsaufgaben. Open-IOV stellt jeder virtuellen Maschine einen nachgebildeten GSP bereit, sodass Nvidias Standardtreiber dort unverändert läuft. Bisher lässt sich das als Zusatz installieren, den Nutzer selbst einrichten; im Kernel würde die Funktion mit Linux ausgeliefert und gepflegt, statt bei jedem Update neu gebaut werden zu müssen. Der Nova-Mitbetreuer Danilo Krummrich von Red Hat hatte den Vorschlag schon am 19. Dezember abgelehnt, weil Nova der vorgesehene Weg sei und es keinen Raum für doppelte Arbeit gebe. Vier Tage später bot Rasmusson an, den Treiber in Rust auf Basis von Nova neu zu schreiben, und diese Nachricht bezeichnete Alexandre Courbot, ebenfalls Nova-Mitbetreuer und Nvidia-Ingenieur, als „nonsensical LLM word salad“. Sein technischer Einwand: Einen GSP im Kernel nachzubilden bedeute, undokumentierten und veränderlichen Firmware-Schnittstellen von Nvidia für eine ständig wachsende Liste proprietärer Gast-Treiber hinterherzulaufen; diese Arbeit gehöre in den User Space, also in ein normales Programm außerhalb des Kernels. Rasmusson bestreitet, dass sein Vorschlag von einem Sprachmodell erzeugtes Rauschen sei, und widerspricht der Aussage, die Schnittstellen seien undokumentiert. Er sieht einen Interessenkonflikt, weil es um eine bezahlte Funktion geht. John Hubbard, ebenfalls von Nvidia, forderte ihn daraufhin auf, das Nova-Projekt nicht weiter zu belästigen. Nova soll selbst GPU-Sharing bekommen, allerdings über das Hardware-Verfahren SR-IOV, das GeForce-Karten für Endkunden laut Rasmusson nicht besitzen. Für Besitzer von GeForce-Karten unter Linux bleibt Open-IOV damit vorerst eine selbst zu installierende Lösung außerhalb des Kernels.",
+      "quelle": {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project"
+      },
+      "weitere_links": [
+        {
+          "name": "ComputerBase zu Open-IOV (10.12.)",
+          "url": "https://www.computerbase.de/news/grafikkarten/eine-gpu-fuer-viele-pcs-open-iov-ueberwindet-nvidias-geforce-beschraenkungen.100764/"
+        }
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-26T21:42:47.131Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-26-nvidia-open-iov-geforce-gpu-sharing-linux-kernel-abgelehnt.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-26-doompascal-gtx-1080-ti-doom-dark-ages",
+      "datum": "2026-12-26T13:39:00+01:00",
+      "label": "News",
+      "bereich": "hardware",
+      "themen": [
+        "Nvidia",
+        "GTX 1080 Ti",
+        "Pascal",
+        "Mod",
+        "DOOM",
+        "gebrauchte Hardware"
+      ],
+      "titel": "DoomPascal: Inoffizielle Kompatibilitätsschicht bringt DOOM: The Dark Ages auf die GTX 1080 Ti ohne Raytracing-Hardware",
+      "schlagzeile": "GTX 1080 Ti: Mod DoomPascal startet DOOM: The Dark Ages trotz Raytracing-Pflicht",
+      "kurz": "Ein Modder hat mit DoomPascal eine experimentelle Kompatibilitätsschicht veröffentlicht, mit der DOOM: The Dark Ages auf einer GeForce GTX 1080 Ti läuft, obwohl das Spiel eine Grafikkarte mit Hardware-Raytracing voraussetzt. Auf niedrigster Detailstufe meldet der Entwickler rund 64 FPS in nativem 1080p, ohne Upscaling und ohne Frame Generation. Das Projekt entstand nach eigenen Angaben mit KI-Unterstützung und ist noch mit sichtbaren Einschränkungen verbunden.",
+      "zusammenfassung": "DOOM: The Dark Ages setzt offiziell eine Grafikkarte mit Hardware-Raytracing voraus; id Software nennt als Mindestanforderung unter anderem die GeForce RTX 2060 Super oder die Radeon RX 6600. Der Modder MrKrut0y zeigt nun in einem Beitrag im Subreddit r/OptimizedGaming, dass das Spiel mit seiner Kompatibilitätsschicht DoomPascal auch auf einer GeForce GTX 1080 Ti mit 11 GB läuft, einer Pascal-Karte von 2017 ohne Raytracing-Einheiten. Sein Testsystem bestand aus der GTX 1080 Ti, einem Ryzen 5 5600, Windows 10 und dem Nvidia-Treiber 582.78. Auf dem niedrigsten Preset „Handheld PC“ und mit TAA erreichte er laut eigener Messung etwa 64 FPS in nativem 1920 × 1080, ohne Auflösungsskalierung und ohne Frame Generation. Technisch setzt DoomPascal auf einen eigenen Vulkan-Proxy und einen SPIR-V-Shader-Übersetzer: Die Schicht verändert bestimmte Angaben zu den Fähigkeiten der GPU und übersetzt nicht unterstützte Shader-Befehle lokal. Dazu gehört die Umwandlung bestimmter FP16-Operationen in FP32 sowie die Annäherung von Inline-Ray-Queries als „kein Treffer“, während die separate Raytracing-Pipeline erhalten bleibt. Das hat Folgen für die Darstellung: Der Entwickler warnt vor Fehlern bei Beleuchtung, Reflexionen, Schatten und Sichtbarkeit sowie vor Flackern in Menüs und Zwischensequenzen. Ein vollwertiger, optisch gleichwertiger Rastermodus ist DoomPascal also nicht. Nach Angaben des Modders half das KI-Modell GPT Astra 6.3 bei Recherche, Code, Absturzanalyse, Tests und Dokumentation; als Inspiration nennt er den Thanos Wrapper von jase212007, mit dem Indiana Jones and the Great Circle auf einer GTX 1050 Ti ausprobiert wurde. DoomPascal 0.2.0 steht kostenlos auf GitHub bereit. Der eigenständige Launcher findet die Steam-Installation, bereitet die Änderungen vor und stellt die Originaldateien nach dem Beenden wieder her; die erste Shader-Verarbeitung kann einige Minuten dauern. Laut Tech Prolonged ist die Mod bisher nur auf die Steam-Version, einen bestimmten Spiel-Build und Treiber 582.78 ausgelegt, und mit Version 0.2.0 hatte der Entwickler noch keinen kompletten Spieldurchlauf absolviert. Ob DoomPascal auch auf anderen älteren Grafikkarten funktioniert, ist noch nicht geprüft. Für Besitzer gebrauchter Pascal-Karten ist das Projekt dennoch ein interessanter Hinweis darauf, dass KI-gestützte Kompatibilitätsschichten die Nutzungsdauer älterer Hardware verlängern könnten.",
+      "quelle": {
+        "name": "Wccftech",
+        "url": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/"
+      },
+      "weitere_links": [
+        {
+          "name": "Tech Prolonged",
+          "url": "https://techprolonged.com/2026/12/unofficial-mod-gets-doom-the-dark-ages-running-on-a-gtx-1080-ti/"
+        },
+        {
+          "name": "GitHub: DoomPascal",
+          "url": "https://github.com/MrKrut0y/doom-dark-ages-gtx-1080-ti"
+        }
+      ],
+      "approved": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-26T21:42:46.707Z"
+      },
+      "ki_unterstuetzt": true,
+      "bild": {
+        "datei": "assets/img/news/2026-12-26-doompascal-gtx-1080-ti-doom-dark-ages.webp",
+        "ki_generiert": true
+      }
+    },
+    {
       "id": "2026-12-25-amd-zen-1-bis-4-linux-7-5-leistungsplus",
       "datum": "2026-12-25T10:00:00+01:00",
       "bereich": "hardware",
