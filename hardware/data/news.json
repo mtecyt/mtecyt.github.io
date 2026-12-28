@@ -7,6 +7,138 @@
   },
   "eintraege": [
     {
+      "id": "2026-12-28-intel-nova-lake-s-bfc-haendlerpreise-leak",
+      "datum": "2026-12-28T11:30:00+01:00",
+      "bereich": "hardware",
+      "label": "Leak",
+      "themen": [
+        "Intel",
+        "CPU",
+        "Nova Lake-S"
+      ],
+      "titel": "Britischer Händler listet Intel Core Ultra 9 4970K BFC und Core Ultra 7 4870K BFC mit Preisen",
+      "schlagzeile": "Leak: Kosten Intels Nova-Lake-BFC-CPUs bis zu 800 Euro?",
+      "kurz": "Der britische Händler LambdaTek listet zwei noch nicht vorgestellte Nova-Lake-S-Prozessoren mit großem Cache. Der Core Ultra 9 4970K BFC soll umgerechnet rund 800 Euro kosten, der Core Ultra 7 4870K BFC rund 574 Euro. Intel hat weder Preise noch Daten bestätigt.",
+      "zusammenfassung": "Beim britischen Händler LambdaTek sind Einträge für zwei noch nicht offiziell vorgestellte Desktop-Prozessoren aus Intels Nova-Lake-S-Generation aufgetaucht. Gelistet werden der Core Ultra 9 4970K BFC und der Core Ultra 7 4870K BFC, beide mit 144 MB L3-Cache samt bLLC, dem großen Zusatz-Cache, für den das Kürzel BFC steht. Der Core Ultra 9 4970K BFC steht mit 557,99 Pfund ohne beziehungsweise 669,59 Pfund mit Steuern in der Liste, umgerechnet rund 800 Euro. Er soll acht P-Cores, 16 E-Cores und vier LP-E-Cores sowie einen Basistakt von 3,3 GHz bieten. Der Core Ultra 7 4870K BFC wird mit 399,94 Pfund ohne beziehungsweise 479,93 Pfund mit Steuern geführt, rund 574 Euro, und hat 12 statt 16 E-Cores bei 3,2 GHz Basistakt. Die Angaben decken sich laut ComputerBase mit den bisherigen Gerüchten zu beiden Modellen. Ob die Händlerpreise etwas über Intels spätere offizielle Preisempfehlungen aussagen, ist offen; frühe Listungen enthalten oft Platzhalterpreise. Über dem 4970K BFC sollen noch die Flaggschiffe 4990X BFC und 4980X BFC folgen, das 52-Kern-Modell laut Gerüchten frühestens Ende Mai 2027. Nova Lake-S nutzt den neuen Sockel LGA 1954 und braucht Mainboards mit Chipsätzen der 900er-Serie. Intel wird die Generation voraussichtlich im ersten Quartal 2027 vorstellen. Bis dahin bleiben alle Preise und Daten unbestätigt.",
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/prozessoren/intel-nova-lake-s-haendler-nennt-preise-fuer-big-fucking-cache-prozessoren.101003/",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices"
+        },
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/356180/intel-core-ultra-9-4970k-bfc-shows-up-at-uk-retailer-with-gbp-558-price-tag"
+        }
+      ],
+      "zuverlaessigkeit": {
+        "stufe": "mittel",
+        "begruendung": "Händlerlistung (LambdaTek), von ComputerBase, Tom's Hardware und TechPowerUp aufgegriffen; Intel hat Preise und Spezifikationen nicht bestätigt, Platzhalterpreise sind möglich."
+      },
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-28T23:40:12.353Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-28-intel-nova-lake-s-bfc-haendlerpreise-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-28-playstation-datenschutz-ki-training",
+      "datum": "2026-12-28T11:49:00+01:00",
+      "bereich": "games",
+      "label": "News",
+      "themen": [
+        "PlayStation",
+        "Sony",
+        "Datenschutz",
+        "KI"
+      ],
+      "titel": "Sonys neue PlayStation-Datenschutzrichtlinie erlaubt KI-Training mit persönlichen Daten",
+      "schlagzeile": "PlayStation: Sony darf Nutzerdaten jetzt für KI-Training nutzen",
+      "kurz": "Sony hat die Datenschutzrichtlinie für PlayStation-Dienste rückwirkend zum 29. September 2026 vereinheitlicht. Sie erlaubt ausdrücklich, persönliche Daten zum Training von KI- und Machine-Learning-Modellen zu verwenden. Eine klare Widerspruchsmöglichkeit ist nicht erkennbar.",
+      "zusammenfassung": "Sony Interactive Entertainment hat PlayStation-Nutzer Ende Dezember per E-Mail über eine neue, weltweit einheitliche Datenschutzrichtlinie informiert. Laut der Mail gilt sie bereits seit dem 29. September 2026 und fasst die bisherigen regionalen Fassungen zu einer globalen Richtlinie zusammen. Neu ist eine ausdrückliche Passage: Sony darf persönliche Daten nutzen, um Dienste und Technologien zu entwickeln, etwa Benutzeroberflächen, Spieleleistung oder neue Technologien, einschließlich der Entwicklung und des Trainings von KI- und Machine-Learning-Modellen. In der Mail heißt es, Nutzer müssten nichts tun, damit die Änderungen wirksam werden. Laut Polygon und Neowin gibt es keinen erkennbaren Weg, dem KI-Training zu widersprechen. Zu den erfassten Daten zählen laut Richtlinie unter anderem Kontakt- und Rechnungsdaten, Geburtsdatum, Profilangaben sowie Inhalte aus Sprach- und Textnachrichten, Umfragen und nutzergenerierte Inhalte. Golem weist darauf hin, dass unklar bleibt, ob auch Daten aus Offline-Spielsitzungen auf der PS5 verwendet werden. Für Nutzer in der EU können über die DSGVO zusätzliche Rechte gelten; die Richtlinie enthält für einzelne Regionen ergänzende Angaben. Sony hat sich über die Mail hinaus bisher nicht näher geäußert. Die Änderung sorgt in der Community für deutliche Kritik.",
+      "quelle": {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "Golem.de",
+          "url": "https://www.golem.de/news/playstation-5-sonys-plaene-zum-ki-training-mit-nutzerdaten-erregen-kritik-2612-216766.html"
+        },
+        {
+          "name": "Neowin",
+          "url": "https://www.neowin.net/news/playstation-policy-change-lets-sony-train-ai-on-your-data-with-no-opt-out/"
+        }
+      ],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-28T23:40:12.682Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-28-playstation-datenschutz-ki-training.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-28-singapur-anklage-megaspeed-nvidia-server",
+      "datum": "2026-12-28T05:04:00+01:00",
+      "bereich": "finanzen",
+      "label": "News",
+      "themen": [
+        "Nvidia",
+        "Exportkontrollen",
+        "KI-Chips"
+      ],
+      "titel": "Singapur klagt früheren Nvidia-Kunden Megaspeed wegen Transfer von 576 KI-Servern für 161,84 Mio. US-Dollar an",
+      "schlagzeile": "Nvidia-Chips: Singapur klagt Ex-Kunden Megaspeed an",
+      "kurz": "Singapur hat am 28. Dezember Anklage gegen Megaspeed erhoben. Die Firma soll 2024 an der Weitergabe von 576 Servern mit Nvidia-H800-Chips im Wert von rund 162 Millionen US-Dollar beteiligt gewesen sein, die als Erlöse aus Straftaten gelten. Es ist das erste Strafverfahren gegen das Unternehmen.",
+      "zusammenfassung": "Die Behörden in Singapur haben am Montag, 28. Dezember 2026, Anklage gegen den früheren Nvidia-Kunden Megaspeed International erhoben. Laut CNBC geht es um zwei Anklagepunkte nach Singapurs Gesetz gegen Geldwäsche und schwere Straftaten. Megaspeed soll 2024 mit der Firma Aperia International zusammengewirkt haben, um Server weiterzugeben, die Aperia anschließend an Superphi verkaufte. Der erste Punkt betrifft 512 Dell-Server mit H800-Beschleunigern im Wert von 142,8 Mio. US-Dollar, der zweite 64 Asus-Server mit H800 im Wert von 19,04 Mio. US-Dollar. Bei einer Verurteilung droht pro Anklagepunkt eine Geldstrafe von bis zu 1 Mio. Singapur-Dollar oder dem Doppelten der betroffenen Erlöse, je nachdem, was höher ist. Laut Bloomberg ist Singapur das erste Land, das Megaspeed strafrechtlich verfolgt; das Verfahren gilt als Signal gegen den Schmuggel von Nvidia-KI-Chips nach China trotz US-Exportkontrollen. Die Ermittlungen laufen seit Februar 2025; am 21. Dezember hatte das Finanzministerium zudem einen Prüfer für Megaspeed und drei weitere Firmen eingesetzt. Nvidia selbst ist nicht angeklagt. Eine Kursbewegung der Nvidia-Aktie wegen der Anklage ist in den Quellen nicht belegt. Megaspeed muss sich nun vor Gericht verantworten; bis zum Urteil gilt die Unschuldsvermutung.",
+      "quelle": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811"
+        }
+      ],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-28T23:40:13.072Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-28-singapur-anklage-megaspeed-nvidia-server.webp",
+        "ki_generiert": true
+      }
+    },
+    {
       "id": "2026-12-26-speicherkrise-samsung-sk-hynix-rahmenvertraege-sieben-jahre",
       "datum": "2026-12-26T15:07:00+01:00",
       "label": "News",
