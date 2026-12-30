@@ -7,6 +7,447 @@
   },
   "eintraege": [
     {
+      "id": "2026-12-30-asus-touchpad-treiber-luecke-239-notebooks",
+      "datum": "2026-12-30T20:40:00+01:00",
+      "bereich": "software",
+      "label": "News",
+      "themen": [
+        "Sicherheitslücke",
+        "Asus",
+        "Treiber"
+      ],
+      "titel": "Asus rät wegen Lücke im Touchpad-Treiber von der Nutzung von 239 alten Notebook-Modellen ab",
+      "schlagzeile": "Treiber-Lücke: Asus rät von 239 alten Notebooks ab",
+      "kurz": "Eine Lücke im Touchpad-Treiber älterer Asus-Notebooks erlaubt lokalen Angreifern, Code mit SYSTEM-Rechten auszuführen. Weil der Treiber das Supportende erreicht hat, behebt Asus die Lücke nicht, sondern rät, betroffene Geräte nicht mehr zu nutzen. Ein Tool zum Entfernen der Komponente gibt es.",
+      "zusammenfassung": "Asus hat einen Sicherheitshinweis zur Lücke CVE-2026-137719 veröffentlicht. Sie steckt in der Komponente ASGCoInstaller des Asus-Touchpad-Treiberpakets und erlaubt einem lokalen Angreifer mit geringen Rechten, beliebigen Code mit SYSTEM-Rechten auszuführen. Die Schwere ist mit 7,3 als hoch eingestuft. Laut CVE-Eintrag sind 239 Notebook-Modelle betroffen. Da der Treiber bereits sein Supportende erreicht hat, will Asus ihn nicht reparieren und stuft die Geräte als „Legacy“ ein; Kunden sollen sie laut Neowin nicht mehr verwenden. Zusätzlich bietet Asus das Werkzeug ASGCoInstallerRemediation zum Download an, das die anfällige Komponente offenbar entfernt. Wer ein älteres Asus-Notebook nutzt, sollte die Modellliste prüfen und das Tool zumindest ausführen. Für einen Angriff ist lokaler Zugriff nötig.",
+      "quelle": {
+        "name": "Neowin",
+        "url": "https://www.neowin.net/news/asus-asks-customers-to-stop-using-over-200-laptop-models-due-to-touchpad-driver-exploit/",
+        "bewertung": "mittel"
+      },
+      "weitere_links": [],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:50:01.539Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-30-asus-touchpad-treiber-luecke-239-notebooks.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-30-ps6-apu-b0-rdna5-treiber-leak",
+      "datum": "2026-12-30T19:59:00+01:00",
+      "bereich": "hardware",
+      "label": "Leak",
+      "themen": [
+        "PS6",
+        "AMD",
+        "Konsole"
+      ],
+      "titel": "Mutmaßliche PS6-APUs in AMD-Treibern aufgetaucht, eine bereits in Revision B0",
+      "schlagzeile": "Leak: Steckt der PS6-Chip schon in Revision B0?",
+      "kurz": "In neuen AMD-Treibern tauchen zwei APU-Bezeichnungen auf, die Forennutzer der PlayStation 6 oder einem PS6-Handheld zuordnen. Eine davon trägt die Revision B0, was auf fortgeschrittene Tests hindeutet. Sony und AMD haben nichts bestätigt.",
+      "zusammenfassung": "Nutzer im AnandTech-Forum haben in neuen AMD-Treibern die Bezeichnungen „AT Lite1 B0“ und „AT Lite3“ entdeckt. Sie passen zu internen Namensschemata, die AMD früher für Halo-APUs und Konsolenchips genutzt hat. Deshalb wird vermutet, dass mindestens einer der Chips für die PlayStation 6 oder einen gerüchteweise geplanten PS6-Handheld gedacht ist. Die Revision B0 würde bedeuten, dass der Chip schon mindestens die zweite, größere Überarbeitung nach A0 erreicht hat. Welche Bezeichnung zu welchem Gerät gehört, ist unklar. Bisherigen Gerüchten zufolge soll der Handheld zwei Zen-6-LP-Kerne, vier Zen-6c-Kerne und 16 RDNA-5-CUs haben, die Heimkonsole mit der APU Orion sieben bis acht Zen-6c-Kerne, zwei LP-Kerne und 52 bis 54 CUs. Laut TechPowerUp deuten Berichte zugleich an, dass Sony es mit dem Marktstart nicht eilig hat. Sony und AMD haben weder Chips noch Daten bestätigt.",
+      "zuverlaessigkeit": {
+        "stufe": "mittel",
+        "begruendung": "Treiber-Fund von Forennutzern (AnandTech), aufgegriffen von TechPowerUp und Wccftech; Zuordnung zur PS6 ist eine Vermutung, Specs stammen aus älteren Gerüchten."
+      },
+      "quelle": {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356270/sony-ps6-apus-spotted-in-recent-rdna-5-drivers-suggest-hardware-testing-well-underway",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/playstation-6-chip-b0-revision-major-step/"
+        }
+      ],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:49:59.911Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-30-ps6-apu-b0-rdna5-treiber-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-30-warhammer-40k-dark-heresy-verschiebung",
+      "datum": "2026-12-30T18:12:00+01:00",
+      "bereich": "games",
+      "label": "News",
+      "themen": [
+        "Warhammer 40.000",
+        "RPG"
+      ],
+      "titel": "Owlcat verschiebt Warhammer 40,000: Dark Heresy um vier Wochen",
+      "schlagzeile": "Warhammer 40,000: Dark Heresy kommt vier Wochen später",
+      "kurz": "Owlcat Games verschiebt sein Rollenspiel Warhammer 40,000: Dark Heresy um vier Wochen in den Februar 2027. Das Studio will Fehler beheben und zum Start möglichst viele Spieler erreichen. Auch die Beta läuft länger.",
+      "zusammenfassung": "Owlcat Games hat Warhammer 40,000: Dark Heresy um vier Wochen verschoben, der Start rutscht damit in den Februar 2027. Das Studio will die Zeit nutzen, um noch offene Probleme zu beheben und das Spiel zum Start „so vielen Spielern wie möglich“ zugänglich zu machen. Was genau damit gemeint ist, hat Owlcat nicht erklärt; weitere Details sollen folgen. Auch andere Termine verschieben sich: Founder's Packs gibt es nun bis zum 4. Februar auf Owlcats Website. Die Beta, die allen Foundern offensteht, endet am 11. Februar statt wie geplant am 7. Januar. Dark Heresy ist nach Rogue Trader das zweite Warhammer-40.000-Rollenspiel des Studios. Spieler sind darin als Akolyth der Inquisition unterwegs und ermitteln gegen Kulte und Verschwörungen im Calixis-Sektor.",
+      "quelle": {
+        "name": "Eurogamer",
+        "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:50:00.985Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-30-warhammer-40k-dark-heresy-verschiebung.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-30-playstation-plus-januar-2027",
+      "datum": "2026-12-30T17:30:00+01:00",
+      "bereich": "games",
+      "label": "News",
+      "themen": [
+        "PlayStation",
+        "PS Plus"
+      ],
+      "titel": "PlayStation Plus im Januar 2027: Ghost of Yōtei Legends, Kena, Party Animals und Tails of Iron 2",
+      "schlagzeile": "PS Plus im Januar: Ghost of Yōtei Legends führt das Line-up an",
+      "kurz": "Sony hat die Monatsspiele für PlayStation Plus im Januar 2027 bekanntgegeben: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals und Tails of Iron 2: Whiskers of Winter. Sie sind für alle Abostufen ab dem 5. Januar verfügbar.",
+      "zusammenfassung": "Sony hat am 30. Dezember die Monatsspiele für PlayStation Plus im Januar 2027 veröffentlicht. Dabei sind Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals und Tails of Iron 2: Whiskers of Winter. Alle vier gibt es für Abonnenten jeder Stufe, also auch Essential. Laut der japanischen PlayStation-Ankündigung startet das Angebot am 5. Januar. Ghost of Yōtei Legends ist der Koop-Mehrspielermodus von Ghost of Yōtei, der im März als kostenloses Update erschien. Die PS-Plus-Fassung ist laut Polygon eine eigenständige Ausgabe, die das Hauptspiel weder enthält noch voraussetzt. Party Animals ist ein chaotisches Mehrspieler-Prügelspiel, Tails of Iron 2 ein Action-Rollenspiel im 2D-Stil.",
+      "quelle": {
+        "name": "Polygon",
+        "url": "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "@PlayStation",
+          "url": "https://x.com/PlayStation/status/2138311818040815686"
+        },
+        {
+          "name": "XboxDynasty",
+          "url": "https://www.xboxdynasty.de/news/playstation-plus/vier-januar-spiele-mit-ghost-of-yotei-legends/"
+        }
+      ],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:50:00.438Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-30-playstation-plus-januar-2027.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-30-dual-rtx-5090-sli-3dmark",
+      "datum": "2026-12-30T14:13:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "GPU",
+        "Nvidia",
+        "RTX 5090"
+      ],
+      "titel": "Modder betreibt zwei GeForce RTX 5090 im SLI-ähnlichen Verbund und landet in 3DMark-Bestenliste",
+      "schlagzeile": "SLI ist zurück? Zwei RTX 5090 knacken 3DMark-Bestenliste",
+      "kurz": "Ein Nutzer namens Madness hat zwei GeForce RTX 5090 per Workaround gemeinsam rechnen lassen. In 3DMark Time Spy Extreme erreichte das Gespann 40.160 Punkte und Platz drei der Hall of Fame. Nvidia unterstützt SLI offiziell seit der RTX-30-Serie nicht mehr.",
+      "zusammenfassung": "Multi-GPU-Gespanne galten im Gaming-PC eigentlich als Geschichte: Nvidia hat die SLI-Entwicklung Anfang 2021 eingestellt, zuletzt gab es mit der RTX-30-Serie noch einen NVLink-Anschluss. Ein Nutzer namens Madness hat nun einen Workaround gefunden, der zwei GeForce RTX 5090 SLI-ähnlich zusammenarbeiten lässt. In 3DMark Time Spy Extreme kam das Gespann auf 40.160 Punkte und damit auf Platz drei der Hall of Fame. Ohne NVLink-Brücke tauschen die Karten Daten über PCIe aus, je nach Mainboard auch per Peer-to-Peer-Übertragung. Time Spy nutzt die Multi-Adapter-Funktion von DirectX 12, bei der zwei identische GPUs abwechselnd Bilder berechnen. Laut TechPowerUp liegt der Kern des Tricks vermutlich darin, beide Karten für diesen Renderpfad verfügbar zu machen. Madness behauptet, der Trick funktioniere auch unter DirectX 11; belegt ist das bisher nicht. Ob und in welchen Spielen das im Alltag etwas bringt, ist offen.",
+      "quelle": {
+        "name": "TechPowerUp",
+        "url": "https://www.techpowerup.com/356261/nvidia-sli-makes-unofficial-return-with-dual-geforce-rtx-5090-configuration",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/Geforce-RTX-5090-Grafikkarte-281029/News/SLI-Comeback-Geforce-RTX-5090-3DMark-1563527/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first"
+        }
+      ],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:49:59.094Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-30-dual-rtx-5090-sli-3dmark.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-30-resizable-bar-rtx-20-gtx-16-tool",
+      "datum": "2026-12-30T14:00:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "GPU",
+        "Nvidia",
+        "Resizable BAR"
+      ],
+      "titel": "Kostenloses Tool bringt Resizable BAR auf GeForce RTX 20 und GTX 16",
+      "schlagzeile": "Gratis-Tool bringt Resizable BAR auf RTX 20 und GTX 16",
+      "kurz": "Mit Scorpion's Rebar gibt es ein kostenloses Tool, das Resizable BAR auf Nvidias Turing-Karten freischaltet, also GeForce RTX 20 und GTX 16. Es startet von einem USB-Stick und braucht keinen BIOS- oder VBIOS-Flash. Ein Nutzer meldet 17 Prozent mehr FPS in einem Spiel.",
+      "zusammenfassung": "Nvidia hat Resizable BAR erst mit der RTX-30-Serie eingeführt und die älteren Turing-Karten, also GeForce RTX 20 und GTX 16, außen vor gelassen. Ein Entwickler namens Wallsy hat nun mit Scorpion's Rebar ein kostenloses Tool auf GitHub veröffentlicht, das die Funktion auf diesen Karten nachrüstet. Es läuft von einem bootfähigen USB-Stick und kommt ohne Flashen von Mainboard-Firmware oder Grafikkarten-VBIOS aus. Bisherige Lösungen wie NvStrapsReBar verlangten ein modifiziertes Mainboard-BIOS, mit dem Risiko, die Hardware unbrauchbar zu machen. Resizable BAR erlaubt der CPU, den gesamten Grafikspeicher statt nur eines 256-MB-Fensters anzusprechen, was in manchen Spielen Leistung bringt. Ein Besitzer einer RTX 2070 berichtet laut Tom's Hardware von 17 Prozent mehr FPS im Dead-Space-Remake, allerdings nach zusätzlichen Änderungen an den Treibereinstellungen. Das ist ein Einzelbericht, kein systematischer Test. Viele Spiele profitieren gar nicht oder kaum von Resizable BAR.",
+      "quelle": {
+        "name": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:49:59.638Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-30-resizable-bar-rtx-20-gtx-16-tool.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-30-glibc-luecke-root-linux",
+      "datum": "2026-12-30T13:51:00+01:00",
+      "bereich": "software",
+      "label": "News",
+      "themen": [
+        "Linux",
+        "Sicherheitslücke"
+      ],
+      "titel": "26 Jahre alte glibc-Lücke CVE-2026-136270 verschafft lokalen Angreifern Root auf vielen Linux-Distributionen",
+      "schlagzeile": "26 Jahre alte glibc-Lücke macht Angreifer auf Linux zu Root",
+      "kurz": "Eine Schwachstelle in der GNU C Library erlaubt lokalen Nutzern ohne Rechte, auf Standardinstallationen großer Linux-Distributionen Root zu werden. Betroffen sind unter anderem Debian, Ubuntu, RHEL, Fedora und Arch. Alpine und viele Container-Images sind nicht betroffen.",
+      "zusammenfassung": "Sicherheitsforscher von Wakefield haben eine lokale Rechteausweitung in der GNU C Library (glibc) gefunden, die als CVE-2026-136270 geführt wird und den Spitznamen „glib*hit“ trägt. Betroffen sind Systeme mit glibc ab Version 2.32 oder mit zurückportierten Parser-Änderungen aus dem Jahr 2020, auf denen Sprachpakete installiert sind. Die Forscher erlangten Root auf Standardinstallationen von Debian 11 bis 13, Ubuntu Desktop 20.04 bis 26.04, RHEL 8 und 9, Fedora 45 Workstation, Amazon Linux 2023, openSUSE Leap 15.6 und Arch Linux. Der Angriff nutzt aus, dass Nutzer den Zeichensatz wählen können, mit dem su seine Fehlermeldungen ausgibt; Root gab es noch vor jeder Passwortabfrage. Nicht betroffen sind Alpine Linux mit musl statt glibc, minimale Ubuntu-Server- und Cloud-Images ohne Sprachpakete und die meisten Container-Images. Die Lücke wurde mithilfe von KI-Agenten gefunden, der Exploit ist noch nicht veröffentlicht. Für Angreifer ist lokaler Zugriff nötig. Linux-Nutzer sollten die Updates ihrer Distribution zügig einspielen.",
+      "quelle": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:50:01.271Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-30-glibc-luecke-root-linux.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-30-rtx-3070-ti-zurueck-deutschland",
+      "datum": "2026-12-30T12:22:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "GPU",
+        "Nvidia",
+        "Preise"
+      ],
+      "titel": "GeForce RTX 3070 Ti als Neuauflage wieder im deutschen Handel, ab 822 Euro",
+      "schlagzeile": "RTX 3070 Ti ist zurück, aber für 822 Euro",
+      "kurz": "Die 2021 vorgestellte GeForce RTX 3070 Ti mit 8 GB ist als Neuauflage wieder im deutschen Online-Handel. Die Gigabyte Gaming OC kostet über Amazon 822 Euro, der damalige UVP lag bei 619 Euro. Die Neuauflage nutzt einen beschnittenen GA102-Chip.",
+      "zusammenfassung": "Nachdem mehrere Hersteller die RTX 3070 Ti wieder ins Programm genommen hatten und Händler in Asien bereits liefern konnten, ist die Karte jetzt auch in Deutschland zurück. Über den Gigabyte-Store auf Amazon.de gibt es die Gigabyte GeForce RTX 3070 Ti Gaming OC für 822 Euro ab Lager, die Vision OC soll 1.102 Euro kosten. Zum Marktstart 2021 lag die Preisempfehlung bei 619 Euro. ComputerBase geht davon aus, dass es sich um die neue Version „Rev. 2.0“ mit 320 Watt TDP handelt, auch wenn die Shopseite das nicht angibt. Statt des ursprünglichen GA104 steckt in der Neuauflage ein beschnittener GA102 aus der RTX-3080-Serie, bei gleichen 6.144 CUDA-Kernen und 256-Bit-Interface. Weitere Shops listen die Karte, können aber noch nicht liefern. Hintergrund der Rückkehr alter Modelle sind die stark gestiegenen Speicher- und Hardwarepreise. Für 8 GB Grafikspeicher ist der Preis aus heutiger Sicht hoch.",
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/grafikkarten/ampere-comeback-die-geforce-rtx-3070-ti-8-gb-ist-auch-in-deutschland-zurueck.101033/",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:50:00.175Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-30-rtx-3070-ti-zurueck-deutschland.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-30-gta-6-65-millionen-schaetzung-leak",
+      "datum": "2026-12-30T11:26:00+01:00",
+      "bereich": "games",
+      "label": "Leak",
+      "themen": [
+        "GTA 6"
+      ],
+      "titel": "Marktforscher schätzt GTA-6-Verkäufe auf 65,4 Millionen, 2,5 Millionen davon in der Weihnachtswoche",
+      "schlagzeile": "Leak: Hat sich GTA 6 schon 65 Millionen Mal verkauft?",
+      "kurz": "Laut Schätzungen von Alinea Analytics hat sich GTA 6 weltweit rund 65,4 Millionen Mal verkauft und 5,7 Milliarden US-Dollar umgesetzt. In der Weihnachtswoche sollen rund 2,5 Millionen Exemplare dazugekommen sein. Rockstar und Take-Two haben keine Zahlen genannt.",
+      "zusammenfassung": "Knapp sechs Wochen nach dem Start von Grand Theft Auto 6 legt das Marktforschungsunternehmen Alinea Analytics neue Schätzungen vor. Demnach hat sich das Spiel weltweit rund 65,4 Millionen Mal verkauft und 5,7 Milliarden US-Dollar Umsatz erzielt. In der Woche vom 22. bis 28. Dezember sollen rund 2,5 Millionen Exemplare und 203,9 Millionen US-Dollar Umsatz dazugekommen sein, 67 Prozent mehr als in der Vorwoche. Der stärkste Tag war demnach der zweite Weihnachtsfeiertag mit rund 751.000 verkauften Exemplaren. Auf die PS5 entfielen in der Weihnachtswoche geschätzt 156,2 Millionen US-Dollar, auf Xbox Series X|S 47,7 Millionen. Auf der PS5 kam GTA 6 laut Alinea auf rund 17,4 Millionen täglich aktive Spieler, mehr als Fortnite mit 9,2 Millionen. Alle Werte sind Schätzungen eines Marktforschers und keine offiziellen Angaben von Rockstar Games oder Take-Two. Termine für eine PC-Version und den Nachfolger von GTA Online gibt es weiterhin nicht.",
+      "zuverlaessigkeit": {
+        "stufe": "mittel",
+        "begruendung": "Schätzung von Alinea Analytics, berichtet von Golem und XboxDynasty; keine Bestätigung durch Rockstar oder Take-Two."
+      },
+      "quelle": {
+        "name": "Golem.de",
+        "url": "https://www.golem.de/news/rockstar-games-gta-6-soll-sich-bereits-ueber-65-millionen-mal-verkauft-haben-2612-216829.html",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "XboxDynasty",
+          "url": "https://www.xboxdynasty.de/news/grand-theft-auto-vi/25-millionen-verkaeufe-ueber-weihnachten/"
+        }
+      ],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:50:00.714Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-30-gta-6-65-millionen-schaetzung-leak.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-30-sk-hynix-asml-duv-auftrag",
+      "datum": "2026-12-30T11:03:00+01:00",
+      "bereich": "finanzen",
+      "label": "News",
+      "themen": [
+        "SK Hynix",
+        "ASML",
+        "Speicher"
+      ],
+      "titel": "SK Hynix bestellt DUV-Lithografiesysteme für 6,53 Milliarden Euro bei ASML",
+      "schlagzeile": "SK Hynix bestellt für 6,5 Milliarden Euro Chipanlagen bei ASML",
+      "kurz": "SK Hynix hat per Börsenmeldung einen Auftrag über 6,53 Milliarden Euro für DUV-Lithografiesysteme von ASML bekanntgegeben. Das Geld soll bis Ende 2028 fließen. Der Speicherhersteller baut seine Kapazität angesichts der RAM-Knappheit weiter aus.",
+      "zusammenfassung": "Der südkoreanische Speicherhersteller SK Hynix hat zum Jahresende eine weitere Großbestellung bei ASML gemeldet. Laut der Pflichtmitteilung im südkoreanischen DART-System geht es um 6,53 Milliarden Euro für DUV-Lithografiesysteme, die bis Ende 2028 eingesetzt werden sollen. Bereits im März hatte SK Hynix EUV-Anlagen für 6,91 Milliarden Euro bestellt, damals mit Laufzeit bis Ende 2027. DUV-Belichter erledigen trotz des Fokus auf EUV den Großteil der Arbeit in der Chipfertigung. Wie viele Maschinen die Summe umfasst, ist offen, da Preise verhandelt und nicht veröffentlicht werden; ComputerBase nennt rund 80 Millionen Euro als groben Durchschnitt für ein modernes DUV-System. Bloomberg und Handelsblatt berichten ebenfalls über den Auftrag. Er gilt als weiteres Zeichen, dass die Speicherhersteller ihre Kapazitäten wegen der hohen Nachfrage und der RAM-Knappheit ausbauen. Angaben zu Kursreaktionen liegen in den genutzten Quellen nicht vor.",
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/wirtschaft/fuer-mehr-ram-sk-hynix-kauft-fuer-6-53-mrd-euro-duv-system-bei-asml-ein.101031/",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "Bloomberg Technology",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear"
+        },
+        {
+          "name": "Handelsblatt Technologie",
+          "url": "https://www.handelsblatt.com/technik/ki/halbleiter-sk-hynix-bestellt-fuer-65-milliarden-euro-chipanlagen-bei-asml/100281110.html"
+        }
+      ],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:50:01.805Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-30-sk-hynix-asml-duv-auftrag.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-29-geforce-cuda-kerne-freischalten",
+      "datum": "2026-12-29T13:00:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "GPU",
+        "Nvidia",
+        "Mod"
+      ],
+      "titel": "Open-Source-Projekt schaltet deaktivierte Recheneinheiten auf GeForce-Grafikkarten frei",
+      "schlagzeile": "Modder schalten bei GeForce-Karten gesperrte CUDA-Kerne frei",
+      "kurz": "Das Open-Source-Projekt nv-uefi-unlocker kann auf einigen GeForce-Karten von Nvidia deaktivierte Rechenblöcke wieder aktivieren, ohne Eingriff in die Hardware. Eine RTX 2060 Mobile kam so auf 20 Prozent mehr CUDA-Kerne, eine RTX 4080 auf 9.984 Kerne. Das Ganze ist ein Experiment mit Risiko.",
+      "zusammenfassung": "Das im Oktober vorgestellte Open-Source-Projekt nv-uefi-unlocker sollte ursprünglich Leistungsgrenzen der Tensor-Kerne auf GeForce-Karten aufheben. Inzwischen können die Entwickler auch deaktivierte Texture Processing Cluster reaktivieren, die jeweils zwei Streaming-Multiprozessoren mit CUDA- und Tensor-Kernen enthalten. Auf GitHub dokumentierten sie eine Asus GeForce RTX 4080, die mit zwei zusätzlichen SM auf 9.984 CUDA-Kerne kommt, genau zwischen RTX 4080 und RTX 4080 Super. Die FP32-Rechenleistung steigt dabei bei gleichem Takt nur um 2,64 Prozent, ein 18-minütiger Belastungstest lief 100-mal fehlerfrei durch. Deutlich mehr bringt es bei einer GeForce RTX 2060 Mobile: Der Entwickler avada-z hat mit einer Windows-Version alle sechs gesperrten SM reaktiviert, die Kerne steigen von 1.920 auf 2.304, also um 20 Prozent. Laut Tom's Hardware und Wccftech funktioniert der Trick ohne VBIOS-Flash und bei weiteren Modellen. Nicht jede Karte hat freischaltbare Einheiten, und deaktivierte Blöcke können auch defekt sein. Wer es ausprobiert, handelt auf eigenes Risiko.",
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/grafikkarten/jetzt-auch-fuer-geforce-modder-schalten-bis-zu-20-prozent-mehr-cuda-kerne-frei.101014/",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
+        },
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/nvidia-gpu-unlocking-craze-continues-gtx-1650-gets-71-more-cuda-cores-rtx-4050-laptop-gpu-doubles-ai-compute-throughput/"
+        }
+      ],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:49:59.363Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-29-geforce-cuda-kerne-freischalten.webp",
+        "ki_generiert": true
+      }
+    },
+    {
+      "id": "2026-12-29-moore-threads-mtt-s180-96-gb",
+      "datum": "2026-12-29T11:36:00+01:00",
+      "bereich": "hardware",
+      "label": "News",
+      "themen": [
+        "GPU",
+        "Moore Threads"
+      ],
+      "titel": "Moore Threads stellt Grafikkarte MTT-S180 mit 96 GB Speicher vor",
+      "schlagzeile": "Moore Threads MTT-S180: China-Grafikkarte mit 96 GB Speicher",
+      "kurz": "Der chinesische Hersteller Moore Threads hat die MTT-S180 vorgestellt, eine Allzweck-Grafikkarte für lokale KI und Gaming mit 96 GB Speicher. Erste 3DMark-Werte sehen sie in Speed Way nur knapp hinter einer GeForce RTX 5060. Einen Preis gibt es noch nicht.",
+      "zusammenfassung": "Moore Threads aus China hat mit der MTT-S180 eine neue Grafikkarte vorgestellt, die der Hersteller als Allzweck-Grafikkarte bewirbt. Mit 96 GB Speicher zielt sie klar auch auf lokale KI-Anwendungen, soll aber ausdrücklich ebenso zum Spielen taugen. Die neue Lushan-GPU soll 57,6 TFLOPS (FP32) liefern, der Vorgänger MTT-S80 kam auf 14,7 TFLOPS. Von Anfang an werden DirectX 12 Ultimate und Vulkan 1.4 unterstützt, dazu kommen Hardware-Raytracing, ein eigener KI-Upscaler namens MTAGR und Frame Generation. Der Speicher erreicht 920 GB/s an einem 768 Bit breiten Interface; ComputerBase vermutet anhand der gezeigten Platine LPDDR6 statt GDDR-Speicher und eine GPU aus zwei Chips. Strom kommt über einen 12V-2×6-Anschluss, TDP, Takt und Speichertyp hat Moore Threads nicht genannt. Erste Messungen in 3DMark Speed Way sehen die Karte laut PCGH und TechPowerUp nur knapp hinter einer GeForce RTX 5060 und damit deutlich unter dem, was die Papierwerte versprechen. Ein Preis steht noch aus. Ob die Karte außerhalb Chinas erhältlich sein wird, ist offen.",
+      "quelle": {
+        "name": "ComputerBase",
+        "url": "https://www.computerbase.de/news/grafikkarten/mtt-s180-moore-threads-neue-allzweck-grafikkarte-hat-96-gb-speicher.101018/",
+        "bewertung": "hoch"
+      },
+      "weitere_links": [
+        {
+          "name": "TechPowerUp",
+          "url": "https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory"
+        },
+        {
+          "name": "PC Games Hardware",
+          "url": "https://www.pcgameshardware.de/Grafikkarten-Grafikkarte-97980/News/Moore-Threads-MTT-S180-Benchmark-Raytracing-RTX-5060-1563532/"
+        }
+      ],
+      "approved": true,
+      "ki_unterstuetzt": true,
+      "freigabe": {
+        "status": "freigegeben",
+        "von": "M-TEC",
+        "am": "2026-12-30T21:49:58.782Z"
+      },
+      "bild": {
+        "datei": "assets/img/news/2026-12-29-moore-threads-mtt-s180-96-gb.webp",
+        "ki_generiert": true
+      }
+    },
+    {
       "id": "2026-12-28-playstation-datenschutz-ki-training",
       "datum": "2026-12-28T11:49:00+01:00",
       "bereich": "games",
